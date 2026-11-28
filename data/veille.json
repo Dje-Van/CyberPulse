@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:50:16.570349+00:00",
+  "generated_at": "2026-11-28T23:11:10.901865+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,78 @@
     }
   ],
   "items": [
+    {
+      "id": "f2c69551609bf49e86dc",
+      "title": "CominGaïa",
+      "url": "https://frenchbreaches.com/alertes/cominga-a-mx0xpanhnbyuv3qc5c",
+      "source": "French Breaches",
+      "date": "2026-11-28",
+      "published": "2026-11-28T21:54:00+00:00",
+      "desc": "Plus de 2 100 fichiers KYC : des pièces d'identité, des Kbis et des coordonnées bancaires exposés L'un des éléments les plus préoccupants de cette affaire concerne la présence de 2 117 fichiers KYC parmi les données potentiellement dérobées. Selon les informations exclusives obte…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "786740bbf27326abd39a",
+      "title": "Bébé 9",
+      "url": "https://frenchbreaches.com/alertes/b-b-9-mx0wximnp2rfv3uf4l",
+      "source": "French Breaches",
+      "date": "2026-11-28",
+      "published": "2026-11-28T21:14:00+00:00",
+      "desc": "Cyberattaque : Bébé 9 piraté, près de 5 millions d'enregistrements mis en vente sur un forum cybercriminel Noms, prénoms, adresses, numéros de téléphone, historiques d'achats, factures, cartes cadeaux et listes de naissance : l'enseigne française spécialisée dans la puériculture…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "491ee2ac5f3f10186d20",
+      "title": "Pourquoi Docteur",
+      "url": "https://frenchbreaches.com/alertes/pourquoi-docteur-mx0tr4df2vdxaxymdru",
+      "source": "French Breaches",
+      "date": "2026-11-28",
+      "published": "2026-11-28T19:48:00+00:00",
+      "desc": "Cyberattaque : Pourquoi Docteur piraté, les données de 270 000 personnes potentiellement compromises Le média français spécialisé dans l'actualité médicale Pourquoi Docteur est visé par une cyberattaque. Selon les informations exclusives obtenues par FrenchBreaches, un pirate rev…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "df8b4fa02422501a01a5",
+      "title": "Cyberattaque : le célèbre jeu vidéo RuneScape piraté, les données de connexion des joueurs potentiellement compromises",
+      "url": "https://frenchbreaches.com/blog/runescape-jagex-cyberattaque-fuite-donnees-joueurs",
+      "source": "French Breaches-blog",
+      "date": "2026-11-28",
+      "published": "2026-11-28T19:47:00+00:00",
+      "desc": "RuneScape est victime d'une cyberattaque. Jagex confirme une intrusion et alerte sur une possible compromission des données de connexion des joueurs.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "0682af214998d4165c4d",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "date": "2026-11-28",
+      "published": "2026-11-28T17:45:59+00:00",
+      "desc": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "f8b6c594d05d410830ab",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "date": "2026-11-28",
+      "published": "2026-11-28T15:32:49+00:00",
+      "desc": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "2cc45f7bb84bbcbb8ba5",
       "title": "Génération Robots",
@@ -959,18 +1031,6 @@
       "category": "actualite"
     },
     {
-      "id": "deebe28bb42d9ba3bda4",
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "source": "BleepingComputer",
-      "date": "2026-11-26",
-      "published": "2026-11-26T17:15:27+00:00",
-      "desc": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-      "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "1d21d09dd775b8aa0bf1",
       "title": "Megaupload, Kim Dotcom offre 100 millions de dollars pour prouver qu'il a été victime d'un complot",
       "url": "https://frenchbreaches.com/blog/megaupload-kim-dotcom-recompense-100-millions-dollars",
@@ -1004,18 +1064,6 @@
       "desc": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban. Elles dénoncent un dispositif qui permet de filmer des personnes à leur insu, en contradiction avec les règles européennes sur la protection de la vie privée.",
       "type": "actualite",
       "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "57d73d788295d6a09683",
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "source": "BleepingComputer",
-      "date": "2026-11-26",
-      "published": "2026-11-26T15:23:28+00:00",
-      "desc": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "type": "cve",
-      "sev": "Critique",
       "category": "actualite"
     },
     {
@@ -3101,7 +3149,7 @@
       "source": "French Breaches",
       "date": "2026-11-20",
       "published": "2026-11-20T19:10:00+00:00",
-      "desc": "Voyages Rive Gauche : des millions de personnes potentiellement touchées par une fuite de données Un voyagiste français visé par une fuite de données présumée Plus de 4,2 millions d'adresses e-mail, des centaines de milliers de numéros de téléphone, des historiques d'appels et de…",
+      "desc": "Voyages Rive Gauche : des millions de personnes potentiellement touchées par une fuite de données Mise à jour du 28 novembre 2026 Contacté par L'Écho touristique, Nicolas Czernek, directeur général de Voyages Rive Gauche, confirme un incident de sécurité potentiel ayant pu expose…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -3117,18 +3165,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "16f2c82d1a82dbe3ec4b",
-      "title": "Faux policiers, données piratées et vols d'or à domicile, dix suspects mis en examen",
-      "url": "https://frenchbreaches.com/blog/faux-policiers-donnees-piratees-et-vols-dor-a-domicile-dix-suspects-mis-en-examen",
-      "source": "French Breaches-blog",
-      "date": "2026-11-20",
-      "published": "2026-11-20T18:59:00+00:00",
-      "desc": "Après le piratage de trois sociétés spécialisées dans les métaux précieux, des escrocs auraient utilisé les données personnelles de clients pour leur voler leur or à domicile. Dix personnes ont été mises en examen après une opération mobilisant 176 gendarmes.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "b44c0a854e15b1852d0e",
@@ -3717,42 +3753,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "5b816394c7b365b78916",
-      "title": "Fédération Française de Cardiologie (FFC)",
-      "url": "https://frenchbreaches.com/alertes/f-d-ration-fran-aise-de-cardiologie-ffc-mwjvasinud91d6z1mn",
-      "source": "French Breaches",
-      "date": "2026-11-16",
-      "published": "2026-11-16T22:56:00+00:00",
-      "desc": "La Fédération française de cardiologie voit les données de 48 389 comptes divulguées La Fédération française de cardiologie (FFC) est concernée par une importante divulgation de données personnelles. Le 16 novembre 2026, un cybercriminel utilisant le pseudonyme Bonjour a publié u…",
-      "type": "fuite",
-      "sev": "Haute",
-      "category": "fuite"
-    },
-    {
-      "id": "721953bc5afb47b6309f",
-      "title": "SCI Horizon (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/sci-horizon-via-arobases-mwjtyoq4xq4dclkulyk",
-      "source": "French Breaches",
-      "date": "2026-11-16",
-      "published": "2026-11-16T22:22:00+00:00",
-      "desc": "SCI Horizon visée par une fuite de données, plus de 450 000 contacts immobiliers exposés Une importante fuite de données présumée vise SCI Horizon, une société civile immobilière française présentée comme spécialisée dans la détention, la gestion et la location de biens immobilie…",
-      "type": "fuite",
-      "sev": "Haute",
-      "category": "fuite"
-    },
-    {
-      "id": "6e08db454155fa9a773c",
-      "title": "France Projecteurs (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/france-projecteurs-via-arobases-mwjtv5pecniw02pnful",
-      "source": "French Breaches",
-      "date": "2026-11-16",
-      "published": "2026-11-16T22:15:00+00:00",
-      "desc": "France Projecteurs visé par une fuite de données, plus de 145 000 adresses e-mail divulguées Le site français France Projecteurs, spécialisé dans la vente de matériel professionnel de sonorisation, d'éclairage et de vidéo, fait l'objet d'une revendication de fuite de données de g…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "e35a7793603775f45719",
