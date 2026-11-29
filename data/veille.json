@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:51:16.066241+00:00",
+  "generated_at": "2026-11-29T14:50:08.800291+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,54 @@
     }
   ],
   "items": [
+    {
+      "id": "f5da9e15c2fe7add162c",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "BleepingComputer",
+      "date": "2026-11-29",
+      "published": "2026-11-29T14:20:29+00:00",
+      "desc": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "d9aa1c78ef7f685b3d40",
+      "title": "Firefox consacre un quart de ses efforts aux failles, sept mois après les 271 trouvées par Mythos",
+      "url": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-11-29",
+      "published": "2026-11-29T13:06:51+00:00",
+      "desc": "Les modèles d'Anthropic et d'OpenAI déterrent les failles de Firefox par centaines. Résultat, la chasse aux bugs dévore une part record du temps de ses développeurs, et le patron du navigateur s'en félicite.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "ae349cfbb70af11a38af",
+      "title": "Staycation",
+      "url": "https://frenchbreaches.com/alertes/staycation-mx1sglr8gy38ispo645",
+      "source": "French Breaches",
+      "date": "2026-11-29",
+      "published": "2026-11-29T11:59:00+00:00",
+      "desc": "Fuite de données chez Staycation : les informations personnelles et les détails des séjours de ses clients exposés Staycation, plateforme spécialisée dans la réservation de séjours et d'expériences au sein d'établissements hôteliers, est victime d'un incident de sécurité ayant en…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "f6a52c9a980686f1b464",
+      "title": "« Compromis avant même d’être branché » : le botnet BADBOX est de retour, plus redoutable que jamais",
+      "url": "https://www.01net.com/actualites/compromis-avant-meme-detre-branche-le-botnet-badbox-est-de-retour-plus-redoutable-que-jamais.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-11-29",
+      "published": "2026-11-29T07:05:55+00:00",
+      "desc": "Le botnet BADBOX est à nouveau de retour en force. La troisième version du botnet a infecté des millions de box TV Android à prix cassé pour diffuser des publicités invisibles. Il s’agit de la plus grande fraude publicitaire jamais révélée, estiment des chercheurs en cybersécurité.",
+      "type": "phishing",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "2ee4ced4f6745ae913e0",
       "title": "Voyages Rive Gauche",
@@ -1026,18 +1074,6 @@
       "date": "2026-11-26",
       "published": "2026-11-26T19:39:57+00:00",
       "desc": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "0bd18f3d2e78de9a9839",
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "source": "BleepingComputer",
-      "date": "2026-11-26",
-      "published": "2026-11-26T17:58:42+00:00",
-      "desc": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -3443,18 +3479,6 @@
       "category": "actualite"
     },
     {
-      "id": "b2b1328937e5fdd9bc09",
-      "title": "Mon Espace Santé et le DMP tournent désormais sur une seule plateforme, hébergée en France par Atos",
-      "url": "https://www.01net.com/actualites/mon-espace-sante-et-le-dmp-tournent-desormais-sur-une-seule-plateforme-hebergee-en-france-par-atos.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-18",
-      "published": "2026-11-18T12:00:44+00:00",
-      "desc": "Le carnet de santé numérique des Français et le dossier médical alimenté par les soignants partagent à présent la même machinerie. L’opération s’est conclue sans qu’aucun des 69 millions de profils concernés n’ait eu un geste à faire.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "2bf6e3b53184cd104c37",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -3501,18 +3525,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "b36ea2d93d2a273c3479",
-      "title": "IKEA, ASOS, Zoom… Plus de 175 sites piratés ont peut-être tenté de voler vos données bancaires",
-      "url": "https://www.01net.com/actualites/ikea-asos-zoom-plus-de-175-sites-pirates-ont-peut-etre-tente-de-voler-vos-donnees-bancaires.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-18",
-      "published": "2026-11-18T06:30:05+00:00",
-      "desc": "178 sites d'entreprises et d'organisations, dont IKEA, ASOS, HSBC et Zoom, ont été exposés à un malware à la suite d'une compromission de la plateforme Optimizely. Ce malware était capable de voler des données bancaires, de remplacer les adresses des portefeuilles de cryptomonnaies et d'installer des kits d'exploitation sur des iPhone et iPad non mis à jour.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "83e592ede4e6fbc87eec",
@@ -3726,18 +3738,6 @@
       "date": "2026-11-17",
       "published": "2026-11-17T09:06:00+00:00",
       "desc": "Fishipedia victime d'une cyberattaque, les données personnelles et mots de passe des utilisateurs potentiellement exposés Fishipedia, l'encyclopédie en ligne consacrée aux poissons et à la biodiversité aquatique, a confirmé avoir été victime d'une cyberattaque détectée le 11 nove…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "f7414f36ab3228945195",
-      "title": "Rassemblement National",
-      "url": "https://frenchbreaches.com/alertes/rassemblement-national-mwk21lwn301zpabhmfi",
-      "source": "French Breaches",
-      "date": "2026-11-17",
-      "published": "2026-11-17T02:37:00+00:00",
-      "desc": "Les données de 500 000 personnes liées au Rassemblement national seraient mises en vente après un piratage Mise à jour le 17 novembre à 16h30 Selon nos informations, cette nouvelle fuite revendiquée serait une fausse alerte mêlant des données authentiques et d'autres informations…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
