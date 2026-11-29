@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:50:08.800291+00:00",
+  "generated_at": "2026-11-29T23:34:40.378691+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,66 @@
     }
   ],
   "items": [
+    {
+      "id": "1711942b9eab9ae4b675",
+      "title": "Arobases (Colab)",
+      "url": "https://frenchbreaches.com/alertes/arobases-colab-mx2h3aiccbhu89yml8g",
+      "source": "French Breaches",
+      "date": "2026-11-29",
+      "published": "2026-11-29T23:27:00+00:00",
+      "desc": "Piratage d'Arobases : plus de 11 000 adresses e-mail, des factures et des échanges clients divulgués Les conséquences du piratage de l'agence web française Arobases continuent de se préciser. Ce dimanche 29 novembre 2026 à 23h17, le cybercriminel utilisant le pseudonyme Chimera a…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "49e1872077d81ef2b6cc",
+      "title": "Jeyam Multi Express : les données personnelles et bancaires de 30 000 personnes potentiellement dérobées en Suisse",
+      "url": "https://frenchbreaches.com/blog/jeyam-multi-express-suisse-fuite-donnees-30000-personnes",
+      "source": "French Breaches-blog",
+      "date": "2026-11-29",
+      "published": "2026-11-29T23:19:00+00:00",
+      "desc": "Un pirate revendique le piratage de Jeyam Multi Express en Suisse, exposant potentiellement 30 000 personnes et près de 45 000 transactions financières.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "16a41b4c89c33e322bcb",
+      "title": "Greta CFA HRA",
+      "url": "https://frenchbreaches.com/alertes/greta-cfa-hra-mx2ege05hw8riif746",
+      "source": "French Breaches",
+      "date": "2026-11-29",
+      "published": "2026-11-29T22:13:00+00:00",
+      "desc": "GRETA CFA HRA : une fuite de données de candidats à l’apprentissage revendiquée, des mineurs potentiellement concernés Le 29 novembre 2026 à 21h44, un individu utilisant le pseudonyme « vjkxww » a revendiqué, sur un forum cybercriminel, le piratage du portail de candidature du GR…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "5d8d00656bc9fc12510a",
+      "title": "ADMR",
+      "url": "https://frenchbreaches.com/alertes/admr-mvlsq0w75bxir1rjo56",
+      "source": "French Breaches",
+      "date": "2026-11-29",
+      "published": "2026-11-29T21:41:00+00:00",
+      "desc": "ADMR : un pirate revendique une fuite de 4,5 millions de données personnelles et médicales Mise à jour — 29 novembre 2026 à 22h53 L’ADMR a confirmé, par l’intermédiaire de sa fédération de Charente, une cyberattaque visant un sous-traitant informatique national, ayant compromis l…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "cdf628ffcec0124cd3e6",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "source": "BleepingComputer",
+      "date": "2026-11-29",
+      "published": "2026-11-29T15:16:42+00:00",
+      "desc": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "f5da9e15c2fe7add162c",
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
@@ -1015,18 +1075,6 @@
       "published": "2026-11-26T21:20:00+00:00",
       "desc": "Le groupe Inception revendique le piratage de la maison mère de Burger King et Popeyes, menaçant de divulguer 234 Go de données concernant notamment 126 038 clients américains.",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "ac6c22bfffe5cdc2a6ea",
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "source": "BleepingComputer",
-      "date": "2026-11-26",
-      "published": "2026-11-26T21:06:22+00:00",
-      "desc": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -3179,18 +3227,6 @@
       "category": "actualite"
     },
     {
-      "id": "c6ad5720ebef80172f9d",
-      "title": "Smith & Wesson piraté ? 47,8 Go de données sensibles revendiqués",
-      "url": "https://frenchbreaches.com/blog/smith-wesson-pirate-478-go-de-donnees-sensibles-revendiques",
-      "source": "French Breaches-blog",
-      "date": "2026-11-20",
-      "published": "2026-11-20T19:56:00+00:00",
-      "desc": "Le fabricant d'armes Smith & Wesson visé par une fuite de 47,8 Go revendiquée par des hackers : contrats, revendeurs et données Microsoft.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "b1b9cb735bcc16d67a71",
       "title": "Seazon",
       "url": "https://frenchbreaches.com/alertes/seazon-mwpcomhzc6ka3vashji",
@@ -3551,30 +3587,6 @@
       "category": "fuite"
     },
     {
-      "id": "5b9a0a9e91278f7ec1fe",
-      "title": "Softway Medical",
-      "url": "https://frenchbreaches.com/alertes/softway-medical-mwl0ih77zqb5co09pw",
-      "source": "French Breaches",
-      "date": "2026-11-17",
-      "published": "2026-11-17T19:43:00+00:00",
-      "desc": "Softway Medical piraté, les données de 18 millions de patients potentiellement mises en vente Mise à jour du 18 novembre 2026 à 23 h 49 Softway Medical reconnaît un lien probable entre les données de patients mises en vente depuis le 17 novembre et la cyberattaque de son logiciel…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "c7c60900a1726b3da7a5",
-      "title": "ConsonanceWeb",
-      "url": "https://frenchbreaches.com/alertes/consonanceweb-mwkqj0w5acgs50xvng",
-      "source": "French Breaches",
-      "date": "2026-11-17",
-      "published": "2026-11-17T13:27:00+00:00",
-      "desc": "ConsonanceWeb ciblé par des pirates, plus d'un million de personnes pourraient être concernées Mise à jour du 18 novembre 2026 à 16 h 01 ConsonanceWeb confirme un accès non autorisé à l'une de ses applications entre le 13 et le 15 novembre 2026, mais conteste le chiffre d'un mill…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "5b5cf4f017dbab0ebb96",
       "title": "Siemens SIMATIC",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
@@ -3729,18 +3741,6 @@
       "type": "cve",
       "sev": "Critique",
       "category": "alerte"
-    },
-    {
-      "id": "c3f104b0835f07f7027b",
-      "title": "Fishipedia",
-      "url": "https://frenchbreaches.com/alertes/fishipedia-mwkpj0zzoqx0i9etei",
-      "source": "French Breaches",
-      "date": "2026-11-17",
-      "published": "2026-11-17T09:06:00+00:00",
-      "desc": "Fishipedia victime d'une cyberattaque, les données personnelles et mots de passe des utilisateurs potentiellement exposés Fishipedia, l'encyclopédie en ligne consacrée aux poissons et à la biodiversité aquatique, a confirmé avoir été victime d'une cyberattaque détectée le 11 nove…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "ca88e09da19f1c7030fa",
