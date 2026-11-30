@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:34:40.378691+00:00",
+  "generated_at": "2026-11-30T05:27:40.925444+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -11,6 +11,30 @@
   ],
   "items": [
     {
+      "id": "c0e3ca577444aa5f30d1",
+      "title": "Comité Champagne",
+      "url": "https://frenchbreaches.com/alertes/comit-champagne-mx2jg9pfigc1dp5wlgn",
+      "source": "French Breaches",
+      "date": "2026-11-30",
+      "published": "2026-11-30T00:34:00+00:00",
+      "desc": "Piratage du Comité Champagne : les données de viticulteurs et de professionnels de la filière potentiellement exposées Le Comité Champagne, organisme interprofessionnel représentant les intérêts des vignerons et des maisons de Champagne, fait l'objet d'une revendication de pirata…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "69fca10fb600d4552529",
+      "title": "MonSiteAssuré (Entoria)",
+      "url": "https://frenchbreaches.com/alertes/monsiteassur-entoria-mx2jcr5p46n2djyvzks",
+      "source": "French Breaches",
+      "date": "2026-11-30",
+      "published": "2026-11-30T00:31:00+00:00",
+      "desc": "Piratage de MonSiteAssuré : des milliers de numéros de Sécurité sociale, d’IBAN et de documents de santé exposés La plateforme française MonSiteAssuré (monsiteassure.fr), gérée par le courtier en assurances Entoria et spécialisée dans les services de santé et de prévoyance, fait…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
       "id": "1711942b9eab9ae4b675",
       "title": "Arobases (Colab)",
       "url": "https://frenchbreaches.com/alertes/arobases-colab-mx2h3aiccbhu89yml8g",
@@ -18,6 +42,18 @@
       "date": "2026-11-29",
       "published": "2026-11-29T23:27:00+00:00",
       "desc": "Piratage d'Arobases : plus de 11 000 adresses e-mail, des factures et des échanges clients divulgués Les conséquences du piratage de l'agence web française Arobases continuent de se préciser. Ce dimanche 29 novembre 2026 à 23h17, le cybercriminel utilisant le pseudonyme Chimera a…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "a76571c5363f4e6c71b3",
+      "title": "CHU de Bordeaux",
+      "url": "https://frenchbreaches.com/alertes/chu-de-bordeaux-rw_WTJoMUxXSnZjbVJsWVhWNExtWnlRRk5qWVhKc1pYUjBaM0p2ZFhB",
+      "source": "French Breaches",
+      "date": "2026-11-29",
+      "published": "2026-11-29T23:20:00+00:00",
+      "desc": "Cyberattaque au CHU de Bordeaux, le groupe Scarlettgroup revendique un piratage Mise à jour du 30 novembre 2026 à 01h21 Dans un communiqué publié le 29 novembre, le CHU de Bordeaux confirme l'exfiltration d'environ 30 Go de données, dont 28 Go de documents administratifs, contrac…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -3547,42 +3583,6 @@
       "published": "2026-11-18T10:00:00+00:00",
       "desc": "Bexter visé par une fuite de données présumée concernant 1 365 clients et 678 IBAN Les données de 1 365 clients de Bexter, une agence web française implantée dans le Var, auraient été divulguées sur un forum cybercriminel. Un individu affirme détenir une base contenant des coordo…",
       "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "d45b3e507627f8b64240",
-      "title": "Flatchr",
-      "url": "https://frenchbreaches.com/alertes/flatchr-mwly4tpyivref4515kf",
-      "source": "French Breaches",
-      "date": "2026-11-18",
-      "published": "2026-11-18T09:53:00+00:00",
-      "desc": "Cyberattaque Flatchr : des données personnelles de candidats potentiellement exposées Flatchr, une plateforme française de gestion des recrutements utilisée par des entreprises et des organisations pour centraliser leurs candidatures, a signalé une violation de données après l'ex…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "83e592ede4e6fbc87eec",
-      "title": "Decoset",
-      "url": "https://frenchbreaches.com/alertes/decoset-mwl915nnrw9lj3bghod",
-      "source": "French Breaches",
-      "date": "2026-11-17",
-      "published": "2026-11-17T22:11:00+00:00",
-      "desc": "Les usagers des déchèteries de Toulouse alertés après une cyberattaque chez un prestataire Decoset, le syndicat public chargé du traitement des déchets dans l'agglomération toulousaine, informe les utilisateurs du Pass déchèterie d'un incident de sécurité survenu chez un prestata…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "17ca5cf767822661277c",
-      "title": "Izilo (via Maileva)",
-      "url": "https://frenchbreaches.com/alertes/izilo-via-maileva-mwl8222v57kxxkk63x7",
-      "source": "French Breaches",
-      "date": "2026-11-17",
-      "published": "2026-11-17T21:44:00+00:00",
-      "desc": "Cyberattaque Maileva : Izilo confirme l’exposition de données de ses voyageurs à Lorient Le réseau de transports publics Izilo, à Lorient, confirme que certaines données personnelles de ses usagers ont été compromises à la suite d’une cyberattaque visant Maileva, son prestataire…",
-      "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
     },
