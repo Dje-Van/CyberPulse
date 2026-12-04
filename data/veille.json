@@ -1,23 +1,471 @@
 {
-  "generated_at": "2026-12-04T09:26:10.984062+00:00",
+  "generated_at": "2026-12-04T20:09:45.897125+00:00",
   "sources_total": 11,
-  "sources_ok": 10,
-  "sources_failed": 1,
+  "sources_ok": 9,
+  "sources_failed": 2,
   "errors": [
     {
       "source": "CISA — Known Exploited Vulnerabilities",
       "error": "404 Client Error: Not Found for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
+    },
+    {
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "error": "403 Client Error: Forbidden for url: https://www.01net.com/actualites/securite/feed/"
     }
   ],
   "items": [
     {
+      "id": "73b2b73e5f42fc7d17fd",
+      "title": "Naolib",
+      "url": "https://frenchbreaches.com/alertes/naolib-mx9dvmslafg2zl2ps55",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T19:34:00+00:00",
+      "desc": "Noms, adresses, mots de passe : les usagers des transports nantais victimes d'une fuite de données Mauvaise nouvelle pour les usagers des transports en commun de Nantes Métropole. Naolib confirme une fuite de données personnelles de ses clients après le piratage du prestataire in…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "6166d5bcc437311b794b",
+      "title": "Données personnelles volées : la justice frappe Brixhub, l'un des moteurs de recherche illicites utilisés par les cybercriminels",
+      "url": "https://frenchbreaches.com/blog/brixhub-lookup-arrestations-mises-en-examen",
+      "source": "French Breaches-blog",
+      "date": "2026-12-04",
+      "published": "2026-12-04T19:28:00+00:00",
+      "desc": "Quatre suspects âgés de 15 à 21 ans ont été interpellés dans l'affaire Brixhub, un moteur de recherche illicite de données personnelles volées.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "759baee8b3a13bdf6832",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04",
+      "published": "2026-12-04T19:18:19+00:00",
+      "desc": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "634833a00bb346bd6882",
+      "title": "Yazio",
+      "url": "https://frenchbreaches.com/alertes/yazio-mx9cqbcayoe78u8omtc",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T19:01:00+00:00",
+      "desc": "Poids, taille, habitudes alimentaires : les informations intimes des utilisateurs de Yazio compromises Mauvaise nouvelle pour les utilisateurs de Yazio. La célèbre application de suivi nutritionnel et de comptage des calories confirme avoir été victime d'une cyberattaque ayant co…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "d683d40c566b285c7e42",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04",
+      "published": "2026-12-04T18:09:49+00:00",
+      "desc": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "cdf074cd8db7747bb44d",
+      "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+      "source": "Actualités securite",
+      "date": "2026-12-04",
+      "published": "2026-12-04T18:04:33+00:00",
+      "desc": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins les organisations à donner la priorité à la transition post-quantique, avec un objectif de migration des systèmes sensibles d'ici fin 2030.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "6045026e4abc16a5b9bc",
+      "title": "Cyberattaques en série, les systèmes IT sous pression",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
+      "source": "Actualités securite",
+      "date": "2026-12-04",
+      "published": "2026-12-04T16:31:15+00:00",
+      "desc": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus essentiels, alors que l'IA accélère déjà certaines opérations offensives.",
+      "type": "alerte",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "7bae0af14654f7199709",
+      "title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+      "source": "Actualités securite",
+      "date": "2026-12-04",
+      "published": "2026-12-04T16:17:56+00:00",
+      "desc": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette mobilisation intervient après des découvertes réalisées par des entreprises spécialisées dans l'IA, susceptibles de fragiliser certaines protections cryptographiques actuelles.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "aed08a179ce440aa9683",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "The Hacker News",
+      "date": "2026-12-04",
+      "published": "2026-12-04T16:16:11+00:00",
+      "desc": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "eca7bd038e3cc90e9c7b",
+      "title": "Gironde Numérique",
+      "url": "https://frenchbreaches.com/alertes/gironde-num-rique-mx96up6m8puromdyvqu",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T16:14:00+00:00",
+      "desc": "Gironde Numérique : des milliers de documents personnels d'habitants et de collectivités auraient été dérobés Cartes d'identité, passeports, relevés bancaires, casiers judiciaires et documents médicaux : le groupe de pirates BlackHatSect0r revendique le vol de 374 Go de données a…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "dec609393a22624f6af8",
+      "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
+      "source": "Actualités securite",
+      "date": "2026-12-04",
+      "published": "2026-12-04T15:05:04+00:00",
+      "desc": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région. L'initiative vise à accompagner les quelque 1 700 établissements bretons concernés par les futures obligations de cybersécurité découlant de la directive européenne NIS 2.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b34a9440190f07701779",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04",
+      "published": "2026-12-04T15:00:10+00:00",
+      "desc": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "307db9b835e4dd24fd17",
+      "title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
+      "source": "Actualités securite",
+      "date": "2026-12-04",
+      "published": "2026-12-04T14:53:52+00:00",
+      "desc": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des documents de recherche clinique confidentiels. Les pirates menacent de divulguer ces données dès le 5 décembre. L'incident n'a toutefois pas été confirmé par le laboratoire.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "35c58327f5a8b8db132e",
+      "title": "Macompta.fr confirme avoir été piraté, des millions de données comptables et bancaires potentiellement dérobées",
+      "url": "https://frenchbreaches.com/blog/cyberattaque-macompta-fr-vol-donnees-entreprises",
+      "source": "French Breaches-blog",
+      "date": "2026-12-04",
+      "published": "2026-12-04T14:46:00+00:00",
+      "desc": "Macompta.fr confirme une cyberattaque et rétablit ses services. Un pirate revendique le vol de 25 Go de données comptables et bancaires.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "338747b65a2cffc2c81b",
+      "title": "Le réseau international de centres bouddhistes Rigpa est visé par une revendication de piratage concernant les données personnelles de 9 623 personnes.",
+      "url": "https://frenchbreaches.com/blog/rigpa-fuite-donnees-personnelles",
+      "source": "French Breaches-blog",
+      "date": "2026-12-04",
+      "published": "2026-12-04T14:31:00+00:00",
+      "desc": "Le réseau international de centres bouddhistes Rigpa est visé par une revendication de piratage concernant les données personnelles de 9 623 personnes.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "529eb14ae2c212f98df0",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04",
+      "published": "2026-12-04T14:15:23+00:00",
+      "desc": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "48e1adbb9c1c80bc870c",
+      "title": "APF France handicap (via @cteurs+)",
+      "url": "https://frenchbreaches.com/alertes/apf-france-handicap-via-cteurs-mx92f1s1hrjqp7764fe",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T14:08:00+00:00",
+      "desc": "APF France handicap : une faille de sécurité pourrait exposer les données de milliers de donateurs et d'adhérents APF France handicap, l'une des principales associations françaises de défense et d'accompagnement des personnes en situation de handicap, serait concernée par une imp…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "623a9bccee3457f63405",
+      "title": "Foxconn confirme une cyberattaque",
+      "url": "https://www.cyber-securite.fr/foxconn-confirme-une-cyberattaque/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-04",
+      "published": "2026-12-04T14:08:00+00:00",
+      "desc": "Une attaque contre Foxconn rappelle la fragilité des chaînes industrielles mondiales. Les pirates misent sur ... Lire plus L’article Foxconn confirme une cyberattaque est apparu en premier sur cyber-securite.fr .",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "de5ca6d72cd3baf37f09",
+      "title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+      "source": "Actualités securite",
+      "date": "2026-12-04",
+      "published": "2026-12-04T13:44:00+00:00",
+      "desc": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des identifiants cloud donnant accès à des modèles d'IA hébergés sur Amazon Bedrock.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "178af7b6b68158ff4f60",
+      "title": "DBA cybersécurité et IA : 3iL lance un cursus en ligne",
+      "url": "https://www.cyber-securite.fr/dba-cybersecurite-ia-3il-lance/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-04",
+      "published": "2026-12-04T13:23:50+00:00",
+      "desc": "3iL Ingénieurs lance un DBA cybersécurité et IA, qu'elle présente comme le premier et unique au monde. Ce parcours entièrement en ligne dure deux ans et s'adresse à des professionnels expérimentés.L’article DBA cybersécurité et IA : 3iL lance un cursus en ligne est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "8f70d64bb4a373afaa1e",
+      "title": "Toyota",
+      "url": "https://frenchbreaches.com/alertes/toyota-mx90dajzp5v6323ahmi",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T13:12:00+00:00",
+      "desc": "Toyota France : un hacker revendique le vol de 15 000 enregistrements Le constructeur automobile japonais Toyota est visé en France par une revendication de piratage publiée sur le dark web. Un hacker opérant sous le pseudonyme d'Alduin affirme détenir une base de données contena…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "7a0e181a647a3cbd10a4",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04",
+      "published": "2026-12-04T13:05:24+00:00",
+      "desc": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "f3fc5945008aee61458a",
+      "title": "Thule",
+      "url": "https://frenchbreaches.com/alertes/thule-mx8zsanqxwhwykaywd",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T13:00:00+00:00",
+      "desc": "Cyberattaque : les données des clients de Thule, le géant des coffres de toit et porte-vélos, potentiellement exposées Le fabricant suédois Thule, mondialement connu pour ses coffres de toit, ses porte-vélos et ses équipements de transport, informe ses clients d'une violation de…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "634cf99cab2f51c6af59",
+      "title": "FC Nantes",
+      "url": "https://frenchbreaches.com/alertes/fc-nantes-mx8zgt0y4m3wezancdk",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:50:00+00:00",
+      "desc": "Fuite de données au FC Nantes : le club alerte ses supporters Noms, adresses e-mail, dates de naissance et numéros de téléphone : les utilisateurs de l'application officielle du FC Nantes sont concernés par une potentielle fuite de données personnelles. Le club de football inform…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "6353d1784edc007aa1a2",
+      "title": "Coupon Network",
+      "url": "https://frenchbreaches.com/alertes/coupon-network-mx8z9qbx8btb1cxlfxp",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:44:00+00:00",
+      "desc": "Veepee : les données de clients potentiellement exposées après une cyberattaque chez un partenaire Les utilisateurs de Rosedeals, le programme d'offres de remboursement de Veepee, sont concernés par une fuite de données survenue chez Coupon Network, son partenaire technique. Dans…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "3a12937c9dc1bdd1f891",
+      "title": "Opaline Santé",
+      "url": "https://frenchbreaches.com/alertes/opaline-sant-mx8yx3s19cnf9twtca6",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:34:00+00:00",
+      "desc": "Opaline Santé : plus de 203 000 personnes potentiellement concernées par une fuite de données Noms, adresses e-mail, coordonnées professionnelles et photographies : Opaline Santé, une plateforme française de mise en relation entre patients et professionnels de santé, serait conce…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "083efa38f7e9fe6d7b79",
+      "title": "Néroliane",
+      "url": "https://frenchbreaches.com/alertes/n-roliane-mx8ytkirwqltj0ig1er",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:31:00+00:00",
+      "desc": "Néroliane victime d'une fuite de données : Plus de 100 000 fiches clients potentiellement exposées Noms, adresses postales, numéros de téléphone et historiques de commandes : Néroliane, une entreprise française spécialisée dans les arômes naturels, serait concernée par une import…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "b28747164e9327a58aaa",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source": "The Hacker News",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:02:04+00:00",
+      "desc": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b9e90edbbeed782f4681",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA — Cybersecurity Advisories",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "desc": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear m",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "alerte"
+    },
+    {
+      "id": "7c19fb424ecb3fcc9854",
+      "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+      "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+      "source": "CNIL — Actualités",
+      "date": "2026-12-04",
+      "published": "2026-12-04T12:00:00+00:00",
+      "desc": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducation, mais aussi sur l’évolution du rôle des DPO.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "5b341a7601546984b0bf",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source": "The Hacker News",
+      "date": "2026-12-04",
+      "published": "2026-12-04T11:36:14+00:00",
+      "desc": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "6dcd4befc65ad7fc3c85",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "source": "The Hacker News",
+      "date": "2026-12-04",
+      "published": "2026-12-04T11:01:47+00:00",
+      "desc": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "1157dacd31f196fe6ca6",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04",
+      "published": "2026-12-04T10:50:25+00:00",
+      "desc": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "type": "actualite",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "879e7e53641d570389b5",
+      "title": "GitHub met au jour deux ans d’ordres liés à l’espionnage chinois",
+      "url": "https://www.cyber-securite.fr/github-met-au-jour-deux-ans-dordres-lies-a-lespionnage-chinois/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-04",
+      "published": "2026-12-04T10:36:13+00:00",
+      "desc": "Deux ans d’ordres cachés sur GitHub révèlent une opération de cyberespionnage liée à la Chine. ... Lire plus L’article GitHub met au jour deux ans d’ordres liés à l’espionnage chinois est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "400e7dc88988082ef9ea",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "date": "2026-12-04",
+      "published": "2026-12-04T09:56:39+00:00",
+      "desc": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "edc2f3c402fc8b8b6c46",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "source": "BleepingComputer",
+      "date": "2026-12-04",
+      "published": "2026-12-04T09:44:22+00:00",
+      "desc": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "eda5a8c5fe9af2796cc6",
+      "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
+      "source": "Actualités securite",
+      "date": "2026-12-04",
+      "published": "2026-12-04T09:43:39+00:00",
+      "desc": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à accélérer la transition vers la cryptographie post-quantique, les banques doivent également anticiper les conséquences d'une éventuelle rupture cryptographique sur la continuité de leurs services et la confiance de leurs clients.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
       "id": "0b41cbeabbbbc73946b4",
-      "title": "Woolworths discloses data breach affecting 14 million Australians",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
       "source": "BleepingComputer",
       "date": "2026-12-04",
       "published": "2026-12-04T08:38:40+00:00",
-      "desc": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+      "desc": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
       "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
@@ -143,6 +591,150 @@
       "category": "fuite"
     },
     {
+      "id": "236be0ffa35b50a017c8",
+      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "f0cdb74e2da78f7982ac",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "da269b6ea3ca7ef78a20",
+      "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "5bc0da8e1bc04fd06054",
+      "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "65f2b1a49d11b02a9d50",
+      "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "d858646b5b2e90dc386e",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "ea34b8bd86f08bb496b8",
+      "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "464eda0c54288b2d8743",
+      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "6c9882d4e3810f4e5594",
+      "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "b244a7f2c71590c5dc7f",
+      "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "e1a74c07597d38d68a62",
+      "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "f08ffc020f09124fa126",
+      "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00+00:00",
+      "desc": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
       "id": "c7b610eb86ea2801fd59",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
@@ -251,18 +843,6 @@
       "category": "actualite"
     },
     {
-      "id": "2fed29bcbac6f2ee5e9c",
-      "title": "Après une cyberattaque, Macompta.fr coupe l’accès à son logiciel de comptabilité et de facturation",
-      "url": "https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-03",
-      "published": "2026-12-03T17:11:02+00:00",
-      "desc": "Macompta.fr a été victime d’une cyberattaque. L’éditeur français de logiciels de comptabilité, de facturation et de paie a suspendu l’accès à sa plateforme. En parallèle, un pirate affirme avoir dérobé des factures, des IBAN et des pièces d’identité lors de l'intrusion.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "1ebd568fd76e0e9ce2ce",
       "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
       "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
@@ -309,18 +889,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "8242db387c9b908d3986",
-      "title": "Nouvelle cyberattaque en France : le fournisseur des tablettes scolaires piraté, les données des lycéens dérobées",
-      "url": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-03",
-      "published": "2026-12-03T16:00:24+00:00",
-      "desc": "La Région Sud va porter plainte après une cyberattaque chez Com Network, le prestataire qui gère les tablettes distribuées aux lycéens. Un pirate affirme en effet détenir les données de 488 000 élèves et enseignants. Le hacker a subtilisé les informations en piratant un logiciel de suivi, mais les tablettes n'ont pas été compromises.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "6c1fd7d8147122d63ba0",
@@ -395,18 +963,6 @@
       "category": "actualite"
     },
     {
-      "id": "967ac4629daa9d6473c6",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03",
-      "published": "2026-12-03T14:14:17+00:00",
-      "desc": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "9065187bebf123cfbc2b",
       "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
       "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
@@ -414,18 +970,6 @@
       "date": "2026-12-03",
       "published": "2026-12-03T14:13:09+00:00",
       "desc": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "466a4248edb08d80526b",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03",
-      "published": "2026-12-03T13:30:00+00:00",
-      "desc": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -527,6 +1071,18 @@
       "category": "alerte"
     },
     {
+      "id": "f2124a8e40713c727ad1",
+      "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
+      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+      "source": "CNIL — Actualités",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:00:00+00:00",
+      "desc": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
       "id": "212a70c506d2ffcc0ca4",
       "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
       "url": "https://www.cnil.fr/fr/air2026",
@@ -540,49 +1096,13 @@
     },
     {
       "id": "66f50e80a35aafa7e025",
-      "title": "Cyberattaque confirmée à la banque populaire BRED",
+      "title": "Cyberattaque confirmée à la Banque Populaire BRED",
       "url": "https://www.cyber-securite.fr/cyberattaque-confirmee-a-la-bred/",
       "source": "CYBER-SECURITE.FR",
       "date": "2026-12-03",
       "published": "2026-12-03T11:34:30+00:00",
-      "desc": "La BRED confirme une fuite de données après une cyberattaque. La banque alerte ses clients ... Lire plus L’article Cyberattaque confirmée à la banque populaire BRED est apparu en premier sur cyber-securite.fr .",
+      "desc": "La BRED confirme une fuite de données après une cyberattaque. La banque alerte ses clients ... Lire plus L’article Cyberattaque confirmée à la Banque Populaire BRED est apparu en premier sur cyber-securite.fr .",
       "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "ec420abb8ae0238d2c02",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03",
-      "published": "2026-12-03T11:33:14+00:00",
-      "desc": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "type": "alerte",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "959325803a69281efad5",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03",
-      "published": "2026-12-03T10:20:08+00:00",
-      "desc": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "9c5a927843bcd5336ad0",
-      "title": "WhatsApp tire la sonnette d’alarme : ces iPhone sont la cible d’une cyberattaque",
-      "url": "https://www.01net.com/actualites/whatsapp-tire-la-sonnette-dalarme-ces-iphone-sont-la-cible-dune-cyberattaque.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-03",
-      "published": "2026-12-03T10:12:48+00:00",
-      "desc": "WhatsApp alerte sur la multiplication des cyberattaques visant les iPhone vulnérables, qui peuvent être compromis sans le moindre clic ni téléchargement. Pour protéger ses utilisateurs, la plateforme de messagerie instantanée va notamment déconnecter les comptes concernés et imposer une mise à jour d’iOS.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -599,18 +1119,6 @@
       "category": "actualite"
     },
     {
-      "id": "1957f2d003881b6020ad",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03",
-      "published": "2026-12-03T09:08:34+00:00",
-      "desc": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "cb9a511461b2404841af",
       "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
       "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
@@ -623,18 +1131,6 @@
       "category": "actualite"
     },
     {
-      "id": "a07da964ca2fbdef7cd8",
-      "title": "« Dès que possible » : la NSA, Apple, Google et OpenAI lancent un avertissement commun sur le chiffrement d’Internet",
-      "url": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-03",
-      "published": "2026-12-03T08:07:27+00:00",
-      "desc": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle appellent à adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques. En miroir de la NSA, les géants de la technologie redoutent que l'IA accélère la découverte de failles dans les protections qui sécurisent aujourd'hui Internet.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "24852612e98dc17fa460",
       "title": "[Vidéo] Caméra, babyphone, frigo : comment sécuriser vos appareils connectés ?",
       "url": "https://www.cyber-securite.fr/video-camera-babyphone-frigo-comment-securiser-vos-appareils-connectes/",
@@ -642,18 +1138,6 @@
       "date": "2026-12-03",
       "published": "2026-12-03T07:37:31+00:00",
       "desc": "Pour sécuriser vos appareils connectés, quelques réglages de base suffisent, à condition de ne pas ... Lire plus L’article [Vidéo] Caméra, babyphone, frigo : comment sécuriser vos appareils connectés ? est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "8d563912e88cd0aeac50",
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03",
-      "published": "2026-12-03T07:25:58+00:00",
-      "desc": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -839,18 +1323,6 @@
       "category": "alerte"
     },
     {
-      "id": "81010b3b6959fe5ed86a",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "source": "BleepingComputer",
-      "date": "2026-12-02",
-      "published": "2026-12-02T22:32:39+00:00",
-      "desc": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "69aed05f9ac0cd3bf17a",
       "title": "EasyPara (via Shipup)",
       "url": "https://frenchbreaches.com/alertes/easypara-via-shipup-mx6jjjtyzlla3zmzys",
@@ -899,18 +1371,6 @@
       "category": "fuite"
     },
     {
-      "id": "f6dada80f143e8dbc616",
-      "title": "Cybersécurité : Sekoia intègre le premier Gartner Magic Quadrant",
-      "url": "https://www.cyber-securite.fr/sekoia-magic-quadrant-gartner-isoc/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-02",
-      "published": "2026-12-02T16:42:36+00:00",
-      "desc": "Sekoia annonce avoir été reconnue dans le premier Gartner® Magic Quadrant™ 2026 consacré aux Integrated Security Operations Center Systems. L'entreprise présente sa plateforme de sécurité ainsi que ses évolutions récentes Sekoia Elevate et Sekoia Self-Hosted.L’article Cybersécurité : Sekoia intègre le premier Gartner Magic Quadrant est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "1fe01f77475910f85fb6",
       "title": "Cyberattaque chez Autodesk : l'éditeur d'AutoCAD et de Revit menacé d'une fuite de 6,4 millions d'enregistrements, des contacts gouvernementaux et militaires concernés",
       "url": "https://frenchbreaches.com/blog/autodesk-cyberattaque-fuite-donnees-autocad-revit",
@@ -930,18 +1390,6 @@
       "date": "2026-12-02",
       "published": "2026-12-02T15:47:00+00:00",
       "desc": "Des cybercriminels revendiquent le vol de millions d'enregistrements médicaux liés à Gilead Sciences, dont des diagnostics et prescriptions de patients.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "c1295257c47fbda6a8a6",
-      "title": "Des IBAN ont été piratés : la BRED Banque Populaire confirme un vol de données",
-      "url": "https://www.01net.com/actualites/une-nouvelle-banque-francaise-a-ete-piratee-des-donnees-ont-ete-volees-ors-dune-cyberattaque.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-02",
-      "published": "2026-12-02T15:45:41+00:00",
-      "desc": "La BRED Banque Populaire confirme avoir été victime d’une cyberattaque. Par précaution, la banque a suspendu l’accès à ses services en ligne et bloqué certaines opérations. Elle annonce maintenant que des IBAN ont été piratés.",
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
@@ -1043,30 +1491,6 @@
       "category": "fuite"
     },
     {
-      "id": "6f0b7f701d38b44f81e5",
-      "title": "TZRat, un nouveau malware Android, contrôle des téléphones et diffuse l’écran des victimes",
-      "url": "https://www.cyber-securite.fr/tzrat-un-nouveau-malware-android-controle-des-telephones-et-diffuse-lecran-des-victimes/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-02",
-      "published": "2026-12-02T13:22:19+00:00",
-      "desc": "TZRat transforme un téléphone Android en outil d’espionnage mobile. Sa diffusion d’écran peut exposer des ... Lire plus L’article TZRat, un nouveau malware Android, contrôle des téléphones et diffuse l’écran des victimes est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "646636b44b8678f4451e",
-      "title": "Pourquoi les banques centrales redoutent « une panne de 24 heures » des moyens de paiement",
-      "url": "https://www.01net.com/actualites/panne-geante-paiements-carte-ia-donne-sueurs-froides-banques-centrales.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-02",
-      "published": "2026-12-02T13:20:24+00:00",
-      "desc": "Plus de 70 % des banques centrales jugent qu’une panne de 24 heures des paiements risque de nuire gravement à leur stabilité financière. En parallèle, la Banque centrale d’Australie, la Banque centrale européenne et la Banque d’Angleterre alertent sur le risque de cyberattaques animées par l'IA.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "5251872b7a3d4f1f0e0a",
       "title": "Deichmann",
       "url": "https://frenchbreaches.com/alertes/deichmann-mx65o55c757g35c41wk",
@@ -1110,18 +1534,6 @@
       "date": "2026-12-02",
       "published": "2026-12-02T11:30:00+00:00",
       "desc": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "51f11bac980e71164b59",
-      "title": "Un même kit d’attaques derrière six campagnes",
-      "url": "https://www.cyber-securite.fr/kit-attaques-meme-derriere/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-02",
-      "published": "2026-12-02T10:17:24+00:00",
-      "desc": "Les chercheurs d'Infoblox Threat Intel révèlent que six campagnes d'attaques, jusqu'alors considérées comme indépendantes, reposent sur un même kit. Celui-ci est associé à plus de 3 000 noms de domaine.L’article Un même kit d’attaques derrière six campagnes est apparu en premier sur cyber-securite.fr .",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -1389,18 +1801,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "0d28acaee3f173d6e51f",
-      "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
-      "url": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-01",
-      "published": "2026-12-01T18:00:03+00:00",
-      "desc": "Le Canada a été victime d’une cyberattaque. Selon Ottawa, les pirates auraient utilisé des outils assistés par l’intelligence artificielle pour compromettre le portail de permis d’exportation. En Suisse et en France, d’autres signalements montrent que les cyberattaques animées par l'IA se multiplient.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "5bd0ec21208719091fdc",
@@ -1679,18 +2079,6 @@
       "category": "actualite"
     },
     {
-      "id": "b595255a6529c794801a",
-      "title": "« Un territoire inconfortable et largement nouveau » : Anthropic découvre une faille dans le chiffrement qui doit résister aux ordinateurs quantiques",
-      "url": "https://www.01net.com/actualites/un-territoire-inconfortable-et-largement-nouveau-anthropic-decouvre-une-faille-dans-le-chiffrement-qui-doit-resister-aux-ordinateurs-quantiques.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-01",
-      "published": "2026-12-01T09:00:41+00:00",
-      "desc": "Après plusieurs jours de rumeurs alarmistes, Anthropic a publié quatre études sur la cryptographie. L’entreprise à l'origine de Claude a utilisé l'IA pour trouver une faiblesse théorique dans deux standards post-quantiques. Selon les experts, ces travaux ne compromettent pas les protections utilisées aujourd’hui pour protéger Internet.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "60f5397ddda86f7eb87d",
       "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
       "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
@@ -1736,18 +2124,6 @@
       "desc": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
       "type": "cve",
       "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "a8022bd7f1e128db7c0f",
-      "title": "Cyberattaque au CHU de Bordeaux : les données de patients ont été dérobées, la série noire continue",
-      "url": "https://www.01net.com/actualites/cyberattaque-chu-bordeaux-donnees-patients-derobees-serie-noire-continue.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-01",
-      "published": "2026-12-01T06:03:08+00:00",
-      "desc": "Le CHU de Bordeaux a été victime d'une cyberattaque. Des pirates ont dérobé environ 30 Go de données, dont 2 Go d'informations issues du dossier patient informatisé. L'hôpital ignore encore combien de personnes sont concernées. Une semaine plus tôt, le CHU de la Guadeloupe avait lui aussi été pris pour cible par des cybercriminels.",
-      "type": "alerte",
-      "sev": "Faible",
       "category": "actualite"
     },
     {
@@ -1961,7 +2337,7 @@
       "source": "French Breaches",
       "date": "2026-11-30",
       "published": "2026-11-30T16:10:00+00:00",
-      "desc": "Cyberattaque au CHU de Bordeaux : les données médicales de près de 4 millions de patients potentiellement dans la nature La cyberattaque ayant visé le Centre hospitalier universitaire (CHU) de Bordeaux prend une nouvelle dimension. Ce lundi 30 novembre 2026, le groupe cybercrimin…",
+      "desc": "Cyberattaque au CHU de Bordeaux : les données médicales de près de 4 millions de patients potentiellement dans la nature Mise à jour du 4 décembre 2026 à 12h00 Le CHU de Bordeaux confirme la publication sur le dark web de données personnelles et de santé concernant près de quatre…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -2023,18 +2399,6 @@
       "published": "2026-11-30T14:09:17+00:00",
       "desc": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "be4805c33c4b5e776542",
-      "title": "Des sites risquent de ne plus fonctionner sur iPhone et Mac dès aujourd’hui",
-      "url": "https://www.01net.com/actualites/des-sites-risquent-de-ne-plus-fonctionner-sur-iphone-et-mac-des-aujourdhui.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-30",
-      "published": "2026-11-30T13:02:32+00:00",
-      "desc": "Une clé de chiffrement censée compter une centaine de chiffres valait exactement 4. Ce lundi 30 novembre, les appareils Apple s’apprêtent à tourner le dos à toute une autorité de certification, et les sites à la traîne s’afficheront en erreur.",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2123,18 +2487,6 @@
       "category": "actualite"
     },
     {
-      "id": "009d4ba8262c20d540b7",
-      "title": "« Toutes vos données sont en danger » : Telegram alerte les utilisateurs d’iPhone qui n’ont pas mis à jour iOS",
-      "url": "https://www.01net.com/actualites/toutes-vos-donnees-danger-telegram-alerte-utilisateurs-diphone-qui-nont-pas-mis-a-jour-ios.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-30",
-      "published": "2026-11-30T09:01:17+00:00",
-      "desc": "Pavel Durov, le fondateur de Telegram, alerte les utilisateurs d’iPhone. Selon lui, toutes les personnes qui utilisent une ancienne version d’iOS sont actuellement « piratées à grande échelle ». C'est le moment de mettre à jour votre iPhone pour vous protéger.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "f050259bd330d896d46e",
       "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
       "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
@@ -2143,18 +2495,6 @@
       "published": "2026-11-30T08:51:11+00:00",
       "desc": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "1948ed7d933e31e0fb5a",
-      "title": "pCloud Pass a été piraté : les données de certains utilisateurs du gestionnaire de mots de passe compromises",
-      "url": "https://www.01net.com/actualites/gestionnaire-mots-passe-pcloud-pass-victime-cyberattaque.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-30",
-      "published": "2026-11-30T08:00:41+00:00",
-      "desc": "pCloud Pass a confirmé avoir été victime d’une cyberattaque ayant entraîné l’exposition des adresses mail de certains utilisateurs, tout en assurant que les mots de passe et les données stockées n’ont pas été compromis. Plusieurs zones d’ombre subsistent néanmoins, notamment concernant les alertes de connexion signalées par des utilisateurs.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2179,18 +2519,6 @@
       "published": "2026-11-30T07:30:00+00:00",
       "desc": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il est désormais utilisé par plusieurs groupes de cyberattaquants. Huit points pour mesurer la portée de cette évolution et ses conséquences pour les entreprises.",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "24f169b00ecd3122d4f1",
-      "title": "« Paiement accepté » : attention à ce SMS ou ce mail, c’est peut-être une arnaque",
-      "url": "https://www.01net.com/actualites/paiement-accepte-attention-a-ce-sms-ou-ce-mail-cest-peut-etre-une-arnaque.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-30",
-      "published": "2026-11-30T06:30:59+00:00",
-      "desc": "Une nouvelle campagne de phishing se propage par SMS et par mail. Son principe ? Les arnaqueurs font croire aux victimes qu’elles ont effectué un paiement en ligne, parfois en joignant une fausse facture. L’objectif : les inciter à cliquer sur un lien frauduleux ou à appeler un numéro de téléphone, qui n'est autre que celui de l'arnaqueur.",
-      "type": "phishing",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2267,30 +2595,6 @@
       "category": "alerte"
     },
     {
-      "id": "0a4e76a020c65b249435",
-      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-30",
-      "published": "2026-11-30T00:00:00+00:00",
-      "desc": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "12ab579caea664f5b23a",
-      "title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-30",
-      "published": "2026-11-30T00:00:00+00:00",
-      "desc": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
       "id": "2529078ed5897097fb26",
       "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
@@ -2351,18 +2655,6 @@
       "category": "fuite"
     },
     {
-      "id": "d9aa1c78ef7f685b3d40",
-      "title": "Firefox consacre un quart de ses efforts aux failles, sept mois après les 271 trouvées par Mythos",
-      "url": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-29",
-      "published": "2026-11-29T13:06:51+00:00",
-      "desc": "Les modèles d'Anthropic et d'OpenAI déterrent les failles de Firefox par centaines. Résultat, la chasse aux bugs dévore une part record du temps de ses développeurs, et le patron du navigateur s'en félicite.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "ae349cfbb70af11a38af",
       "title": "Staycation",
       "url": "https://frenchbreaches.com/alertes/staycation-mx1sglr8gy38ispo645",
@@ -2373,18 +2665,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "f6a52c9a980686f1b464",
-      "title": "« Compromis avant même d’être branché » : le botnet BADBOX est de retour, plus redoutable que jamais",
-      "url": "https://www.01net.com/actualites/compromis-avant-meme-detre-branche-le-botnet-badbox-est-de-retour-plus-redoutable-que-jamais.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-29",
-      "published": "2026-11-29T07:05:55+00:00",
-      "desc": "Le botnet BADBOX est à nouveau de retour en force. La troisième version du botnet a infecté des millions de box TV Android à prix cassé pour diffuser des publicités invisibles. Il s’agit de la plus grande fraude publicitaire jamais révélée, estiment des chercheurs en cybersécurité.",
-      "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "2ee4ced4f6745ae913e0",
@@ -2495,18 +2775,6 @@
       "category": "fuite"
     },
     {
-      "id": "ae819313be7ceefb9826",
-      "title": "Fuite géante de 2 milliards de mots de passe : le chercheur alerte les Français, « une cible plus rentable » pour les pirates",
-      "url": "https://www.01net.com/actualites/fuite-geante-de-2-milliards-de-mots-de-passe-le-chercheur-alerte-les-francais-une-cible-plus-rentable-pour-les-pirates.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-28",
-      "published": "2026-11-28T11:11:21+00:00",
-      "desc": "Jeremiah Fowler, le chercheur qui a découvert une base de 2 milliards de mots de passe volés, met en garde les Français. Interrogé par 01net, il assure que la France fait partie des pays qui intéressent le plus les pirates qui ont volé des milliards de données.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "98be6a877e81694765a1",
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -2515,18 +2783,6 @@
       "published": "2026-11-28T08:08:11+00:00",
       "desc": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "7ebb201131db20c2c3a2",
-      "title": "« Une fraude à double victime » : une nouvelle arnaque par mail déferle sur la France",
-      "url": "https://www.01net.com/actualites/une-fraude-a-double-victime-une-nouvelle-arnaque-par-mail-deferle-sur-la-france.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-28",
-      "published": "2026-11-28T07:02:03+00:00",
-      "desc": "Une nouvelle arnaque par mail fait des ravages dans le monde. Intitulée CheckoutSwitch, cette arnaque déferle actuellement sur la France. Pour arriver à leurs fins, les escrocs se font passer pour DHL ou Amazon. Après avoir collecté des petites sommes, ils redirigent l’argent vers de véritables boutiques en ligne pour toucher une commission. C'est pourquoi on parle d'une « fraude à double victime ».",
-      "type": "phishing",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2613,30 +2869,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "a061202fd8df49d87211",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "source": "The Hacker News",
-      "date": "2026-11-27",
-      "published": "2026-11-27T16:36:11+00:00",
-      "desc": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "fa0a58981c1cfb2c215a",
-      "title": "Anthropic a trouvé le moyen de piéger un Claude désobéissant",
-      "url": "https://www.01net.com/actualites/anthropic-a-trouve-le-moyen-de-pieger-un-claude-desobeissant.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-27",
-      "published": "2026-11-27T16:00:19+00:00",
-      "desc": "Anthropic a conçu Siren, un piège destiné à ses propres IA, en cas de problème. L'outil doit venir vérifier si un agent IA, comme Claude, est tenté d’enfreindre ses propres règles quand l'occasion se présente.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "06926731f4daae7702d2",
@@ -2735,18 +2967,6 @@
       "category": "fuite"
     },
     {
-      "id": "c60eeeaa334b435fe2df",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "source": "The Hacker News",
-      "date": "2026-11-27",
-      "published": "2026-11-27T11:49:34+00:00",
-      "desc": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "73d2d9d2f0d548cd4902",
       "title": "Cryptomonnaies : les données personnelles de près de 38 000 investisseurs potentiellement dérobées chez PayBitoPro",
       "url": "https://frenchbreaches.com/blog/fuite-donnees-paybitopro-piratage-cryptomonnaies-38000-utilisateurs",
@@ -2771,30 +2991,6 @@
       "category": "actualite"
     },
     {
-      "id": "982bfc2fadcbc6850a49",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "source": "The Hacker News",
-      "date": "2026-11-27",
-      "published": "2026-11-27T10:32:18+00:00",
-      "desc": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "e0efbfa6085ec312109b",
-      "title": "Victime d’une cyberattaque, l’AFP bloque une plateforme pour contrer les pirates",
-      "url": "https://www.01net.com/actualites/victime-dune-cyberattaque-lafp-bloque-une-plateforme-pour-contrer-les-pirates.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-27",
-      "published": "2026-11-27T10:11:14+00:00",
-      "desc": "L’Agence France-Presse a été visée par une cyberattaque. Dos au mur, l'AFP a coupé sa plateforme AFP Forum, utilisée par les médias pour consulter et télécharger ses contenus. Celle-ci est toujours inaccessible.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "76fd89af5bc8027b8a39",
       "title": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
@@ -2802,18 +2998,6 @@
       "date": "2026-11-27",
       "published": "2026-11-27T09:56:54+00:00",
       "desc": "99 % des entreprises utilisent des agents IA dans leurs chaînes de développement. Mais leur capacité à modifier du codeet à intervenir en production progresse plus vite que les dispositifs de sécurité, selon une étude de Palo Alto Networks.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "d8fcf47e119ce6e7da51",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News",
-      "date": "2026-11-27",
-      "published": "2026-11-27T09:29:30+00:00",
-      "desc": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -2852,18 +3036,6 @@
       "desc": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non identifiées, malgré des demandes de non-conservation des données. Parallèlement, Apple a retiré l'application de compagnons virtuels Talkie de son App Store à l'échelle mondiale le 25 novembre, en invoquant la présence de contenu sexuel, après une enquête journalistique faisant état d'échanges sexualisés entre des personnages IA et des mineurs. Aucun lien technique entre ces deux affaires n'a été établi.",
       "type": "actualite",
       "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "979e934b372966d4ae8b",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "source": "The Hacker News",
-      "date": "2026-11-27",
-      "published": "2026-11-27T06:04:20+00:00",
-      "desc": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-      "type": "alerte",
-      "sev": "Critique",
       "category": "actualite"
     },
     {
@@ -2939,150 +3111,6 @@
       "category": "fuite"
     },
     {
-      "id": "5bf924965269640b6656",
-      "title": "Agence France-Presse (AFP)",
-      "url": "https://frenchbreaches.com/alertes/agence-france-presse-afp-mwya0bfxo0fqjvarsgg",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:58:00+00:00",
-      "desc": "L'AFP victime d'une intrusion informatique, des perturbations pour de nombreux médias L'Agence France-Presse (AFP), l'une des trois plus grandes agences de presse au monde, a été victime d'une cyberattaque dans la nuit du mercredi 25 au jeudi 26 novembre 2026. L'intrusion informa…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "64422a70855fa32b8e85",
-      "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "5e2f6ca81c5d07068871",
-      "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "4d39e4efdbb805d9a2b6",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "e9a63fb36085a9656d71",
-      "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "f3cb96565327abfb9f79",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "ed79d45d38838b3a5829",
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "b7fd842cf74d1c7b7b55",
-      "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "3c022555e6a1eaf572bc",
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "f1209b9ee59656f030b3",
-      "title": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "73f0b444a921f1a79e3d",
-      "title": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-11-27",
-      "published": "2026-11-27T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans SolarWinds Serv-U. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "d25b9f86f6010f02a991",
-      "title": "Buffalo Grill (via Brevo)",
-      "url": "https://frenchbreaches.com/alertes/buffalo-grill-via-brevo-mwy2f0gsrj74f1h7yp",
-      "source": "French Breaches",
-      "date": "2026-11-26",
-      "published": "2026-11-26T21:27:00+00:00",
-      "desc": "Fuite de données chez Buffalo Grill, l'enseigne confirme un piratage chez son prestataire Brevo La célèbre chaîne française de restaurants Buffalo Grill informe ses clients avoir été victime d'une fuite de données personnelles à la suite d'un incident de cybersécurité survenu che…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "f688c12fdd7ef8148948",
       "title": "Cyberattaque chez Burger King, les données de plus de 126 000 clients potentiellement compromises",
       "url": "https://frenchbreaches.com/blog/cyberattaque-burger-king-popeyes-fuite-donnees-inception",
@@ -3092,54 +3120,6 @@
       "desc": "Le groupe Inception revendique le piratage de la maison mère de Burger King et Popeyes, menaçant de divulguer 234 Go de données concernant notamment 126 038 clients américains.",
       "type": "alerte",
       "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "fcf9c221e77a1d87314a",
-      "title": "Cyberattaque chez Mattel, le fabricant de Barbie, Hot Wheels et UNO visé par une fuite présumée de données",
-      "url": "https://frenchbreaches.com/blog/cyberattaque-mattel-barbie-hot-wheels-ransomware-inception",
-      "source": "French Breaches-blog",
-      "date": "2026-11-26",
-      "published": "2026-11-26T20:42:00+00:00",
-      "desc": "Le groupe Inception revendique le piratage de Mattel, fabricant de Barbie, Hot Wheels et UNO, et menace de divulguer 313 Go de données confidentielles.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "e57008c15821680aa7b4",
-      "title": "Cyberattaque chez McDonald's, les données de plus de 780 000 clients potentiellement compromises",
-      "url": "https://frenchbreaches.com/blog/cyberattaque-mcdonalds-fuite-donnees-ransomware-inception",
-      "source": "French Breaches-blog",
-      "date": "2026-11-26",
-      "published": "2026-11-26T20:29:00+00:00",
-      "desc": "Le groupe de pirates Inception revendique le piratage de McDonald's et menace de publier 293 Go de données concernant notamment plus de 780 000 fiches clients.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "3f05045145225799f462",
-      "title": "Cyberattaque chez GoDaddy, des données personnelles et salariales d'employés auraient été dérobées",
-      "url": "https://frenchbreaches.com/blog/cyberattaque-godaddy-fuite-donnees-ransomware-inception",
-      "source": "French Breaches-blog",
-      "date": "2026-11-26",
-      "published": "2026-11-26T20:20:00+00:00",
-      "desc": "Le groupe de pirates Inception revendique le piratage de GoDaddy et annonce la divulgation de 37,5 Go de données internes, soit 10 783 fichiers.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "24dec74d050a3419c330",
-      "title": "La FIFA a été piratée : des données personnelles et professionnelles ont été compromises",
-      "url": "https://www.01net.com/actualites/la-fifa-a-ete-piratee-des-donnees-personnelles-et-professionnelles-ont-ete-compromises.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-26",
-      "published": "2026-11-26T16:31:05+00:00",
-      "desc": "La FIFA confirme avoir été victime d’une cyberattaque. Les pirates ont eu accès à une foule de données personnelles et professionnelles à la suite de l'intrusion. Un nouveau gang spécialisé dans les attaques par ransomware, le Handsome Boys Hacking Club, revendique la cyberattaque.",
-      "type": "alerte",
-      "sev": "Haute",
       "category": "actualite"
     },
     {
@@ -3179,30 +3159,6 @@
       "category": "actualite"
     },
     {
-      "id": "e6cf64868edc091bf9fe",
-      "title": "Opco EP",
-      "url": "https://frenchbreaches.com/alertes/opco-ep-mwxj8zy3wjnpievi9j",
-      "source": "French Breaches",
-      "date": "2026-11-26",
-      "published": "2026-11-26T12:30:00+00:00",
-      "desc": "Cyberattaque chez Opco EP, un acteur majeur de la formation professionnelle en France L'Opérateur de compétences des entreprises de proximité (Opco EP), un acteur majeur du financement de la formation professionnelle et de l'apprentissage en France, annonce être confronté à un in…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "c3c767dd9ecb24c3bff3",
-      "title": "Intelcia",
-      "url": "https://frenchbreaches.com/alertes/intelcia-mwxiuvg780unulxj8n7",
-      "source": "French Breaches",
-      "date": "2026-11-26",
-      "published": "2026-11-26T12:09:00+00:00",
-      "desc": "Fuite de données chez Intelcia, des dizaines de milliers de salariés potentiellement concernés Le groupe international Intelcia, spécialisé dans les centres d'appels, la gestion de la relation client et l'externalisation des services aux entreprises, est visé par une importante f…",
-      "type": "fuite",
-      "sev": "Haute",
-      "category": "fuite"
-    },
-    {
       "id": "a11fcec8dc17d008164e",
       "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
       "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
@@ -3223,18 +3179,6 @@
       "published": "2026-11-26T10:28:36+00:00",
       "desc": "Le gestionnaire de mots de passe a subi une compromission de ses systèmes internes à la suite du piratage d'un compte GitHub d'entreprise. Si les coffres-forts chiffrés n'ont pas été affectés, des informations personnelles et des données techniques ont été exfiltrées, exposant les utilisateurs à des campagnes d'hameçonnage ciblées.",
       "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "e724affa51d245c830fb",
-      "title": "Fuite de données chez 1Password : faut-il changer vos mots de passe de toute urgence ?",
-      "url": "https://www.01net.com/actualites/fuite-de-donnees-chez-1password-faut-il-changer-vos-mots-de-passe-de-toute-urgence.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-26",
-      "published": "2026-11-26T08:33:18+00:00",
-      "desc": "Des pirates se sont introduits dans les systèmes de 1Password. Une fois à l'intérieur, ils ont dérobé les noms, les adresses e-mail et d’autres informations liées aux comptes de clients du gestionnaire de mots de passe. À la suite de cette cyberattaque, faut-il changer tous vos mots de passe ? On répond à toutes vos questions.",
-      "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -3263,78 +3207,6 @@
       "category": "actualite"
     },
     {
-      "id": "62428d940564a6db5ba1",
-      "title": "ARTEX a encore frappé : l’IA est soupçonnée d’avoir piraté un réseau de la CIA",
-      "url": "https://www.01net.com/actualites/artex-encore-frappe-ia-soupconnee-avoir-pirate-un-reseau-de-la-cia.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-26",
-      "published": "2026-11-26T05:54:52+00:00",
-      "desc": "Un réseau informatique de la CIA a été piraté. Selon le New York Times, les pirates se sont servis d’ARTEX, un outil de piratage dopé à l’IA. C'est le même outil qui est impliqué dans la cyberattaque contre la Commission européenne.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "721bbe205a21e346d26b",
-      "title": "Alexandre de Paris (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/alexandre-de-paris-via-arobases-mwwjrmysvollt2fgodc",
-      "source": "French Breaches",
-      "date": "2026-11-25",
-      "published": "2026-11-25T19:56:00+00:00",
-      "desc": "Fuite de données chez Alexandre de Paris, plus de 90 000 adresses e-mail potentiellement compromises Une nouvelle marque française est visée par une fuite de données dans le sillage du piratage de l'agence web Arobases. Ce mercredi 25 novembre 2026, un cybercriminel utilisant le…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "bd6e923310a6a7a71938",
-      "title": "Creativ'Sign (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/creativ-sign-via-arobases-mwwjnbr1k1jpsqejyl",
-      "source": "French Breaches",
-      "date": "2026-11-25",
-      "published": "2026-11-25T19:54:00+00:00",
-      "desc": "Cyberattaque chez Arobases, le spécialiste français de la signalétique Creativ'Sign à son tour visé Les publications de données potentiellement issues du piratage de l'agence web française Arobases se poursuivent. Ce mercredi 25 novembre 2026, un cybercriminel utilisant le pseudo…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "b3d54eef2bdced475744",
-      "title": "Stickers Folies (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/stickers-folies-via-arobases-mwwjjyo63fg4d75pyzb",
-      "source": "French Breaches",
-      "date": "2026-11-25",
-      "published": "2026-11-25T19:51:00+00:00",
-      "desc": "Stickers Folies visé par un piratage, plus de 28 000 empreintes de mots de passe exposées La liste des sites marchands potentiellement touchés par le piratage de l'agence web française Arobases continue de s'allonger. Ce mercredi 25 novembre 2026, un cybercriminel utilisant le ps…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "bd1a5bfa1fb81b874648",
-      "title": "Lehning (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/lehning-via-arobases-mwwjgcnamj5kgh4tljj",
-      "source": "French Breaches",
-      "date": "2026-11-25",
-      "published": "2026-11-25T19:49:00+00:00",
-      "desc": "Les laboratoires Lehning visés par un piratage, des données de clients et de pharmacies exposées Une nouvelle entreprise française du secteur de la santé potentiellement touchée par les conséquences du piratage de l'agence web Arobases. Ce mercredi 25 novembre 2026, un cybercrimi…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "87607c93d50c4f1eb4ad",
-      "title": "Idéa-Bois (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/id-a-bois-via-arobases-mwwjddyxr8usjrxqfn",
-      "source": "French Breaches",
-      "date": "2026-11-25",
-      "published": "2026-11-25T19:45:00+00:00",
-      "desc": "Idéa Bois visé par un piratage, des données clients, des factures et des mots de passe exposés Les conséquences du piratage de l'agence web française Arobases continuent de se faire sentir. Ce mercredi 25 novembre 2026, un cybercriminel utilisant le pseudonyme Chimera a annoncé s…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "f7a26bbed8933d0fdca7",
       "title": "Black Friday : les cybermenaces dopées à l'IA mettent les distributeurs sous pression",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/black-friday-les-cybermenaces-dopees-a-l-ia-mettent-les-distributeurs-sous-pression",
@@ -3347,42 +3219,6 @@
       "category": "actualite"
     },
     {
-      "id": "afd3aa516e3f6aa0256f",
-      "title": "« Code rouge » : après la panne historique d’Outlook, Microsoft déclenche l’alerte maximale",
-      "url": "https://www.01net.com/actualites/code-rouge-apres-panne-historique-outlook-microsoft-declenche-alerte-maximale.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-25",
-      "published": "2026-11-25T14:00:17+00:00",
-      "desc": "Microsoft a déclenché un « code rouge » en interne après la panne mondiale d’Outlook, de Teams et de Copilot. C’est le niveau d’alerte le plus élevé chez le géant américain. Cette mesure d'urgence doit permettre à l'éditeur de revoir en profondeur la façon dont il gère les pannes, en vue d'éviter de nouveaux incidents.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "4fd8d0d58dd05744e937",
-      "title": "Vous cherchez une PS5 ? Attention, ces annonces Vinted cachent une mauvaise surprise",
-      "url": "https://www.01net.com/actualites/vous-cherchez-une-ps5-attention-ces-annonces-vinted-cachent-une-mauvaise-surprise.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-25",
-      "published": "2026-11-25T13:00:47+00:00",
-      "desc": "Profitant de la pénurie de PS5, certains vendeurs publient sur Vinted des annonces qui semblent proposer une véritable console, mais ne vendent en réalité qu'une photo ou un dessin de cette dernière. Voici comment repérer ces annonces trompeuses et éviter de tomber dans le piège.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "20902ff33e4a15afce03",
-      "title": "Eneco",
-      "url": "https://frenchbreaches.com/alertes/eneco-mww3l5sd1gjun7n5fs7",
-      "source": "French Breaches",
-      "date": "2026-11-25",
-      "published": "2026-11-25T12:21:00+00:00",
-      "desc": "Fuite de données chez Eneco, près de 105 000 comptes clients et 90 000 IBAN exposés Mise à jour du 25 novembre 2026 à 22 h 00 — Eneco reconnaît une possible fuite de données Après avoir initialement contesté toute intrusion, Eneco indique avoir été informé par le Centre pour la c…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "c0fdeca5bfd2c130fa49",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -3393,18 +3229,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "781a922bcbd26dc4fb1c",
-      "title": "« La plus grande collection d’identifiants que j’ai découverte » : 2 milliards de mots de passe Gmail, Facebook et Netflix ont été exposés sur Internet",
-      "url": "https://www.01net.com/actualites/la-plus-grande-collection-didentifiants-que-jai-decouverte-2-milliards-de-mots-de-passe-gmail-facebook-et-netflix-ont-ete-exposes-sur-internet.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-25",
-      "published": "2026-11-25T11:30:37+00:00",
-      "desc": "Un chercheur a découvert une base de données contenant près de 2 milliards d’identifiants, totalement exposée sur Internet. Ce répertoire, dénué de protections, renferme des mots de passe Gmail, Facebook, Netflix ou PayPal, mais aussi des cookies et des identifiants pour des comptes issus de sites du dark web. Ces données sensibles ont vraisemblablement été volées par des logiciels malveillants, en particulier des infostealers.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "721d5702237ca2a8e1a2",
@@ -3438,54 +3262,6 @@
       "date": "2026-11-25",
       "published": "2026-11-25T07:00:00+00:00",
       "desc": "Les petites communes peinent encore à disposer des compétences et des ressources nécessaires pour protéger leurs systèmes d'information. Devant une commission du Sénat, l'ANSSI et le GIP ACYMA ont plaidé pour un accompagnement de proximité et une meilleure mise en commun des moyens.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "343c479172ff43ac7e21",
-      "title": "Fuite de données chez Decathlon : les informations de 163 000 clients ont été piratées",
-      "url": "https://www.01net.com/actualites/fuite-donnees-decathlon-donnees-163-000-clients-piratees.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-24",
-      "published": "2026-11-24T17:33:28+00:00",
-      "desc": "Un pirate a mis en ligne les données de plus de 163 000 fiches clients Decathlon. Le répertoire volé contient des noms, des adresses et même des consignes de livraison précises, qui mettent en danger les Français. L’enseigne confirme avoir enregistré un « accès malveillant » chez l’un de ses prestataires.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "77f95f9cd8f6e047f170",
-      "title": "9,6 sur 10 : Google corrige l’une des failles Chrome les plus graves de l’année",
-      "url": "https://www.01net.com/actualites/96-sur-10-google-corrige-lune-des-failles-chrome-les-plus-graves-de-lannee.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-24",
-      "published": "2026-11-24T17:00:26+00:00",
-      "desc": "Google déploie une nouvelle mise à jour de sécurité pour Chrome. Celle-ci corrige une faille critique qui pouvait permettre à des pirates d’exécuter du code malveillant en s'extirpant de la zone de protection du navigateur.",
-      "type": "actualite",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "b7ec001944de15e54014",
-      "title": "Un mois après le casse du siècle, les hackers de Binance accélèrent : 247 millions de dollars déjà blanchis",
-      "url": "https://www.01net.com/actualites/un-mois-apres-le-casse-du-siecle-les-hackers-de-binance-accelerent-247-millions-de-dollars-deja-blanchis.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-24",
-      "published": "2026-11-24T15:22:02+00:00",
-      "desc": "Un mois après le plus gros vol de cryptomonnaies de l’histoire, le blanchiment d'argent s’accélère. Les pirates nord-coréens qui se sont attaqués à Binance ont déjà blanchi au moins 247 millions de dollars. Alors que les hackers nord-coréens appuient sur la pédale d'accélérateur pour disparaître sur la blockchain, la justice américaine tente de récupérer plus d’un milliard de dollars.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "5ace2d927e38a58ac649",
-      "title": "Mandats d’arrêt, personnes disparues, casiers… des hackers ont piraté la base de données du FBI",
-      "url": "https://www.01net.com/actualites/mandats-darret-personnes-disparues-casiers-des-hackers-ont-pirate-la-base-de-donnees-du-fbi.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-24",
-      "published": "2026-11-24T14:33:47+00:00",
-      "desc": "Le FBI s'est retrouvé dans le viseur des cybercriminels. La police fédérale américaine enquête sur le piratage du NCIC, la base de données criminelles utilisée chaque jour par toutes les polices des États-Unis. À la surprise générale, Donald Trump y voit un « aspect positif ».",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -3587,18 +3363,6 @@
       "category": "actualite"
     },
     {
-      "id": "d64fb414cfe6c5894480",
-      "title": "Cyberattaque contre la Commission européenne : des données personnelles ont été volées, des hackers chinois sont suspectés",
-      "url": "https://www.01net.com/actualites/cyberattaque-contre-commission-europeenne-chine-soupconnee-donnees-personnelles-volees.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-11-24",
-      "published": "2026-11-24T07:59:49+00:00",
-      "desc": "On en sait un peu plus sur la cyberattaque qui a frappé la Commission européenne. Selon la Commission, les noms et adresses e-mail des utilisateurs de l’EU Academy, une plateforme de formation en ligne, ont été dérobés. En interne, Bruxelles soupçonne un groupe de pirates chinois, mandatés par Pékin.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "75ea09ea3e752e0248bf",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -3683,30 +3447,6 @@
       "category": "fuite"
     },
     {
-      "id": "d870493d91dfaf917926",
-      "title": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
-      "url": "https://www.cnil.fr/fr/48e-gpa",
-      "source": "CNIL — Actualités",
-      "date": "2026-11-20",
-      "published": "2026-11-20T12:00:00+00:00",
-      "desc": "L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont deux sur l’Intelligence artificielle lors de sa réunion annuelle de novembre 2026.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "f741d82c25bd4707f4c9",
-      "title": "Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation",
-      "url": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
-      "source": "CNIL — Actualités",
-      "date": "2026-11-20",
-      "published": "2026-11-20T12:00:00+00:00",
-      "desc": "Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de messages et fournisseurs de solutions, à effectuer un retour d’expérience jusqu’au 31 décembre 2026.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "83f9d830935347f254b9",
       "title": "Mairie de Chambourcy",
       "url": "https://frenchbreaches.com/alertes/mairie-de-chambourcy-rw_UTBoQlRVSlBWVkpEV1VCcGJtTnlZVzV6YjIw",
@@ -3719,13 +3459,13 @@
       "category": "fuite"
     },
     {
-      "id": "bf2611689a6fa7cb9958",
-      "title": "libumqtt",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+      "id": "ad267eaa2b1154828ea1",
+      "title": "Autonomy Logic OpenPLC Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
       "source": "CISA — Cybersecurity Advisories",
       "date": "2026-11-19",
       "published": "2026-11-19T12:00:00+00:00",
-      "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt <=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8.6 libumqtt libumqtt 1 Vulnerability Integer Underflow (Wrap or Wraparound) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology, Transportation Systems, Water and Wastewater Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-125132 The affected product is vulnerable to an integer underflow which may allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. Read More 1 Affected Product libumqtt libumqtt <=1.1.1 Product Status: known_affected Remediations None available The repository owners of libumqtt did not respond to CISA's request for coordination. Users are encouraged to reach out to libumqtt for support. Their GitHub page is located at https://github.com/zhaojh329/libumqtt. Additional Metrics Relevant CWE: CWE-191 Integer Underflow (Wrap or Wraparound) CVSS Version Base Score Base Severity Vector String 3.1 8.6 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H 4.0 8.8 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Joseph Devasia reported this vulnerability to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them f",
+      "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC Runtime 1 Vulnerability Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-126088 In Autonomy Logic OpenPLC Runtime versions 4.2.4 and prior, a race condition allows multiple concurrent requests to pass the existence check before any user is committed, resulting in several unauthenticated admin accounts being created. Read More 1 Affected Product Autonomy Logic OpenPLC Runtime <=4.2.4 Product Status: known_affected Remediations Vendor fix Update to OpenPLC Runtime version 4.3.0 or later. Additional Metrics Relevant CWE: CWE-362 Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') CVSS Version Base Score Base Severity Vector String 3.1 8.1 HIGH CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.2 CRITICAL CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Noureddin Lutfi reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls an",
       "type": "cve",
       "sev": "Critique",
       "category": "alerte"
@@ -3743,13 +3483,13 @@
       "category": "alerte"
     },
     {
-      "id": "ad267eaa2b1154828ea1",
-      "title": "Autonomy Logic OpenPLC Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
+      "id": "bf2611689a6fa7cb9958",
+      "title": "libumqtt",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
       "source": "CISA — Cybersecurity Advisories",
       "date": "2026-11-19",
       "published": "2026-11-19T12:00:00+00:00",
-      "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC Runtime 1 Vulnerability Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-126088 In Autonomy Logic OpenPLC Runtime versions 4.2.4 and prior, a race condition allows multiple concurrent requests to pass the existence check before any user is committed, resulting in several unauthenticated admin accounts being created. Read More 1 Affected Product Autonomy Logic OpenPLC Runtime <=4.2.4 Product Status: known_affected Remediations Vendor fix Update to OpenPLC Runtime version 4.3.0 or later. Additional Metrics Relevant CWE: CWE-362 Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') CVSS Version Base Score Base Severity Vector String 3.1 8.1 HIGH CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.2 CRITICAL CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Noureddin Lutfi reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls an",
+      "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt <=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8.6 libumqtt libumqtt 1 Vulnerability Integer Underflow (Wrap or Wraparound) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology, Transportation Systems, Water and Wastewater Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-125132 The affected product is vulnerable to an integer underflow which may allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. Read More 1 Affected Product libumqtt libumqtt <=1.1.1 Product Status: known_affected Remediations None available The repository owners of libumqtt did not respond to CISA's request for coordination. Users are encouraged to reach out to libumqtt for support. Their GitHub page is located at https://github.com/zhaojh329/libumqtt. Additional Metrics Relevant CWE: CWE-191 Integer Underflow (Wrap or Wraparound) CVSS Version Base Score Base Severity Vector String 3.1 8.6 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H 4.0 8.8 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Joseph Devasia reported this vulnerability to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet . Locate control system networks and remote devices behind firewalls and isolating them f",
       "type": "cve",
       "sev": "Critique",
       "category": "alerte"
@@ -3779,61 +3519,13 @@
       "category": "alerte"
     },
     {
-      "id": "b408794a3196e1df425e",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
+      "id": "2b90ef71fb0880376bf8",
+      "title": "Critical Java Vulnerability Requires Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
       "source": "CISA — Cybersecurity Advisories",
       "date": "2026-11-17",
       "published": "2026-11-17T12:00:00+00:00",
-      "desc": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information The following versions of Siemens RUGGEDCOM APE1808 are affected: RUGGEDCOM APE1808 vers:all/* (CVE-2026-106175) CVSS Vendor Equipment v3 2.3 Siemens RUGGEDCOM APE1808 1 Vulnerability Double Free Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-106175 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Read More 1 Affected Product RUGGEDCOM APE1808 with Fortinet NGFW Product Status: known_affected Remediations Vendor fix Update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information Additional Metrics Relevant CWE: CWE-415 Double Free CVSS Version Base Score Base Severity Vector String 3.1 2.3 LOW CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure the environment according to Siemens' operational guidelines for Industrial Security (Download: https://www.siemens.com/cert/operational-guidelines-industrial-",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "alerte"
-    },
-    {
-      "id": "986d782997068f3c61b8",
-      "title": "Dorsett Controls InfoScan",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "source": "CISA — Cybersecurity Advisories",
-      "date": "2026-11-17",
-      "published": "2026-11-17T12:00:00+00:00",
-      "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett Controls InfoScan are affected: InfoScan <=1.45.0 (CVE-2026-117659, CVE-2026-120157, CVE-2026-120255, CVE-2026-120260, CVE-2026-120271, CVE-2026-120298) CVSS Vendor Equipment v3 8.1 Dorsett Controls InfoScan 5 Vulnerabilities Improper Certificate Validation, Exposure of Sensitive System Information to an Unauthorized Control Sphere, Use of Hard-coded Cryptographic Key, Missing Authentication for Critical Function, Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-117659 The InfoScan Electron desktop client improperly handles TLS certificate errors by accepting certificates without validating their trustworthiness. The client also configures Electron with nodeIntegration enabled, contextIsolation disabled, and webSecurity disabled. These settings weaken the client’s security boundaries. An attacker who is able to intercept or manipulate network communications may be able to present an untrusted certificate without the application rejecting the connection. Read More 1 Affected Product Dorsett Controls InfoScan <=1.45.0 Product Status: known_affected Remediations Vendor fix Dorsett Controls recommends updating affected versions of InfoScan to v1.46 or higher. To install the security patch, user administrators will need to log in to InfoScan and select System Maintenance from the menu. ",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "alerte"
-    },
-    {
-      "id": "37902359fb183e156991",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "CISA — Cybersecurity Advisories",
-      "date": "2026-11-17",
-      "published": "2026-11-17T12:00:00+00:00",
-      "desc": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "fae4ec42780a6b53cc83",
-      "title": "Siemens meta-iot2050",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-      "source": "CISA — Cybersecurity Advisories",
-      "date": "2026-11-17",
-      "published": "2026-11-17T12:00:00+00:00",
-      "desc": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens meta-iot2050 are affected: meta-iot2050 vers:intdot/>=01.03.01 (CVE-2026-109830) CVSS Vendor Equipment v3 7.3 Siemens meta-iot2050 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-109830 Affected devices take parts from a configuration file and execute them unchecked. This could allow an attacker which is able to manipulate the configuration file to make the user execute arbitrary code on the device. Read More 1 Affected Product meta-iot2050 >= V01.03.01 Product Status: known_affected Remediations None available Currently no fix is available Additional Metrics Relevant CWE: CWE-78 Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') CVSS Version Base Score Base Severity Vector String 3.1 7.3 HIGH CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure ",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "alerte"
-    },
-    {
-      "id": "f61efca8f592b87c7c09",
-      "title": "Siemens Mendix Studio Pro",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "source": "CISA — Cybersecurity Advisories",
-      "date": "2026-11-17",
-      "published": "2026-11-17T12:00:00+00:00",
-      "desc": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix Studio Pro are affected: Mendix Studio Pro 11 vers:intdot/>=11.15.0|<11.16.0 (CVE-2026-112136, CVE-2026-112137) Mendix Studio Pro 11.12 vers:intdot/>=11.12.6|<11.12.7 (CVE-2026-112136, CVE-2026-112137) CVSS Vendor Equipment v3 8.8 Siemens Mendix Studio Pro 11 2 Vulnerabilities Binding to an Unrestricted IP Address, Cross-Site Request Forgery (CSRF) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-112136 The affected products MCP Server does not properly restrict its HTTP listener to the loopback interface, leaving it potentially exposed to remote systems. This could allow an attacker with network access to interact with the MCP Server remotely. Read More 2 Affected Products Mendix Studio Pro 11 >= V11.15.0 < V11.16.0 Product Status: known_affected Remediations Mitigation Maintain strict inbound firewall policies (such as Windows Defender Firewall) blocking external traffic on port 7782. This is already the case by default on standard Windows installations. If remote access is required, restrict traffic via a secure, authenticated channel (e.g., a VPN or SSH tunnel) rather than opening direct inbound firewall rules. Vendor fix Update to V11.16.0 or later version Mendix ",
+      "desc": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938 . This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution. Actions to take CISA urges organizations to take the following actions: Identify affected Java installations. Review your software inventory for JDKs and Java runtimes, including those bundled with third-party applications or included in container images and appliances. Note: JDKs and Java runtimes may not appear as separate entries in software inventories. Apply relevant Java and vendor patches as soon as they are available, prioritizing internet-facing systems. If immediate patching is not feasible, implement temporary compensating controls, such as restricting and validating Base64 input at the application boundary, enforcing input-size limits, and limiting unauthenticated access. Review Oracle’s security advisory for guidance on patching and affected products and versions. Monitor for indicators of suspicious activity, including rogue runtimes, unexpected JVM crashes, and suspicious Java processes. Resources CISA urges network defenders to review the following resource and apply necessary updates: Vendor Guidance Oracle’s Security Advisory: Critical Security Patch Update – November 2026 Disclaimer The information in this report is being provided “as is” for informational purposes only. CISA does not endorse any commercial entity, product, company, or service, including any entities, products, or services linked within this document. Any referen",
       "type": "cve",
       "sev": "Critique",
       "category": "alerte"
@@ -3851,15 +3543,51 @@
       "category": "alerte"
     },
     {
-      "id": "2b90ef71fb0880376bf8",
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+      "id": "b408794a3196e1df425e",
+      "title": "Siemens RUGGEDCOM APE1808",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
       "source": "CISA — Cybersecurity Advisories",
       "date": "2026-11-17",
       "published": "2026-11-17T12:00:00+00:00",
-      "desc": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938 . This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution. Actions to take CISA urges organizations to take the following actions: Identify affected Java installations. Review your software inventory for JDKs and Java runtimes, including those bundled with third-party applications or included in container images and appliances. Note: JDKs and Java runtimes may not appear as separate entries in software inventories. Apply relevant Java and vendor patches as soon as they are available, prioritizing internet-facing systems. If immediate patching is not feasible, implement temporary compensating controls, such as restricting and validating Base64 input at the application boundary, enforcing input-size limits, and limiting unauthenticated access. Review Oracle’s security advisory for guidance on patching and affected products and versions. Monitor for indicators of suspicious activity, including rogue runtimes, unexpected JVM crashes, and suspicious Java processes. Resources CISA urges network defenders to review the following resource and apply necessary updates: Vendor Guidance Oracle’s Security Advisory: Critical Security Patch Update – November 2026 Disclaimer The information in this report is being provided “as is” for informational purposes only. CISA does not endorse any commercial entity, product, company, or service, including any entities, products, or services linked within this document. Any referen",
+      "desc": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information The following versions of Siemens RUGGEDCOM APE1808 are affected: RUGGEDCOM APE1808 vers:all/* (CVE-2026-106175) CVSS Vendor Equipment v3 2.3 Siemens RUGGEDCOM APE1808 1 Vulnerability Double Free Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-106175 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Read More 1 Affected Product RUGGEDCOM APE1808 with Fortinet NGFW Product Status: known_affected Remediations Vendor fix Update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information Additional Metrics Relevant CWE: CWE-415 Double Free CVSS Version Base Score Base Severity Vector String 3.1 2.3 LOW CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure the environment according to Siemens' operational guidelines for Industrial Security (Download: https://www.siemens.com/cert/operational-guidelines-industrial-",
       "type": "cve",
       "sev": "Critique",
+      "category": "alerte"
+    },
+    {
+      "id": "f61efca8f592b87c7c09",
+      "title": "Siemens Mendix Studio Pro",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+      "source": "CISA — Cybersecurity Advisories",
+      "date": "2026-11-17",
+      "published": "2026-11-17T12:00:00+00:00",
+      "desc": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix Studio Pro are affected: Mendix Studio Pro 11 vers:intdot/>=11.15.0|<11.16.0 (CVE-2026-112136, CVE-2026-112137) Mendix Studio Pro 11.12 vers:intdot/>=11.12.6|<11.12.7 (CVE-2026-112136, CVE-2026-112137) CVSS Vendor Equipment v3 8.8 Siemens Mendix Studio Pro 11 2 Vulnerabilities Binding to an Unrestricted IP Address, Cross-Site Request Forgery (CSRF) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-112136 The affected products MCP Server does not properly restrict its HTTP listener to the loopback interface, leaving it potentially exposed to remote systems. This could allow an attacker with network access to interact with the MCP Server remotely. Read More 2 Affected Products Mendix Studio Pro 11 >= V11.15.0 < V11.16.0 Product Status: known_affected Remediations Mitigation Maintain strict inbound firewall policies (such as Windows Defender Firewall) blocking external traffic on port 7782. This is already the case by default on standard Windows installations. If remote access is required, restrict traffic via a secure, authenticated channel (e.g., a VPN or SSH tunnel) rather than opening direct inbound firewall rules. Vendor fix Update to V11.16.0 or later version Mendix ",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "alerte"
+    },
+    {
+      "id": "fae4ec42780a6b53cc83",
+      "title": "Siemens meta-iot2050",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
+      "source": "CISA — Cybersecurity Advisories",
+      "date": "2026-11-17",
+      "published": "2026-11-17T12:00:00+00:00",
+      "desc": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens meta-iot2050 are affected: meta-iot2050 vers:intdot/>=01.03.01 (CVE-2026-109830) CVSS Vendor Equipment v3 7.3 Siemens meta-iot2050 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-109830 Affected devices take parts from a configuration file and execute them unchecked. This could allow an attacker which is able to manipulate the configuration file to make the user execute arbitrary code on the device. Read More 1 Affected Product meta-iot2050 >= V01.03.01 Product Status: known_affected Remediations None available Currently no fix is available Additional Metrics Relevant CWE: CWE-78 Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') CVSS Version Base Score Base Severity Vector String 3.1 7.3 HIGH CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure ",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "alerte"
+    },
+    {
+      "id": "37902359fb183e156991",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA — Cybersecurity Advisories",
+      "date": "2026-11-17",
+      "published": "2026-11-17T12:00:00+00:00",
+      "desc": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "type": "cve",
+      "sev": "Faible",
       "category": "alerte"
     },
     {
@@ -3870,6 +3598,18 @@
       "date": "2026-11-17",
       "published": "2026-11-17T12:00:00+00:00",
       "desc": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Please also have a look on following Software Field Bulletins: Teamcenter: https://support.sw.siemens.com/en-US/knowledge-base/PL8869204 Polarion: https://support.sw.siemens.com/en-US/knowledge-base/PL8869197 Manufacturing Operations Center (Opcenter) and Process Preparation X: https://support.sw.siemens.com/en-US/knowledge-base/PL8869211 Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Software Products are affected: HyperLynx vers:all/* (CVE-2026-111497) Innexis Architecture Native Acceleration 2026 vers:all/* (CVE-2026-111497) Insights Hub vers:all/* (CVE-2026-111497) Opcenter Connect Electronics vers:all/* (CVE-2026-111497) Opcenter Connect MOM vers:all/* (CVE-2026-111497) Opcenter Execution Core vers:all/* (CVE-2026-111497) Opcenter Execution Discrete vers:all/* (CVE-2026-111497) Opcenter Execution Foundation vers:all/* (CVE-2026-111497) Opcenter Execution Pharma vers:all/* (CVE-2026-111497) Opcenter Execution Process vers:all/* (CVE-2026-111497) Opcenter Intelligence vers:all/* (CVE-2026-111497) Opcenter Intra Plant Logistics vers:all/* (CVE-2026-111497) Opcenter Quality vers:all/* (CVE-2026-111497) Opcenter RDnL vers:all/* (CVE-2026-111497) Opcenter X vers:all/* (CVE-2026-111497) PADS Pro Essentials ve",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "alerte"
+    },
+    {
+      "id": "986d782997068f3c61b8",
+      "title": "Dorsett Controls InfoScan",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
+      "source": "CISA — Cybersecurity Advisories",
+      "date": "2026-11-17",
+      "published": "2026-11-17T12:00:00+00:00",
+      "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett Controls InfoScan are affected: InfoScan <=1.45.0 (CVE-2026-117659, CVE-2026-120157, CVE-2026-120255, CVE-2026-120260, CVE-2026-120271, CVE-2026-120298) CVSS Vendor Equipment v3 8.1 Dorsett Controls InfoScan 5 Vulnerabilities Improper Certificate Validation, Exposure of Sensitive System Information to an Unauthorized Control Sphere, Use of Hard-coded Cryptographic Key, Missing Authentication for Critical Function, Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-117659 The InfoScan Electron desktop client improperly handles TLS certificate errors by accepting certificates without validating their trustworthiness. The client also configures Electron with nodeIntegration enabled, contextIsolation disabled, and webSecurity disabled. These settings weaken the client’s security boundaries. An attacker who is able to intercept or manipulate network communications may be able to present an untrusted certificate without the application rejecting the connection. Read More 1 Affected Product Dorsett Controls InfoScan <=1.45.0 Product Status: known_affected Remediations Vendor fix Dorsett Controls recommends updating affected versions of InfoScan to v1.46 or higher. To install the security patch, user administrators will need to log in to InfoScan and select System Maintenance from the menu. ",
       "type": "cve",
       "sev": "Critique",
       "category": "alerte"
@@ -3894,18 +3634,6 @@
       "date": "2026-11-17",
       "published": "2026-11-17T12:00:00+00:00",
       "desc": "View CSAF Summary The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC are affected: SIMATIC BATCH V9.1 vers:all/* (CVE-2026-58114) SIMATIC Information Server 2020 vers:all/* (CVE-2026-58114) SIMATIC Information Server 2022 vers:all/* (CVE-2026-58114) SIMATIC PCS 7 V9.1 vers:all/* (CVE-2026-58114) SIMATIC Process Historian 2020 vers:all/* (CVE-2026-58114) SIMATIC Process Historian 2022 vers:all/* (CVE-2026-58114) SIMATIC WinCC Runtime Professional V17 vers:all/* (CVE-2026-58114) SIMATIC WinCC Runtime Professional V18 vers:all/* (CVE-2026-58114) SIMATIC WinCC Runtime Professional V19 vers:all/* (CVE-2026-58114) SIMATIC WinCC Runtime Professional V20 vers:all/* (CVE-2026-58114) SIMATIC WinCC Runtime Professional V21 vers:all/* (CVE-2026-58114) SIMATIC WinCC V7.5 vers:all/* (CVE-2026-58114) SIMATIC WinCC V8.0 vers:all/* (CVE-2026-58114) SIMATIC WinCC V8.1 vers:all/* (CVE-2026-58114) CVSS Vendor Equipment v3 7.5 Siemens SIMATIC BATCH V9.1 1 Vulnerability Weak Authentication Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-58114 Affected systems do not properly secure their remote user authentication with the deprecated NTLM protocol. This could allow unauthenticated remote attackers, who have achieved a machine in the middle position, to relay NTLM authentication and impersonate a legitimate user. The potential impact depends on the s",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "alerte"
-    },
-    {
-      "id": "3989b95c68b62c6d091e",
-      "title": "Siemens Simcenter Femap",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
-      "source": "CISA — Cybersecurity Advisories",
-      "date": "2026-11-17",
-      "published": "2026-11-17T12:00:00+00:00",
-      "desc": "View CSAF Summary Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and recommends to update to the latest version. The following versions of Siemens Simcenter Femap are affected: Simcenter Femap vers:intdot/<2606.0002 (CVE-2026-64629) CVSS Vendor Equipment v3 7.8 Siemens Simcenter Femap 1 Vulnerability Out-of-bounds Read Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-64629 The affected applications contains an out of bounds read vulnerability while parsing specially crafted X_T files. This could allow an attacker to execute code in the context of the current process. Read More 1 Affected Product Simcenter Femap < V2606.0002 Product Status: known_affected Remediations Vendor fix Update to V2606.0002 or later version Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure the environment according to Siemens' operational guidelines for Industrial Security (Download: https://www.siemens.com/cert/operational-guidelines-industrial-security), and to follow the recommendations in the product manual",
       "type": "cve",
       "sev": "Critique",
       "category": "alerte"
