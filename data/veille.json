@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:58:05.590150+00:00",
+  "generated_at": "2026-12-05T23:39:49.199166+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,222 @@
     }
   ],
   "items": [
+    {
+      "id": "5d37b9ed046d3d0e5888",
+      "title": "Vous avez réservé un hôtel pour les vacances ? Attention à ces arnaques sur WhatsApp",
+      "url": "https://frenchbreaches.com/blog/reservations-hotels-cyberattaques-arnaques-whatsapp",
+      "source": "French Breaches-blog",
+      "date": "2026-12-05",
+      "published": "2026-12-05T22:01:00+00:00",
+      "desc": "Les cyberattaques visant les logiciels de réservation hôtelière se multiplient, exposant les voyageurs à des arnaques sur WhatsApp.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "ef0b9a78dee19e071124",
+      "title": "Hotelnet",
+      "url": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T21:41:00+00:00",
+      "desc": "Des voyageurs ciblés par des arnaques sur WhatsApp après le piratage de Hotelnet Vous avez récemment réservé une chambre d'hôtel ? Méfiez-vous des messages vous invitant à confirmer votre séjour ou à effectuer un paiement. Hotelnet, prestataire de solutions de réservation hôteliè…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "1d7f7d0cc42f2fb80373",
+      "title": "D-EDGE",
+      "url": "https://frenchbreaches.com/alertes/d-edge-mxaxtm70xpo0booj2jp",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T21:36:00+00:00",
+      "desc": "Réservations d'hôtels : une nouvelle fuite de données expose les voyageurs à des escroqueries Le secteur hôtelier est de nouveau frappé par une cyberattaque. D-EDGE, entreprise française spécialisée dans les solutions de réservation hôtelière et filiale du groupe Accor, a été vic…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "15ba44b7ef14057ec540",
+      "title": "Cyberattaque : des cartes-cadeaux bloquées chez de grandes enseignes à quelques semaines de Noël",
+      "url": "https://frenchbreaches.com/blog/intersolve-cyberattaque-cartes-cadeaux-france",
+      "source": "French Breaches-blog",
+      "date": "2026-12-05",
+      "published": "2026-12-05T21:10:00+00:00",
+      "desc": "Le piratage d'Intersolve perturbe la vente et l'utilisation de cartes-cadeaux en Europe, notamment en France, à quelques semaines de Noël.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "d82a403de19bd83fdeea",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-05",
+      "published": "2026-12-05T20:33:30+00:00",
+      "desc": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "58f33c5158d0277e41c8",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source": "BleepingComputer",
+      "date": "2026-12-05",
+      "published": "2026-12-05T19:29:11+00:00",
+      "desc": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "5c77d82f12d5ea516aad",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "published": "2026-12-05T18:12:30+00:00",
+      "desc": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "33caa3a8d53fdb2e80b7",
+      "title": "Les produits Naturels (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/les-produits-naturels-via-arobases-mxapf873iewlm5z1wr",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T17:44:00+00:00",
+      "desc": "Des milliers de clients de la boutique Les Produits Naturels victimes d'une fuite de données La boutique en ligne Les Produits Naturels, spécialisée dans la vente de produits naturels de santé et de bien-être, est visée par une importante fuite de données. Plus de 6,3 millions d'…",
+      "type": "fuite",
+      "sev": "Haute",
+      "category": "fuite"
+    },
+    {
+      "id": "8a5ee009d45346320caf",
+      "title": "123-Magnet (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/123-magnet-via-arobases-mxapbwfsj19bbiu4j19",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T17:41:00+00:00",
+      "desc": "Les données de milliers de clients de 123 Magnet mises en vente sur un forum cybercriminel L'entreprise française 123 Magnet, spécialisée dans la fabrication et la vente d'aimants personnalisés et de supports publicitaires magnétiques, est visée par une importante fuite de donnée…",
+      "type": "fuite",
+      "sev": "Haute",
+      "category": "fuite"
+    },
+    {
+      "id": "3ccc371bffd4038af5fa",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "published": "2026-12-05T17:28:53+00:00",
+      "desc": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "type": "actualite",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "1c4c8c056e637531f1eb",
+      "title": "Un Jour un Homme (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/un-jour-un-homme-via-arobases-mxao8x0ohagbyc7yrmw",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T17:11:00+00:00",
+      "desc": "Un Jour Un Homme : plus de 37 000 adresses e-mail exposées après le piratage d'Arobases La boutique en ligne Un Jour Un Homme, spécialisée dans la vente de produits de rasage, de soins et de cosmétiques pour hommes, est à son tour concernée par une fuite de données liée au pirata…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "0bfed748f5576c3691eb",
+      "title": "Toys Shopping (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/toys-shopping-via-arobases-mxao3r1ucs57q4zd5iu",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T17:07:00+00:00",
+      "desc": "Toys Shopping : près de 22 000 adresses e-mail exposées après le piratage d'Arobases Les conséquences de la cyberattaque visant le prestataire informatique Arobases continuent de s'étendre. Toys Shopping, boutique en ligne spécialisée dans la vente de véhicules miniatures et de m…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "d987db7d395ac723b212",
+      "title": "La Boîte à Pizza",
+      "url": "https://frenchbreaches.com/alertes/la-bo-te-pizza-mxanzds5c9knyusgklt",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T17:04:00+00:00",
+      "desc": "La Boîte à Pizza : les données de plus de 21 000 clients potentiellement exposées La chaîne française de restauration La Boîte à Pizza est visée par une importante fuite de données. Des milliers de coordonnées personnelles et d'informations relatives aux commandes et aux livraiso…",
+      "type": "fuite",
+      "sev": "Haute",
+      "category": "fuite"
+    },
+    {
+      "id": "6bfa32204bd1b5c214ef",
+      "title": "Technique Extrême (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/technique-extr-me-via-arobases-mxanvv50lvjele04uh",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T17:01:00+00:00",
+      "desc": "Technique Extrême : plus de 19 000 adresses e-mail divulguées après une cyberattaque Le spécialiste des équipements de sports de montagne Technique Extrême est à son tour concerné par une fuite de données liée au piratage du prestataire informatique Arobases. Une base de données…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "f594ab8ce34e1cdae5d0",
+      "title": "Containers du Monde (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/containers-du-monde-via-arobases-mxansdqtdvcqqu65ekp",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T16:59:00+00:00",
+      "desc": "Containers du Monde : des milliers de données clients divulguées après le piratage d'Arobases Une nouvelle boutique en ligne est touchée par les conséquences du piratage du prestataire informatique Arobases. Containers du Monde, enseigne spécialisée dans la vente de meubles et d'…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "591f010d13e143b39edd",
+      "title": "Beauty Success",
+      "url": "https://frenchbreaches.com/alertes/beauty-success-mxan7aj43mmofkfhzw6",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T16:42:00+00:00",
+      "desc": "Beauty Success : les données personnelles de près de 2 000 clients potentiellement compromises L'enseigne française de parfumerie et de cosmétiques Beauty Success serait victime d'une fuite de données. Un cybercriminel revendique la publication d'une partie de sa base de données…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "d30382a2644cf1628b45",
+      "title": "Kha Home Design (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/kha-home-design-via-arobases-mxan3q90qe6gb5je45",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T16:38:00+00:00",
+      "desc": "Fuite de données : des milliers de clients de Kha Home Design exposés après le piratage de son prestataire Kha Home Design, boutique en ligne spécialisée dans la vente de mobilier design et de meubles en teck massif, est concernée par une fuite de données à la suite du piratage d…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "2f1e07f4ee29d656fb08",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "BleepingComputer",
+      "date": "2026-12-05",
+      "published": "2026-12-05T15:05:15+00:00",
+      "desc": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "4b90ab3fb68d1491501b",
       "title": "Piraté par un logiciel espion ? Changer de mot de passe ne suffit pas, voici le geste qui compte",
@@ -971,18 +1187,6 @@
       "category": "alerte"
     },
     {
-      "id": "c7b610eb86ea2801fd59",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03",
-      "published": "2026-12-03T22:14:03+00:00",
-      "desc": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "78707e61c5ab3297b1e0",
       "title": "IPTV illégale : 25 000 abonnés dans le viseur de la justice après le démantèlement d'un vaste réseau",
       "url": "https://frenchbreaches.com/blog/iptv-illegale-demantelement-reseau-25000-abonnes-justice",
@@ -992,30 +1196,6 @@
       "desc": "Un vaste réseau d'IPTV illégale démantelé en Europe : 165 serveurs fermés, 28 millions d'euros de revenus présumés et 25 000 abonnés recensés.",
       "type": "actualite",
       "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "0798c9cecb2de173ab4a",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03",
-      "published": "2026-12-03T21:39:06+00:00",
-      "desc": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "f991532b4282572cff74",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "source": "BleepingComputer",
-      "date": "2026-12-03",
-      "published": "2026-12-03T21:04:26+00:00",
-      "desc": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "type": "actualite",
-      "sev": "Critique",
       "category": "actualite"
     },
     {
@@ -2711,18 +2891,6 @@
       "category": "actualite"
     },
     {
-      "id": "5ece0a54bb2e2a81b57f",
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "source": "The Hacker News",
-      "date": "2026-11-30",
-      "published": "2026-11-30T12:23:02+00:00",
-      "desc": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "544f0d249b1785e76a6e",
       "title": "Bouygues Immobilier (via Maileva)",
       "url": "https://frenchbreaches.com/alertes/bouygues-immobilier-via-maileva-mx387jml33bjsbksk2m",
@@ -2733,18 +2901,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "a36856f16695a8531784",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "source": "The Hacker News",
-      "date": "2026-11-30",
-      "published": "2026-11-30T12:04:14+00:00",
-      "desc": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "1a4a41cfd9dea6d0b71b",
@@ -3155,54 +3311,6 @@
       "category": "fuite"
     },
     {
-      "id": "308978146521b51c81f7",
-      "title": "Interservices",
-      "url": "https://frenchbreaches.com/alertes/interservices-mwzgv6ijdu9au08bzil",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T20:57:00+00:00",
-      "desc": "Cyberattaque chez Interservices, les IBAN des clients exposés La coopérative française Interservices, spécialisée dans les services à la personne, informe ses clients d'une cyberattaque survenue chez l'un de ses prestataires informatiques. Des données personnelles, des mots de pa…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "0add6e1bdad98b468825",
-      "title": "Transports publics genevois (TPG)",
-      "url": "https://frenchbreaches.com/alertes/transports-publics-genevois-tpg-mwzgkl02ntydadgyx2o",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T20:50:00+00:00",
-      "desc": "Cyberattaque chez les TPG, les données des voyageurs compromises Les Transports publics genevois (TPG) ont confirmé ce vendredi 27 novembre 2026 avoir été victimes d'un incident de sécurité informatique à l'origine d'une fuite de données personnelles. Des informations concernant…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "7db403930734ea1b800e",
-      "title": "L’Union européenne de radio-télévision piratée, les données de ses utilisateurs potentiellement compromises",
-      "url": "https://frenchbreaches.com/blog/uer-ebu-cyberattaque-fuite-donnees-eurovision-medias",
-      "source": "French Breaches-blog",
-      "date": "2026-11-27",
-      "published": "2026-11-27T17:03:00+00:00",
-      "desc": "L’Union européenne de radio-télévision (UER), organisatrice de l’Eurovision, confirme une cyberattaque contre sa plateforme collaborative EBU Workspace.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "2a6dd700300059739ad7",
-      "title": "MEETT",
-      "url": "https://frenchbreaches.com/alertes/meett-mwz859tb4pp7h5a6wc",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T16:54:00+00:00",
-      "desc": "Cyberattaque au MEETT de Toulouse, les mots de passe dérobés Le MEETT, parc des expositions et centre de conventions et congrès de Toulouse, informe ses clients d'une fuite de données personnelles à la suite d'une cyberattaque ayant touché l'un de ses prestataires de billetterie…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "fa0a58981c1cfb2c215a",
       "title": "Anthropic a trouvé le moyen de piéger un Claude désobéissant",
       "url": "https://www.01net.com/actualites/anthropic-a-trouve-le-moyen-de-pieger-un-claude-desobeissant.html",
@@ -3213,18 +3321,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "06926731f4daae7702d2",
-      "title": "pCloud",
-      "url": "https://frenchbreaches.com/alertes/pcloud-mwz53ie4gcug4o2h6y",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T15:29:00+00:00",
-      "desc": "Le géant suisse pCloud victime d’une cyberattaque, son gestionnaire de mots de passe ciblé par des pirates pCloud, le spécialiste suisse du stockage de fichiers en ligne qui revendique plus de 24 millions d'utilisateurs dans le monde, confirme avoir été victime d'une cyberattaque…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "17b0d4c032327ddaaae1",
@@ -3249,42 +3345,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "bf46894e5f6547ef5046",
-      "title": "L’armée de l’air américaine victime d’une cyberattaque, des données militaires sensibles potentiellement compromises",
-      "url": "https://frenchbreaches.com/blog/us-air-force-cyberattaque-cloud-one-piratage-donnees-militaires",
-      "source": "French Breaches-blog",
-      "date": "2026-11-27",
-      "published": "2026-11-27T14:39:00+00:00",
-      "desc": "Des pirates ont infiltré Cloud One, une plateforme stratégique de l’armée de l’air américaine hébergeant des données militaires, logistiques et du personnel.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "253d9939ecba68958e4c",
-      "title": "Infflux",
-      "url": "https://frenchbreaches.com/alertes/infflux-mwz33kx9e08t6py620m",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T14:33:00+00:00",
-      "desc": "Cyberattaque chez Infflux, un fournisseur informatique de Carrefour, L’Oréal et Chronopost visé par des pirates Infflux, l'un des principaux éditeurs français de logiciels de gestion logistique, est visé par une revendication de cyberattaque du groupe de ransomware The Gentlemen.…",
-      "type": "alerte",
-      "sev": "Haute",
-      "category": "fuite"
-    },
-    {
-      "id": "1c45bd30cdd2799191bf",
-      "title": "ParuVendu",
-      "url": "https://frenchbreaches.com/alertes/paruvendu-mwz0kuc607gk9tp9vlx",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T13:22:00+00:00",
-      "desc": "Fuite de données chez ParuVendu, le célèbre site de petites annonces alerte ses utilisateurs Le célèbre site français de petites annonces ParuVendu a été victime d'une cyberattaque ayant entraîné un accès non autorisé aux données personnelles de ses utilisateurs. L'entreprise a c…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "a939823268298b2351a6",
@@ -3369,66 +3429,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "c40d68adc401ab071fae",
-      "title": "Groupe de Saint-Louis (via Softway Medical)",
-      "url": "https://frenchbreaches.com/alertes/groupe-de-saint-louis-via-softway-medical-mwyetqg8fr2yvwbf4i",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T03:13:00+00:00",
-      "desc": "Fuite de données dans le Haut-Rhin, les patients des centres de radiologie de Saint-Louis concernés Les établissements de santé touchés par des cyberattaques chez leurs prestataires informatiques continuent de se faire connaître. Le Groupe d'imagerie médicale de Saint-Louis, égal…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "7d654956ee5c24d0e30d",
-      "title": "Groupe de Chelles (via Softway Medical)",
-      "url": "https://frenchbreaches.com/alertes/groupe-de-chelles-via-softway-medical-mwyeiu6sm9qr1pnrcqs",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T03:05:00+00:00",
-      "desc": "Fuite de données en Île-de-France, les patients des centres de radiologie du Groupe de Chelles concernés Les établissements de santé touchés par des incidents de cybersécurité chez leurs prestataires informatiques continuent de se faire connaître. Le Groupe d'imagerie médicale de…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "e21669675da251b5387b",
-      "title": "Groupe IMRO (via Softway Medical)",
-      "url": "https://frenchbreaches.com/alertes/groupe-imro-via-softway-medical-mwye24a5ibhxsjkogdi",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T02:51:00+00:00",
-      "desc": "Fuite de données chez IMRO, les numéros de Sécurité sociale de patients potentiellement dérobés Les victimes de la cyberattaque ayant frappé l'éditeur français de logiciels médicaux Softway Medical continuent de se faire connaître. Le groupe Imagerie Médicale, Radiothérapie et On…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "422adcef91cbad1de68c",
-      "title": "Officiel des spectacles (Offi)",
-      "url": "https://frenchbreaches.com/alertes/officiel-des-spectacles-offi-mwybczxc3nhiv9vt3od",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T01:30:00+00:00",
-      "desc": "Fuite de données chez Offi.fr, le guide culturel parisien, 413 000 comptes potentiellement compromis L'Officiel des spectacles, célèbre guide des sorties culturelles à Paris et en Île-de-France, est visé par une revendication de fuite de données. Un pirate informatique affirme dé…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "b9cffd8fda62b9809aed",
-      "title": "Pagès",
-      "url": "https://frenchbreaches.com/alertes/pag-s-mwya6wddvce4hzm32yi",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T01:04:00+00:00",
-      "desc": "La marque française de thés et d'infusions Pagès victime d'une cyberattaque, ses clients alertés La célèbre marque française de thés, tisanes et infusions Pagès annonce avoir été victime d'une cyberattaque ayant affecté sa boutique en ligne. Des informations personnelles de clien…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "24dec74d050a3419c330",
