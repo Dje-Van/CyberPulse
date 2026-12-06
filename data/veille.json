@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:04:26.727272+00:00",
+  "generated_at": "2026-12-06T14:57:14.676371+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,54 @@
     }
   ],
   "items": [
+    {
+      "id": "7383e7cc82fd2da6c59f",
+      "title": "Avatacar",
+      "url": "https://frenchbreaches.com/alertes/avatacar-mxbuxsyh9cj1wd65d9q",
+      "source": "French Breaches",
+      "date": "2026-12-06",
+      "published": "2026-12-06T13:06:00+00:00",
+      "desc": "Entretien automobile : des données de conducteurs compromises après le piratage d'Avatacar Avatacar, enseigne française spécialisée dans l'entretien automobile et la vente en ligne de pneus et de pièces automobiles, confirme avoir été victime d'une cyberattaque. Des données perso…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "a6b0d75b4f58d9580759",
+      "title": "WeHunt",
+      "url": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+      "source": "French Breaches",
+      "date": "2026-12-06",
+      "published": "2026-12-06T12:14:00+00:00",
+      "desc": "Permis de chasse et données personnelles exposés après un incident de sécurité chez WeHunt WeHunt, une application mobile de chasse et de cartographie GPS disponible en France, confirme avoir été victime d'une violation de données. Selon un premier bilan communiqué le 27 novembre…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "2183b0858f9d0af86bf0",
+      "title": "Archipel Habitat (via Maileva)",
+      "url": "https://frenchbreaches.com/alertes/archipel-habitat-via-maileva-mxbstslt357own4apuy",
+      "source": "French Breaches",
+      "date": "2026-12-06",
+      "published": "2026-12-06T12:07:00+00:00",
+      "desc": "Des locataires et salariés d'un bailleur social rennais concernés par la cyberattaque d'une filiale de La Poste Archipel Habitat, bailleur social de Rennes Métropole, confirme être touché par les conséquences de la cyberattaque visant Maileva, filiale du groupe La Poste. Les coor…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "79876c4d0d460ebe2a15",
+      "title": "Instagram et Facebook interdits aux moins de 16 ans en Australie : quel bilan un an après ?",
+      "url": "https://frenchbreaches.com/blog/australie-interdiction-reseaux-sociaux-mineurs-meta-france",
+      "source": "French Breaches-blog",
+      "date": "2026-12-06",
+      "published": "2026-12-06T11:56:00+00:00",
+      "desc": "Meta a bloqué plus de 1,5 million de comptes de mineurs en Australie, tandis que l'interdiction des réseaux sociaux en France reste bloquée.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "244620e78f88fd7cb50e",
       "title": "ADEENA (via OdiCE)",
@@ -53,7 +101,7 @@
       "source": "French Breaches",
       "date": "2026-12-05",
       "published": "2026-12-05T21:36:00+00:00",
-      "desc": "Réservations hôtelières compromises : une nouvelle cyberattaque frappe une filiale d'Accor Le secteur hôtelier est de nouveau frappé par une cyberattaque. D-EDGE, entreprise française spécialisée dans les solutions de réservation hôtelière et filiale du groupe Accor, a été victim…",
+      "desc": "Des données de voyageurs exposées après un incident de sécurité chez une filiale d'Accor Les données personnelles de clients d'hôtels ont été exposées à la suite d'un incident de cybersécurité chez D-EDGE, entreprise française spécialisée dans les solutions de réservation hôteliè…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -3227,42 +3275,6 @@
       "category": "fuite"
     },
     {
-      "id": "abae330a84fc55c76ec0",
-      "title": "Ligue Nationale de Basket (LNB)",
-      "url": "https://frenchbreaches.com/alertes/ligue-nationale-de-basket-lnb-mwwlwpp0qjfg3uqezl",
-      "source": "French Breaches",
-      "date": "2026-11-28",
-      "published": "2026-11-28T14:20:00+00:00",
-      "desc": "Cyberattaque à la Ligue nationale de basket, les données de 40 000 membres potentiellement compromises Mise à jour du 28 novembre 2026 à 15h26 Le pirate Alduin met désormais en vente les données présentées comme issues de ce piratage. Il revendique la possession de 40 000 fiches…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "fa787d2d95aa8d414ecd",
-      "title": "lePERMISLIBRE",
-      "url": "https://frenchbreaches.com/alertes/lepermislibre-mx0ef8zi6wdw5br1wmh",
-      "source": "French Breaches",
-      "date": "2026-11-28",
-      "published": "2026-11-28T12:38:00+00:00",
-      "desc": "Cyberattaque : lePERMISLIBRE victime d'un piratage, des données personnelles et des documents d'identité exposés Noms, prénoms, adresses, numéros de dossier de permis de conduire, pièces d'identité et relevés d'identité bancaire : l'auto-école en ligne lePERMISLIBRE informe ses c…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "8ab3e0ccf7a6f8cc8112",
-      "title": "Fritchi",
-      "url": "https://frenchbreaches.com/alertes/fritchi-mx0eboysm3pxw3ypry",
-      "source": "French Breaches",
-      "date": "2026-11-28",
-      "published": "2026-11-28T12:16:00+00:00",
-      "desc": "Frichti victime d'un piratage : les données personnelles et l'historique des commandes de ses clients exposés Le spécialiste français de la livraison de repas et de courses à domicile Frichti est victime d'un incident de cybersécurité. Un individu non autorisé a pu accéder à des…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "ae819313be7ceefb9826",
       "title": "Fuite géante de 2 milliards de mots de passe : le chercheur alerte les Français, « une cible plus rentable » pour les pirates",
       "url": "https://www.01net.com/actualites/fuite-geante-de-2-milliards-de-mots-de-passe-le-chercheur-alerte-les-francais-une-cible-plus-rentable-pour-les-pirates.html",
@@ -3295,18 +3307,6 @@
       "published": "2026-11-28T00:35:00+00:00",
       "desc": "Cyberattaque en Belgique : 37 communes et localités seraient concernées et les données de près d'un million de personnes auraient été dérobées.",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "c174776cae934c3485a3",
-      "title": "Apple bannit Talkie : cette IA dérape avec des enfants",
-      "url": "https://frenchbreaches.com/blog/apple-talkie-ia-danger-enfants",
-      "source": "French Breaches-blog",
-      "date": "2026-11-27",
-      "published": "2026-11-27T22:10:00+00:00",
-      "desc": "Apple retire Talkie de l'App Store après des révélations sur des conversations inappropriées avec des enfants. Décryptage des dangers des compagnons IA.",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
