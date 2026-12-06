@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:57:14.676371+00:00",
+  "generated_at": "2026-12-06T23:47:08.241446+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,126 @@
     }
   ],
   "items": [
+    {
+      "id": "bcf272baa49f14d2c2d7",
+      "title": "Educagri",
+      "url": "https://frenchbreaches.com/alertes/educagri-mxcfv6op4ki3a707k7e",
+      "source": "French Breaches",
+      "date": "2026-12-06",
+      "published": "2026-12-06T22:52:00+00:00",
+      "desc": "Educagri piraté : les données personnelles de plus de 101 000 personnes divulguées sur le dark web L’enseignement agricole français serait à son tour touché par une fuite de données. Ce dimanche 6 décembre 2026, un cybercriminel a publié une base de données attribuée à Educagri,…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "e35bb6d7610faa5346b1",
+      "title": "Ma Cave à Vin",
+      "url": "https://frenchbreaches.com/alertes/ma-cave-vin-mxcejjl7cyys00d1715",
+      "source": "French Breaches",
+      "date": "2026-12-06",
+      "published": "2026-12-06T22:16:00+00:00",
+      "desc": "Ma Cave à Vin piraté : les données de plus de 91 000 clients potentiellement compromises Les clients de Ma Cave à Vin pourraient être concernés par une importante fuite de données personnelles. Ce dimanche 6 décembre 2026, un cybercriminel a revendiqué le piratage de cette enseig…",
+      "type": "fuite",
+      "sev": "Haute",
+      "category": "fuite"
+    },
+    {
+      "id": "674808351629a9f07b01",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06",
+      "published": "2026-12-06T21:27:55+00:00",
+      "desc": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "af75c21e0ebf65af7405",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06",
+      "published": "2026-12-06T21:01:30+00:00",
+      "desc": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "7287cf4de3df19839203",
+      "title": "Piratage d’EduConnect : les données de millions d’élèves désormais accessibles gratuitement sur le dark web",
+      "url": "https://frenchbreaches.com/blog/educonnect-piratage-donnees-eleves-publication-gratuite-dark-web",
+      "source": "French Breaches-blog",
+      "date": "2026-12-06",
+      "published": "2026-12-06T20:37:00+00:00",
+      "desc": "Dérobée lors du piratage d’EduConnect révélé en avril 2026, une base de 3,7 millions d’enregistrements d’élèves est diffusée gratuitement.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "0b5574bdcccb362504cc",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06",
+      "published": "2026-12-06T18:36:49+00:00",
+      "desc": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "efad342b2e573b28d16a",
+      "title": "Cyberattaques dans le yachting de luxe : cartes bancaires, passeports et données médicales menacés",
+      "url": "https://frenchbreaches.com/blog/cyberattaques-yachting-luxe-fuite-donnees-monaco-cote-azur",
+      "source": "French Breaches-blog",
+      "date": "2026-12-06",
+      "published": "2026-12-06T17:57:00+00:00",
+      "desc": "Cinq professionnels du yachting de luxe sont visés par des pirates revendiquant le vol de données bancaires, de passeports et de documents médicaux.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "94f3bf2a7f05b04edc73",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06",
+      "published": "2026-12-06T17:23:14+00:00",
+      "desc": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b83f2d9acee4dd06d621",
+      "title": "Une vaste fuite de données menace les clients et concessionnaires de Ford en Italie",
+      "url": "https://frenchbreaches.com/blog/ford-italie-cyberattaque-fuite-donnees-clients-vehicules",
+      "source": "French Breaches-blog",
+      "date": "2026-12-06",
+      "published": "2026-12-06T17:19:00+00:00",
+      "desc": "Un pirate revendique le vol de 65 millions de données liées à Ford Italie, dont des informations personnelles, automobiles et financières.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "e0730224fe35111a2f5a",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06",
+      "published": "2026-12-06T15:13:25+00:00",
+      "desc": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "7383e7cc82fd2da6c59f",
       "title": "Avatacar",
@@ -911,18 +1031,6 @@
       "category": "actualite"
     },
     {
-      "id": "1157dacd31f196fe6ca6",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "published": "2026-12-04T10:50:25+00:00",
-      "desc": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-      "type": "actualite",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "879e7e53641d570389b5",
       "title": "GitHub met au jour deux ans d’ordres liés à l’espionnage chinois",
       "url": "https://www.cyber-securite.fr/github-met-au-jour-deux-ans-dordres-lies-a-lespionnage-chinois/",
@@ -947,18 +1055,6 @@
       "category": "actualite"
     },
     {
-      "id": "edc2f3c402fc8b8b6c46",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "published": "2026-12-04T09:44:22+00:00",
-      "desc": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "eda5a8c5fe9af2796cc6",
       "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
@@ -968,30 +1064,6 @@
       "desc": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à accélérer la transition vers la cryptographie post-quantique, les banques doivent également anticiper les conséquences d'une éventuelle rupture cryptographique sur la continuité de leurs services et la confiance de leurs clients.",
       "type": "actualite",
       "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "0b41cbeabbbbc73946b4",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "published": "2026-12-04T08:38:40+00:00",
-      "desc": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "213cace9a09f6bd047b4",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "published": "2026-12-04T07:37:14+00:00",
-      "desc": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "type": "cve",
-      "sev": "Critique",
       "category": "actualite"
     },
     {
@@ -1063,18 +1135,6 @@
       "published": "2026-12-04T04:19:14+00:00",
       "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
       "type": "cve",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "2c2996ac7b32f567a99f",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "date": "2026-12-04",
-      "published": "2026-12-04T01:08:48+00:00",
-      "desc": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -3131,18 +3191,6 @@
       "category": "fuite"
     },
     {
-      "id": "49e1872077d81ef2b6cc",
-      "title": "Jeyam Multi Express : les données personnelles et bancaires de 30 000 personnes potentiellement dérobées en Suisse",
-      "url": "https://frenchbreaches.com/blog/jeyam-multi-express-suisse-fuite-donnees-30000-personnes",
-      "source": "French Breaches-blog",
-      "date": "2026-11-29",
-      "published": "2026-11-29T23:19:00+00:00",
-      "desc": "Un pirate revendique le piratage de Jeyam Multi Express en Suisse, exposant potentiellement 30 000 personnes et près de 45 000 transactions financières.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "16a41b4c89c33e322bcb",
       "title": "Greta CFA HRA",
       "url": "https://frenchbreaches.com/alertes/greta-cfa-hra-mx2ege05hw8riif746",
@@ -3227,54 +3275,6 @@
       "category": "fuite"
     },
     {
-      "id": "786740bbf27326abd39a",
-      "title": "Bébé 9",
-      "url": "https://frenchbreaches.com/alertes/b-b-9-mx0wximnp2rfv3uf4l",
-      "source": "French Breaches",
-      "date": "2026-11-28",
-      "published": "2026-11-28T21:14:00+00:00",
-      "desc": "Cyberattaque : Bébé 9 piraté, près de 5 millions d'enregistrements mis en vente sur un forum cybercriminel Noms, prénoms, adresses, numéros de téléphone, historiques d'achats, factures, cartes cadeaux et listes de naissance : l'enseigne française spécialisée dans la puériculture…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "491ee2ac5f3f10186d20",
-      "title": "Pourquoi Docteur",
-      "url": "https://frenchbreaches.com/alertes/pourquoi-docteur-mx0tr4df2vdxaxymdru",
-      "source": "French Breaches",
-      "date": "2026-11-28",
-      "published": "2026-11-28T19:48:00+00:00",
-      "desc": "Cyberattaque : Pourquoi Docteur piraté, les données de 270 000 personnes potentiellement compromises Le média français spécialisé dans l'actualité médicale Pourquoi Docteur est visé par une cyberattaque. Selon les informations exclusives obtenues par FrenchBreaches, un pirate rev…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "df8b4fa02422501a01a5",
-      "title": "Cyberattaque : le célèbre jeu vidéo RuneScape piraté, les données de connexion des joueurs potentiellement compromises",
-      "url": "https://frenchbreaches.com/blog/runescape-jagex-cyberattaque-fuite-donnees-joueurs",
-      "source": "French Breaches-blog",
-      "date": "2026-11-28",
-      "published": "2026-11-28T19:47:00+00:00",
-      "desc": "RuneScape est victime d'une cyberattaque. Jagex confirme une intrusion et alerte sur une possible compromission des données de connexion des joueurs.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "2cc45f7bb84bbcbb8ba5",
-      "title": "Génération Robots",
-      "url": "https://frenchbreaches.com/alertes/g-n-ration-robots-mx0ik4ufn8jww2f3s8p",
-      "source": "French Breaches",
-      "date": "2026-11-28",
-      "published": "2026-11-28T14:37:00+00:00",
-      "desc": "Génération Robots : un pirate revendique une fuite de données de 100 000 enregistrements clients Un pirate informatique opérant sous le pseudonyme Madison revendique la possession d'une base de données contenant 100 000 lignes d'enregistrements associées au site robotis.fr. Des i…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "ae819313be7ceefb9826",
       "title": "Fuite géante de 2 milliards de mots de passe : le chercheur alerte les Français, « une cible plus rentable » pour les pirates",
       "url": "https://www.01net.com/actualites/fuite-geante-de-2-milliards-de-mots-de-passe-le-chercheur-alerte-les-francais-une-cible-plus-rentable-pour-les-pirates.html",
@@ -3295,18 +3295,6 @@
       "published": "2026-11-28T07:02:03+00:00",
       "desc": "Une nouvelle arnaque par mail fait des ravages dans le monde. Intitulée CheckoutSwitch, cette arnaque déferle actuellement sur la France. Pour arriver à leurs fins, les escrocs se font passer pour DHL ou Amazon. Après avoir collecté des petites sommes, ils redirigent l’argent vers de véritables boutiques en ligne pour toucher une commission. C'est pourquoi on parle d'une « fraude à double victime ».",
       "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "8d7db5206273d8167c64",
-      "title": "Cyberattaque en Belgique : 37 communes et localités potentiellement touchées, près d'un million de victimes selon nos informations",
-      "url": "https://frenchbreaches.com/blog/cyberattaque-belgique-flandre-communes-fuite-donnees",
-      "source": "French Breaches-blog",
-      "date": "2026-11-28",
-      "published": "2026-11-28T00:35:00+00:00",
-      "desc": "Cyberattaque en Belgique : 37 communes et localités seraient concernées et les données de près d'un million de personnes auraient été dérobées.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -4134,6 +4122,18 @@
       "date": "2026-10-09",
       "published": "2026-10-09T18:10:00+00:00",
       "desc": "VACAF : près de 1,2 million de dossiers d’allocataires de la CAF proposés sur un forum de pirates Mise à jour le 10 octobre à 15h Le Parisien, avec l’AFP, confirme les révélations de FrenchBreaches concernant le piratage de VACAF et la mise en vente de près de 1,2 million de doss…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "0dc88adddcef13191d6d",
+      "title": "EduConnect",
+      "url": "https://frenchbreaches.com/alertes/educonnect-mnw545yji0dchbbduil",
+      "source": "French Breaches",
+      "date": "2026-04-12",
+      "published": "2026-04-12T10:00:00+00:00",
+      "desc": "Fuite de données EduConnect : les données de 3,6 millions d’élèves diffusées sur le dark web Mise à jour du 6 décembre 2026 – Les données diffusées gratuitement Jusqu’ici proposée à la vente, une base de données EduConnect contenant 3 692 329 enregistrements relatifs à des élèves…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
