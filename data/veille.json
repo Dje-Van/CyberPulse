@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:39:49.199166+00:00",
+  "generated_at": "2026-12-06T05:04:26.727272+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,18 @@
     }
   ],
   "items": [
+    {
+      "id": "244620e78f88fd7cb50e",
+      "title": "ADEENA (via OdiCE)",
+      "url": "https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy",
+      "source": "French Breaches",
+      "date": "2026-12-05",
+      "published": "2026-12-05T23:41:00+00:00",
+      "desc": "Cyberattaque : ADEENA piraté, des avis d'imposition de bénéficiaires de primes énergie potentiellement exposés Vous avez bénéficié d'une prime pour isoler votre logement, installer une pompe à chaleur ou remplacer votre chauffage ? Vos données personnelles pourraient être concern…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "5d37b9ed046d3d0e5888",
       "title": "Vous avez réservé un hôtel pour les vacances ? Attention à ces arnaques sur WhatsApp",
@@ -41,8 +53,8 @@
       "source": "French Breaches",
       "date": "2026-12-05",
       "published": "2026-12-05T21:36:00+00:00",
-      "desc": "Réservations d'hôtels : une nouvelle fuite de données expose les voyageurs à des escroqueries Le secteur hôtelier est de nouveau frappé par une cyberattaque. D-EDGE, entreprise française spécialisée dans les solutions de réservation hôtelière et filiale du groupe Accor, a été vic…",
-      "type": "fuite",
+      "desc": "Réservations hôtelières compromises : une nouvelle cyberattaque frappe une filiale d'Accor Le secteur hôtelier est de nouveau frappé par une cyberattaque. D-EDGE, entreprise française spécialisée dans les solutions de réservation hôtelière et filiale du groupe Accor, a été victim…",
+      "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
     },
@@ -3297,18 +3309,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "a007b9c18a0799b53a63",
-      "title": "CH de Cadillac",
-      "url": "https://frenchbreaches.com/alertes/ch-de-cadillac-mwzhbpgeo1lkqo0x1g",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T21:10:00+00:00",
-      "desc": "Le centre hospitalier de Cadillac, spécialisé en psychiatrie, a été victime d’une cyberattaque entraînant la mise en place d’un dispositif de crise. Un nouvel établissement de santé français victime d'une cyberattaque. Le centre hospitalier de Cadillac, situé en Gironde, a été ci…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "fa0a58981c1cfb2c215a",
