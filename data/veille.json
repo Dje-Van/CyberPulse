@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:47:08.241446+00:00",
+  "generated_at": "2026-12-07T05:30:20.312621+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,54 @@
     }
   ],
   "items": [
+    {
+      "id": "665e7e0b0c9d097adcd0",
+      "title": "Cyberattaque : un géant mondial des logiciels de gestion ciblé, 703 Go de données revendiqués par des pirates",
+      "url": "https://frenchbreaches.com/blog/infor-cyberattaque-everest-fuite-donnees-code-source",
+      "source": "French Breaches-blog",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:53:00+00:00",
+      "desc": "Le groupe Everest revendique le piratage d’Infor et le vol de 703 Go de données, dont plus de vingt ans de code source et de projets industriels.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "9edd3f11e35427450eee",
+      "title": "Cyberattaque : Nestlé ciblé par un groupe de pirates qui réclame 80 millions de dollars de rançon",
+      "url": "https://frenchbreaches.com/blog/nestle-cyberattaque-ransomware-emperador-fuite-donnees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:36:00+00:00",
+      "desc": "Le groupe Emperador revendique le piratage de Nestlé, le vol de près d’un million de dossiers d’employés et réclame 80 millions de dollars.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "44702941940b55043657",
+      "title": "Couleurs Tropiques (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/couleurs-tropiques-via-arobases-mxciu2valuzv0tqscf",
+      "source": "French Breaches",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:16:00+00:00",
+      "desc": "Couleur Tropiques : les données de milliers de clients divulguées après le piratage d’Arobases La liste des boutiques en ligne touchées par le piratage d’Arobases continue de s’allonger. Ce lundi 7 décembre 2026, un cybercriminel a annoncé la publication de 634 Mo de données attr…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "6de7491871b939ecbf17",
+      "title": "Université de Brest (UBO)",
+      "url": "https://frenchbreaches.com/alertes/universit-de-brest-ubo-mxcipaefdrzci5k7hcb",
+      "source": "French Breaches",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:12:00+00:00",
+      "desc": "Université de Brest : les données de plus de 30 000 étudiants potentiellement compromises L’Université de Bretagne Occidentale (UBO) serait à son tour victime d’une fuite de données. Ce lundi 7 décembre 2026, un cybercriminel a annoncé la publication d’une base contenant plus de…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "bcf272baa49f14d2c2d7",
       "title": "Educagri",
@@ -2879,18 +2927,6 @@
       "category": "actualite"
     },
     {
-      "id": "cc56b90592dd540e61ea",
-      "title": "L'Arcom met en demeure Meta, Telegram et X de bloquer en France les comptes de médias et de personnalités russes visés par des sanctions européennes.",
-      "url": "https://frenchbreaches.com/blog/arcom-meta-telegram-x-blocage-medias-russes-france",
-      "source": "French Breaches-blog",
-      "date": "2026-11-30",
-      "published": "2026-11-30T17:42:00+00:00",
-      "desc": "L'Arcom exige de Meta, Telegram et X le blocage en France des comptes de médias et de personnalités russes sous sanctions européennes.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "b6dcf4536bc0a74ffe80",
       "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
       "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
@@ -2899,18 +2935,6 @@
       "published": "2026-11-30T16:38:52+00:00",
       "desc": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "4dcad46361c0d4c5e8a7",
-      "title": "Cyberattaque au CHU de Bordeaux : les données médicales de près de 4 millions de patients potentiellement divulguées sur Internet",
-      "url": "https://frenchbreaches.com/blog/chu-bordeaux-piratage-fuite-donnees-4-millions-patients",
-      "source": "French Breaches-blog",
-      "date": "2026-11-30",
-      "published": "2026-11-30T16:33:00+00:00",
-      "desc": "Les pirates du CHU de Bordeaux revendiquent près de 4 millions de fiches patients et diffusent des données médicales sur un forum cybercriminel.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -3249,18 +3273,6 @@
       "type": "phishing",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "2ee4ced4f6745ae913e0",
-      "title": "Voyages Rive Gauche",
-      "url": "https://frenchbreaches.com/alertes/voyages-rive-gauche-mwpcyv1jsg0bwjw7m3o",
-      "source": "French Breaches",
-      "date": "2026-11-28",
-      "published": "2026-11-28T23:10:00+00:00",
-      "desc": "Voyages Rive Gauche : des millions de personnes potentiellement touchées par une fuite de données Mise à jour du 28 novembre 2026 Contacté par L'Écho touristique, Nicolas Czernek, directeur général de Voyages Rive Gauche, confirme un incident de sécurité potentiel ayant pu expose…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "f2c69551609bf49e86dc",
@@ -4113,18 +4125,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "ede1cdb129b2f9036bf2",
-      "title": "VACAF",
-      "url": "https://frenchbreaches.com/alertes/vacaf-mv1973gh31stjwpfe8l",
-      "source": "French Breaches",
-      "date": "2026-10-09",
-      "published": "2026-10-09T18:10:00+00:00",
-      "desc": "VACAF : près de 1,2 million de dossiers d’allocataires de la CAF proposés sur un forum de pirates Mise à jour le 10 octobre à 15h Le Parisien, avec l’AFP, confirme les révélations de FrenchBreaches concernant le piratage de VACAF et la mise en vente de près de 1,2 million de doss…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "0dc88adddcef13191d6d",
