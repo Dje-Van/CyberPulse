@@ -1,15 +1,159 @@
 {
-  "generated_at": "2026-12-08T22:53:05.264344+00:00",
+  "generated_at": "2026-12-09T08:50:18.262872+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
   "errors": [
     {
       "source": "CISA — Known Exploited Vulnerabilities",
-      "error": "404 Client Error: Not Found for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
+      "error": "503 Server Error: Service Unavailable for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
     }
   ],
   "items": [
+    {
+      "id": "b5fd47ee88a77343dea1",
+      "title": "Haut-Commissariat des Nations unies pour les réfugiés (HCR)",
+      "url": "https://frenchbreaches.com/alertes/haut-commissariat-des-nations-unies-pour-les-r-fugi-s-hcr-mxfvw4xn16jiv92oi9j",
+      "source": "French Breaches",
+      "date": "2026-12-09",
+      "published": "2026-12-09T08:44:00+00:00",
+      "desc": "Le Haut-Commissariat des Nations unies pour les réfugiés confirme une violation de données personnelles Le Haut-Commissariat des Nations unies pour les réfugiés (HCR ou UNHCR), organisation internationale dont le siège est situé à Genève, en Suisse, confirme une cyberattaque ayan…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "2cac1da9bf1daa2fcde3",
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "source": "BleepingComputer",
+      "date": "2026-12-09",
+      "published": "2026-12-09T08:25:38+00:00",
+      "desc": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "cb1cc213a49d4c23fbbb",
+      "title": "Cyberattaque contre l'ONU : les données de 660 000 personnes compromises, dont des informations médicales",
+      "url": "https://frenchbreaches.com/blog/onu-hcr-cyberattaque-fuite-donnees-660000-refugies",
+      "source": "French Breaches-blog",
+      "date": "2026-12-09",
+      "published": "2026-12-09T08:25:00+00:00",
+      "desc": "Le Haut-Commissariat des Nations unies pour les réfugiés confirme une cyberattaque touchant potentiellement 660 000 personnes, dont 140 000 données de santé.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "a812196ec6398c4f7c4b",
+      "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
+      "source": "Actualités securite",
+      "date": "2026-12-09",
+      "published": "2026-12-09T07:44:36+00:00",
+      "desc": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "3afb3ea3107957028588",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "source": "The Hacker News",
+      "date": "2026-12-09",
+      "published": "2026-12-09T07:04:21+00:00",
+      "desc": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "26a85b116311b546906e",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "source": "The Hacker News",
+      "date": "2026-12-09",
+      "published": "2026-12-09T06:42:54+00:00",
+      "desc": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates, and no attacks using it have been reported. The flaw",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "698cf4be909cc6dc39f2",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "source": "The Hacker News",
+      "date": "2026-12-09",
+      "published": "2026-12-09T06:22:36+00:00",
+      "desc": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "336e0ce7e8e4586e75a2",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "source": "The Hacker News",
+      "date": "2026-12-09",
+      "published": "2026-12-09T06:22:09+00:00",
+      "desc": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+      "type": "actualite",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "c9cc78adb520ae5f8589",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "source": "The Hacker News",
+      "date": "2026-12-09",
+      "published": "2026-12-09T04:52:38+00:00",
+      "desc": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "7b9b706493b390a5e70c",
+      "title": "Printemps",
+      "url": "https://frenchbreaches.com/alertes/printemps-mxferto4t13vyy7c7t",
+      "source": "French Breaches",
+      "date": "2026-12-09",
+      "published": "2026-12-09T00:44:00+00:00",
+      "desc": "Des listes de mariage et des rendez-vous de clients du Printemps potentiellement compromis Les données personnelles de milliers de clients du Printemps pourraient être entre les mains d'un cybercriminel. L'emblématique enseigne française de grands magasins serait victime d'une fu…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "67770789c2c45aad2986",
+      "title": "Le Five",
+      "url": "https://frenchbreaches.com/alertes/le-five-mxfekuiwkaihvp6dw4",
+      "source": "French Breaches",
+      "date": "2026-12-09",
+      "published": "2026-12-09T00:39:00+00:00",
+      "desc": "Les données personnelles et historiques de réservation des clients de Le Five mis en vente Les clients de Le Five, réseau français de centres sportifs spécialisé dans le football à cinq, pourraient être concernés par une importante fuite de données personnelles. Un cybercriminel…",
+      "type": "fuite",
+      "sev": "Haute",
+      "category": "fuite"
+    },
+    {
+      "id": "433d32e698ddc97a7b34",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "BleepingComputer",
+      "date": "2026-12-08",
+      "published": "2026-12-08T22:56:57+00:00",
+      "desc": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "f74b2f751269db8a3c59",
       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
@@ -420,13 +564,13 @@
     },
     {
       "id": "c37e32ce8003f8e2669e",
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
       "source": "BleepingComputer",
       "date": "2026-12-08",
       "published": "2026-12-08T11:35:20+00:00",
       "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-      "type": "actualite",
+      "type": "cve",
       "sev": "Critique",
       "category": "actualite"
     },
@@ -575,18 +719,6 @@
       "category": "actualite"
     },
     {
-      "id": "b53db712d0ded94361b2",
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "source": "BleepingComputer",
-      "date": "2026-12-08",
-      "published": "2026-12-08T07:36:09+00:00",
-      "desc": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "b780811325bc4f2dea1f",
       "title": "Voici comment ne pas perdre 11 000 euros à cause de votre carte SIM",
       "url": "https://www.01net.com/actualites/voici-comment-ne-pas-perdre-11-000-euros-a-cause-de-votre-carte-sim.html",
@@ -620,18 +752,6 @@
       "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
       "type": "cve",
       "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "372747007977091aa4dd",
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "source": "BleepingComputer",
-      "date": "2026-12-08",
-      "published": "2026-12-08T01:25:53+00:00",
-      "desc": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-      "type": "actualite",
-      "sev": "Faible",
       "category": "actualite"
     },
     {
@@ -2939,18 +3059,6 @@
       "category": "actualite"
     },
     {
-      "id": "d94a1cbc08deaecccc4e",
-      "title": "Cyberattaque chez Gilead Sciences : les données médicales, diagnostics et prescriptions de dizaines de milliers de patients potentiellement compromis",
-      "url": "https://frenchbreaches.com/blog/gilead-sciences-cyberattaque-fuite-donnees-medicales-patients",
-      "source": "French Breaches-blog",
-      "date": "2026-12-02",
-      "published": "2026-12-02T15:47:00+00:00",
-      "desc": "Des cybercriminels revendiquent le vol de millions d'enregistrements médicaux liés à Gilead Sciences, dont des diagnostics et prescriptions de patients.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "c1295257c47fbda6a8a6",
       "title": "Des IBAN ont été piratés : la BRED Banque Populaire confirme un vol de données",
       "url": "https://www.01net.com/actualites/une-nouvelle-banque-francaise-a-ete-piratee-des-donnees-ont-ete-volees-ors-dune-cyberattaque.html",
@@ -2999,18 +3107,6 @@
       "category": "fuite"
     },
     {
-      "id": "e889b72ab26ed001504a",
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "source": "The Hacker News",
-      "date": "2026-12-02",
-      "published": "2026-12-02T14:57:04+00:00",
-      "desc": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "c8ced7abaa270bf01182",
       "title": "Constructys",
       "url": "https://frenchbreaches.com/alertes/constructys-mx675ukfwa21bsq6mw",
@@ -3021,18 +3117,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "1cb738e4608141f57c35",
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "source": "The Hacker News",
-      "date": "2026-12-02",
-      "published": "2026-12-02T13:30:23+00:00",
-      "desc": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
     },
     {
       "id": "7b92e7b9ccdd8a906185",
@@ -3093,42 +3177,6 @@
       "type": "alerte",
       "sev": "Critique",
       "category": "alerte"
-    },
-    {
-      "id": "504e9a3f9e6ce93b7aff",
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "source": "The Hacker News",
-      "date": "2026-12-02",
-      "published": "2026-12-02T11:30:00+00:00",
-      "desc": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "b2659a44053d01c898ba",
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "source": "The Hacker News",
-      "date": "2026-12-02",
-      "published": "2026-12-02T09:26:17+00:00",
-      "desc": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and the beginning of October 2026, according to Slovak cybersecurity",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "3821056ce961c81f0188",
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "source": "The Hacker News",
-      "date": "2026-12-02",
-      "published": "2026-12-02T06:22:12+00:00",
-      "desc": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "82addbafab92d1c6b79e",
@@ -3239,30 +3287,6 @@
       "category": "fuite"
     },
     {
-      "id": "9fe0b7307d55e754e14f",
-      "title": "Le Monde de l’Observation",
-      "url": "https://frenchbreaches.com/alertes/le-monde-de-l-observation-mx42ixx8qkbl59y7q5b",
-      "source": "French Breaches",
-      "date": "2026-12-01",
-      "published": "2026-12-01T18:25:00+00:00",
-      "desc": "Piratage du Monde de l'Observation : les données personnelles, mots de passe et historiques de commandes de 63 000 clients potentiellement compromis EXCLUSIVITÉ FRENCHBREACHES — Le Monde de l'Observation, enseigne spécialisée dans la vente de matériel d'astronomie et d'observatio…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "f86c5528707bebc59f77",
-      "title": "Vendée Habitat (via Flatchr)",
-      "url": "https://frenchbreaches.com/alertes/vend-e-habitat-via-flatchr-mx510r4n10xrb7km019j",
-      "source": "French Breaches",
-      "date": "2026-12-01",
-      "published": "2026-12-01T18:21:00+00:00",
-      "desc": "Vendée Habitat alerte les personnes ayant postulé auprès du bailleur social après la découverte d'une faille de sécurité chez son prestataire Flatchr. Vendée Habitat, bailleur social vendéen, informe les personnes ayant déposé une candidature auprès de ses services d'un incident…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "0d28acaee3f173d6e51f",
       "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
       "url": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
@@ -3282,18 +3306,6 @@
       "date": "2026-12-01",
       "published": "2026-12-01T17:00:00+00:00",
       "desc": "Le piratage de la banque privée suisse Maerki Baumann revendiqué par INC Ransom Six jours après la confirmation du vol de données par la banque privée suisse Maerki Baumann, le groupe cybercriminel INC Ransom revendique la cyberattaque. Les éléments présentés par les pirates font…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "ec1f67a5abba118b722e",
-      "title": "Ville d'Antibes Juan-les-Pins",
-      "url": "https://frenchbreaches.com/alertes/ville-d-antibes-juan-les-pins-mx4xyk64yv354egwfbm",
-      "source": "French Breaches",
-      "date": "2026-12-01",
-      "published": "2026-12-01T16:57:00+00:00",
-      "desc": "Cyberattaque : les IBAN, numéros de Sécurité sociale et données d'anciens agents de la Ville d'Antibes potentiellement exposés La Ville d'Antibes Juan-les-Pins, dans les Alpes-Maritimes, annonce avoir été indirectement touchée par une cyberattaque visant l'un de ses prestataires…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -4041,18 +4053,6 @@
       "type": "cve",
       "sev": "Critique",
       "category": "alerte"
-    },
-    {
-      "id": "80ce2787a37facf29c44",
-      "title": "Présidentielle 2027 : Numeum propose cinq mesures pour renforcer la souveraineté numérique française",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/presidentielle-2027-numeum-propose-cinq-mesures-pour-renforcer-la-souverainete-numerique-francaise",
-      "source": "Actualités securite",
-      "date": "2026-11-19",
-      "published": "2026-11-19T09:27:33+00:00",
-      "desc": "À l’approche de l’élection présidentielle de 2027, Numeum présente cinq propositions pour faire de la France et de l’Europe une puissance industrielle numérique. Le syndicat professionnel appelle notamment à porter les dépenses de recherche et développement à 4 % du PIB d’ici 2035, à mobiliser davantage la commande publique en faveur des entreprises technologiques et à renforcer la compétitivité européenne.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "2bf6e3b53184cd104c37",
