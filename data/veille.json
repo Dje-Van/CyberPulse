@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:00:33.020939+00:00",
+  "generated_at": "2026-12-13T03:38:22.716572+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,234 @@
     }
   ],
   "items": [
+    {
+      "id": "c00e631d0dc5edbd4886",
+      "title": "Cyberattaque chez Deloitte, l'un des plus grands cabinets de conseil au monde",
+      "url": "https://frenchbreaches.com/blog/deloitte-cyberattaque-fuite-donnees-salarie",
+      "source": "French Breaches-blog",
+      "date": "2026-12-13",
+      "published": "2026-12-13T02:03:00+00:00",
+      "desc": "Deloitte confirme une fuite de données touchant ses salariés américains, notamment leurs coordonnées bancaires, salaires et numéros de sécurité sociale.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "db81ed4f57b3c6d2f0ea",
+      "title": "Cyberattaque contre EVE Online : les pirates peuvent désormais relier les personnages à l'identité réelle des joueurs",
+      "url": "https://frenchbreaches.com/blog/eve-online-cyberattaque-fuite-donnees-joueurs",
+      "source": "French Breaches-blog",
+      "date": "2026-12-12",
+      "published": "2026-12-12T18:01:00+00:00",
+      "desc": "Le MMORPG EVE Online révèle une fuite de données exposant les identités, adresses e-mail, dates de naissance et noms des personnages de ses joueurs.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "2d05c669a97566dce988",
+      "title": "Cercle du Marais (via MonClub)",
+      "url": "https://frenchbreaches.com/alertes/cercle-du-marais-via-monclub-mxkptldeuv61gui2ch",
+      "source": "French Breaches",
+      "date": "2026-12-12",
+      "published": "2026-12-12T17:53:00+00:00",
+      "desc": "Le club de natation Cercle du Marais touché par la cyberattaque de MonClub La liste des clubs sportifs touchés par le piratage de MonClub continue de s'allonger. Le Cercle du Marais, association sportive spécialisée dans la natation, informe à son tour ses adhérents d'un incident…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "5c6824066ad9658c236c",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "date": "2026-12-12",
+      "published": "2026-12-12T17:50:56+00:00",
+      "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "e142c6b7892ebcd77f6c",
+      "title": "Pizza Hut victime d'un piratage ? Des données bancaires et salariales parmi 79 Go de fichiers revendiqués",
+      "url": "https://frenchbreaches.com/blog/pizza-hut-cyberattaque-fuite-donnees-bancaires-salariales",
+      "source": "French Breaches-blog",
+      "date": "2026-12-12",
+      "published": "2026-12-12T17:29:00+00:00",
+      "desc": "Pizza Hut est visé par une revendication de piratage portant sur 79 Go de données, dont huit années de données salariales et des coordonnées bancaires.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "ae974a2158d68d1270d2",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "date": "2026-12-12",
+      "published": "2026-12-12T15:16:54+00:00",
+      "desc": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "15777dabaecf73c1b0c8",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "date": "2026-12-12",
+      "published": "2026-12-12T14:10:19+00:00",
+      "desc": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "453acda399bb9f014eb9",
+      "title": "Le ministère de l'Économie de nouveau frappé par une cyberattaque",
+      "url": "https://frenchbreaches.com/blog/cyberattaque-bercy-direction-generale-tresor",
+      "source": "French Breaches-blog",
+      "date": "2026-12-12",
+      "published": "2026-12-12T13:57:00+00:00",
+      "desc": "La direction générale du Trésor a été victime d'une cyberattaque dans la nuit du 9 au 10 décembre, contraignant Bercy à mettre plusieurs services hors ligne.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "41634e504935f80248f1",
+      "title": "Direction générale du Trésor (Ministère de l’Économie et des Finances)",
+      "url": "https://frenchbreaches.com/alertes/direction-g-n-rale-du-tr-sor-minist-re-de-l-conomie-et-des-finances-mxkh24dwj78fqssvkb",
+      "source": "French Breaches",
+      "date": "2026-12-12",
+      "published": "2026-12-12T13:30:00+00:00",
+      "desc": "Une faille Microsoft exploitée pour pirater la direction générale du Trésor Nouvelle cyberattaque au cœur de l'État français. Le ministère de l'Économie et des Finances confirme que la direction générale du Trésor a été victime d'une intrusion informatique après l'exploitation d'…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "1871df9bbc4d5294c3ec",
+      "title": "Nalo",
+      "url": "https://frenchbreaches.com/alertes/nalo-mxkg5g2wu7ydv1e4d2j",
+      "source": "French Breaches",
+      "date": "2026-12-12",
+      "published": "2026-12-12T13:22:00+00:00",
+      "desc": "Assurance-vie : Nalo victime d'une fuite de données, ses clients ciblés par des escrocs Si vous détenez un contrat d'assurance-vie chez Nalo, méfiez-vous des prochains e-mails que vous recevrez. La plateforme française spécialisée dans l'épargne et la gestion de patrimoine confir…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "c5bb929b3773764a23dc",
+      "title": "Fuite de données : le célèbre site de divertissement 9GAG alerte ses utilisateurs après un piratage",
+      "url": "https://frenchbreaches.com/blog/9gag-cyberattaque-fuite-donnees-utilisateurs",
+      "source": "French Breaches-blog",
+      "date": "2026-12-12",
+      "published": "2026-12-12T13:17:00+00:00",
+      "desc": "Le célèbre site de divertissement 9GAG annonce avoir subi une intrusion informatique ayant potentiellement exposé les données personnelles de ses utilisateurs.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "9b0e0e9b7a4b0e0a0ff9",
+      "title": "Dons d'organes : des pirates menacent de dévoiler les dossiers de donneurs et de receveurs",
+      "url": "https://frenchbreaches.com/blog/cyberattaque-fuite-donnees-dons-organes-etats-unis",
+      "source": "French Breaches-blog",
+      "date": "2026-12-12",
+      "published": "2026-12-12T13:07:00+00:00",
+      "desc": "Des cybercriminels revendiquent le vol de plus de 48 000 fichiers auprès d'un organisme américain chargé des dons d'organes et menacent de les publier.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "4017a7f6a53327ddc3e6",
+      "title": "Les ministères du Travail et de la Santé victimes d'une cyberattaque, une cellule de crise activée",
+      "url": "https://frenchbreaches.com/blog/ministeres-travail-sante-cyberattaque-fuite-donnees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-12",
+      "published": "2026-12-12T12:55:00+00:00",
+      "desc": "Les ministères du Travail et de la Santé confirment une cyberattaque détectée le 6 décembre. L'ANSSI intervient et une éventuelle fuite de données reste à établir.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "74cad68ebba0eb409c79",
+      "title": "Piratage du RN, de l'OM et de Valeurs actuelles : un hacker de 27 ans interpellé par la police judiciaire",
+      "url": "https://frenchbreaches.com/blog/hacker-rn-om-valeurs-actuelles-arrestation-cyberattaques",
+      "source": "French Breaches-blog",
+      "date": "2026-12-12",
+      "published": "2026-12-12T12:48:00+00:00",
+      "desc": "Soupçonné d'avoir piraté le RN, l'OM, Valeurs actuelles et plusieurs entreprises françaises, un hacker de 27 ans a été interpellé. Son procès est prévu en février.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "abc85905508e9759dfa3",
+      "title": "RESE (Eau 17)",
+      "url": "https://frenchbreaches.com/alertes/rese-eau-17-mxkeqqh1qujnpjuxrq9",
+      "source": "French Breaches",
+      "date": "2026-12-12",
+      "published": "2026-12-12T12:43:00+00:00",
+      "desc": "Cyberattaque en Charente-Maritime : des données personnelles dérobées chez le distributeur d'eau potable Les abonnés au service public de l'eau potable en Charente-Maritime sont appelés à la vigilance. La RESE, régie publique du syndicat Eau 17, a été victime d'une cyberattaque a…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "33205b2c90ccf9f73569",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "date": "2026-12-12",
+      "published": "2026-12-12T11:48:35+00:00",
+      "desc": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "4e897eff3b0ce097e305",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "date": "2026-12-12",
+      "published": "2026-12-12T10:53:27+00:00",
+      "desc": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "483f937385b5f7fd4d1c",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "date": "2026-12-12",
+      "published": "2026-12-12T10:10:06+00:00",
+      "desc": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "1522aea5f2ad1804d47f",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "date": "2026-12-12",
+      "published": "2026-12-12T09:44:28+00:00",
+      "desc": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "53b7f38f85032602a4b0",
       "title": "Risque cyber fournisseurs : les RSSI veulent des preuves",
@@ -29,7 +257,7 @@
       "source": "French Breaches",
       "date": "2026-12-12",
       "published": "2026-12-12T01:35:00+00:00",
-      "desc": "Des informations personnelles et des commandes de clients potentiellement compromises chez Charlie Crane Noms, adresses postales, numéros de téléphone et détails de commandes : les données personnelles de clients de Charlie Crane Paris, marque française spécialisée dans le mobili…",
+      "desc": "Des informations personnelles et des commandes de clients potentiellement compromises chez Charlie Crane Mise à jour du 12 décembre 2026 à 20h00 : Un second groupe de pirates, Alduin, revendique la détention de 8,9 Go de données appartenant à Charlie Crane Paris et annonce leur p…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -53,7 +281,7 @@
       "source": "French Breaches",
       "date": "2026-12-12",
       "published": "2026-12-12T00:30:00+00:00",
-      "desc": "Dossiers médicaux, RIB, contrats : une nouvelle fuite de données massive revendiquée contre Cegedim Résultats d'analyses médicales, coordonnées de professionnels de santé, documents bancaires et contrats : le géant français Cegedim est de nouveau dans le viseur des cybercriminels…",
+      "desc": "Dossiers médicaux, RIB, contrats : une nouvelle fuite de données massive revendiquée contre Cegedim Mise à jour le 12 décembre 2026 à 18h00 Cegedim confirme une cyberattaque ayant entraîné une exfiltration de données via une application de son prestataire Ivanti, utilisée par cer…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -980,42 +1208,6 @@
       "desc": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
       "type": "alerte",
       "sev": "Haute",
-      "category": "actualite"
-    },
-    {
-      "id": "d9c92f87278d230679fc",
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "published": "2026-12-10T22:37:40+00:00",
-      "desc": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "34d4aebbbdc025dc2e5c",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "published": "2026-12-10T21:38:10+00:00",
-      "desc": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "65410d09bff03b02b258",
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-10",
-      "published": "2026-12-10T20:18:19+00:00",
-      "desc": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "type": "cve",
-      "sev": "Critique",
       "category": "actualite"
     },
     {
@@ -2015,18 +2207,6 @@
       "category": "fuite"
     },
     {
-      "id": "cb1cc213a49d4c23fbbb",
-      "title": "Cyberattaque contre l'ONU : les données de 660 000 personnes compromises, dont des informations médicales",
-      "url": "https://frenchbreaches.com/blog/onu-hcr-cyberattaque-fuite-donnees-660000-refugies",
-      "source": "French Breaches-blog",
-      "date": "2026-12-09",
-      "published": "2026-12-09T08:25:00+00:00",
-      "desc": "Le Haut-Commissariat des Nations unies pour les réfugiés confirme une cyberattaque touchant potentiellement 660 000 personnes, dont 140 000 données de santé.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "a812196ec6398c4f7c4b",
       "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
@@ -2339,30 +2519,6 @@
       "category": "actualite"
     },
     {
-      "id": "de3c902f713b8e0ed2aa",
-      "title": "Les pirates à leur tour piratés : les données de 335 000 membres d'un forum cybercriminel divulguées",
-      "url": "https://frenchbreaches.com/blog/breachforums-breached-cyberattaque-fuite-donnees-335000-utilisateurs",
-      "source": "French Breaches-blog",
-      "date": "2026-12-08",
-      "published": "2026-12-08T14:20:00+00:00",
-      "desc": "Le forum cybercriminel Breached serait victime d'une fuite de données exposant les adresses e-mail et les pseudonymes de 335 000 utilisateurs.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "48dd409890095543ca96",
-      "title": "Cyberattaque : The North Face et Farfetch visés par des fuites de données, la piste d'un prestataire commun",
-      "url": "https://frenchbreaches.com/blog/the-north-face-farfetch-cyberattaque-fuite-donnees-bloomreach",
-      "source": "French Breaches-blog",
-      "date": "2026-12-08",
-      "published": "2026-12-08T14:08:00+00:00",
-      "desc": "The North Face et Farfetch sont visés par des fuites de données revendiquées par un même groupe de pirates. La piste Bloomreach reste à confirmer.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "58d23f8f080cea32d76d",
       "title": "PointCarré",
       "url": "https://frenchbreaches.com/alertes/pointcarr-mxernf5ik0gr16z745d",
@@ -2663,18 +2819,6 @@
       "category": "actualite"
     },
     {
-      "id": "4748f668cf5e00433ac7",
-      "title": "Cyberattaque aux États-Unis : les pirates paralysent un système mondial de paiement du département d’État",
-      "url": "https://frenchbreaches.com/blog/etats-unis-cyberattaque-departement-etat-systeme-paiement-shifts",
-      "source": "French Breaches-blog",
-      "date": "2026-12-08",
-      "published": "2026-12-08T01:19:00+00:00",
-      "desc": "Une cyberattaque aurait contraint le département d’État américain à suspendre sa plateforme mondiale de paiement SHIFTS depuis près de deux semaines.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "3da8e6dc21e021119e51",
       "title": "Selvi & Cie",
       "url": "https://frenchbreaches.com/alertes/selvi-cie-mxdw73hxk1dww8xzb48",
@@ -2767,30 +2911,6 @@
       "published": "2026-12-07T17:02:40+00:00",
       "desc": "Un chercheur en sécurité a découvert 19 fausses versions de Meta Ads Manager sur l'App Store, validées par Apple en moins de deux semaines. Deux d'entre elles s'affichaient même en publicité au-dessus de l'application officielle.",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "1f9a70d5d07d53c427d6",
-      "title": "Cyberattaque : LaLiga piratée, les données personnelles des supporters de plusieurs clubs dérobées",
-      "url": "https://frenchbreaches.com/blog/laliga-cyberattaque-fuite-donnees-supporters-clubs-espagnols",
-      "source": "French Breaches-blog",
-      "date": "2026-12-07",
-      "published": "2026-12-07T16:34:00+00:00",
-      "desc": "LaLiga confirme le vol de données personnelles de supporters après le piratage d'une plateforme numérique utilisée par plusieurs clubs de football espagnols.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "69351117f11cffbf6453",
-      "title": "Cyberattaque : après Nantes, Lyon et Lorient un prestataire équipant près de 70 clubs sportifs potentiellement piraté",
-      "url": "https://frenchbreaches.com/blog/bfan-sports-cyberattaque-fuite-donnees-clubs-sportifs",
-      "source": "French Breaches-blog",
-      "date": "2026-12-07",
-      "published": "2026-12-07T16:18:00+00:00",
-      "desc": "Prestataire de nombreux clubs sportifs, bFAN Sports pourrait être à l’origine des incidents de sécurité touchant le FC Nantes, l’OL et le FC Lorient.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2891,18 +3011,6 @@
       "category": "actualite"
     },
     {
-      "id": "38986ea40c4c163b8706",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "source": "The Hacker News",
-      "date": "2026-12-07",
-      "published": "2026-12-07T12:56:26+00:00",
-      "desc": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "c29efd34ffee47ef577d",
       "title": "Fuite de données : la France arrête les 4 hackers derrière le moteur pirate Brixhub",
       "url": "https://www.01net.com/actualites/fuite-donnees-france-arrete-4-pirates-derriere-moteur-recherche-pirate-brixhub.html",
@@ -2925,18 +3033,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "422d5eee7de2ad277f22",
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "source": "The Hacker News",
-      "date": "2026-12-07",
-      "published": "2026-12-07T11:39:40+00:00",
-      "desc": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "59f2145cb719aba9874c",
@@ -2972,18 +3068,6 @@
       "desc": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant dans la session de navigation d’un utilisateur. En attendant un correctif, l’éditeur a réactivé une mesure de protection déjà déployée en mai dernier. Exchange Online n’est pas concerné.",
       "type": "cve",
       "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "3b2f098769486fa452fc",
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "source": "The Hacker News",
-      "date": "2026-12-07",
-      "published": "2026-12-07T08:28:10+00:00",
-      "desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
-      "type": "phishing",
-      "sev": "Faible",
       "category": "actualite"
     },
     {
@@ -3067,42 +3151,6 @@
       "published": "2026-12-07T07:00:01+00:00",
       "desc": "Binance lance un programme d'au moins 10 Md$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne, sur fond d'inquiétudes liées aux progrès de l'intelligence artificielle en cryptanalyse.",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "7ba5cdccf5e302701264",
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "source": "The Hacker News",
-      "date": "2026-12-07",
-      "published": "2026-12-07T06:16:21+00:00",
-      "desc": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "665e7e0b0c9d097adcd0",
-      "title": "Cyberattaque : un géant mondial des logiciels de gestion ciblé, 703 Go de données revendiqués par des pirates",
-      "url": "https://frenchbreaches.com/blog/infor-cyberattaque-everest-fuite-donnees-code-source",
-      "source": "French Breaches-blog",
-      "date": "2026-12-07",
-      "published": "2026-12-07T00:53:00+00:00",
-      "desc": "Le groupe Everest revendique le piratage d’Infor et le vol de 703 Go de données, dont plus de vingt ans de code source et de projets industriels.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "9edd3f11e35427450eee",
-      "title": "Cyberattaque : Nestlé confirme le piratage et la fuite de près d’un million de dossiers de salariés",
-      "url": "https://frenchbreaches.com/blog/nestle-cyberattaque-ransomware-emperador-fuite-donnees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-07",
-      "published": "2026-12-07T00:36:00+00:00",
-      "desc": "Nestlé confirme avoir été victime d’une cyberattaque, après la revendication du vol de près d’un million de dossiers de salariés, dont une partie a été diffusée sur le dark web.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -3239,42 +3287,6 @@
       "category": "fuite"
     },
     {
-      "id": "8a5ee009d45346320caf",
-      "title": "123-Magnet (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/123-magnet-via-arobases-mxapbwfsj19bbiu4j19",
-      "source": "French Breaches",
-      "date": "2026-12-05",
-      "published": "2026-12-05T17:41:00+00:00",
-      "desc": "Les données de milliers de clients de 123 Magnet mises en vente sur un forum cybercriminel L'entreprise française 123 Magnet, spécialisée dans la fabrication et la vente d'aimants personnalisés et de supports publicitaires magnétiques, est visée par une importante fuite de donnée…",
-      "type": "fuite",
-      "sev": "Haute",
-      "category": "fuite"
-    },
-    {
-      "id": "1c4c8c056e637531f1eb",
-      "title": "Un Jour un Homme (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/un-jour-un-homme-via-arobases-mxao8x0ohagbyc7yrmw",
-      "source": "French Breaches",
-      "date": "2026-12-05",
-      "published": "2026-12-05T17:11:00+00:00",
-      "desc": "Un Jour Un Homme : plus de 37 000 adresses e-mail exposées après le piratage d'Arobases La boutique en ligne Un Jour Un Homme, spécialisée dans la vente de produits de rasage, de soins et de cosmétiques pour hommes, est à son tour concernée par une fuite de données liée au pirata…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "0bfed748f5576c3691eb",
-      "title": "Toys Shopping (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/toys-shopping-via-arobases-mxao3r1ucs57q4zd5iu",
-      "source": "French Breaches",
-      "date": "2026-12-05",
-      "published": "2026-12-05T17:07:00+00:00",
-      "desc": "Toys Shopping : près de 22 000 adresses e-mail exposées après le piratage d'Arobases Les conséquences de la cyberattaque visant le prestataire informatique Arobases continuent de s'étendre. Toys Shopping, boutique en ligne spécialisée dans la vente de véhicules miniatures et de m…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "d987db7d395ac723b212",
       "title": "La Boîte à Pizza",
       "url": "https://frenchbreaches.com/alertes/la-bo-te-pizza-mxanzds5c9knyusgklt",
@@ -3284,30 +3296,6 @@
       "desc": "La Boîte à Pizza : les données de plus de 21 000 clients potentiellement exposées La chaîne française de restauration La Boîte à Pizza est visée par une importante fuite de données. Des milliers de coordonnées personnelles et d'informations relatives aux commandes et aux livraiso…",
       "type": "fuite",
       "sev": "Haute",
-      "category": "fuite"
-    },
-    {
-      "id": "6bfa32204bd1b5c214ef",
-      "title": "Technique Extrême (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/technique-extr-me-via-arobases-mxanvv50lvjele04uh",
-      "source": "French Breaches",
-      "date": "2026-12-05",
-      "published": "2026-12-05T17:01:00+00:00",
-      "desc": "Technique Extrême : plus de 19 000 adresses e-mail divulguées après une cyberattaque Le spécialiste des équipements de sports de montagne Technique Extrême est à son tour concerné par une fuite de données liée au piratage du prestataire informatique Arobases. Une base de données…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "f594ab8ce34e1cdae5d0",
-      "title": "Containers du Monde (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/containers-du-monde-via-arobases-mxansdqtdvcqqu65ekp",
-      "source": "French Breaches",
-      "date": "2026-12-05",
-      "published": "2026-12-05T16:59:00+00:00",
-      "desc": "Containers du Monde : des milliers de données clients divulguées après le piratage d'Arobases Une nouvelle boutique en ligne est touchée par les conséquences du piratage du prestataire informatique Arobases. Containers du Monde, enseigne spécialisée dans la vente de meubles et d'…",
-      "type": "fuite",
-      "sev": "Faible",
       "category": "fuite"
     },
     {
@@ -3561,6 +3549,18 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
+    },
+    {
+      "id": "1f387a9f72a73c228f4e",
+      "title": "Cormeilles-en-Parisis",
+      "url": "https://frenchbreaches.com/alertes/cormeilles-en-parisis-mx7rkcipzpzowf6fub",
+      "source": "French Breaches",
+      "date": "2026-12-03",
+      "published": "2026-12-03T16:22:00+00:00",
+      "desc": "Cyberattaque à Cormeilles-en-Parisis : la mairie victime d'une attaque informatique majeure accompagnée d'une demande de rançon Mise à jour le 12 décembre 2026 à 8h00 Le groupe de ransomware Majinahanashi revendique le piratage de la mairie de Cormeilles-en-Parisis. À ce stade, a…",
+      "type": "alerte",
+      "sev": "Haute",
+      "category": "fuite"
     },
     {
       "id": "8242db387c9b908d3986",
