@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:40:05.874586+00:00",
+  "generated_at": "2026-12-17T04:03:30.838059+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,90 @@
     }
   ],
   "items": [
+    {
+      "id": "9fa8a75a384ef94d8e8a",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "date": "2026-12-17",
+      "published": "2026-12-17T01:34:34+00:00",
+      "desc": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "type": "fuite",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "d3acb658d9c7e50bff4b",
+      "title": "Nuxe (via Yotpo)",
+      "url": "https://frenchbreaches.com/alertes/nuxe-via-yotpo-mxqv8j78ps25wmln",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T01:09:00+00:00",
+      "desc": "Fuite de données chez Nuxe : la célèbre marque de cosmétiques informe ses clients Nouvelle enseigne française touchée par le piratage de Yotpo. Nuxe, célèbre marque de cosmétiques notamment connue pour son Huile Prodigieuse, informe ses clients que certaines de leurs données pers…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "1272d5f06a1c9dd1be4e",
+      "title": "Madrid, Barcelone, Málaga : le gestionnaire de 46 aéroports espagnols victime d'une cyberattaque",
+      "url": "https://frenchbreaches.com/blog/aena-cyberattaque-fuite-donnees-aeroports-espagne",
+      "source": "French Breaches-blog",
+      "date": "2026-12-17",
+      "published": "2026-12-17T00:47:00+00:00",
+      "desc": "Le gestionnaire des aéroports de Madrid, Barcelone, Málaga et Palma de Majorque annonce une cyberattaque et une possible fuite de données personnelles.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "e04855ce1da21990922f",
+      "title": "Transports publics lausannois (TL)",
+      "url": "https://frenchbreaches.com/alertes/transports-publics-lausannois-tl-mxqtd8wqq83skod6uy",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T00:19:00+00:00",
+      "desc": "Les transports publics de Lausanne victimes d'une cyberattaque Les transports publics de la région lausannoise (TL), en Suisse, ont confirmé ce mercredi 16 décembre 2026 avoir été victimes d'une cyberattaque. Plusieurs services numériques ont été mis hors service à la suite de l'…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "3056c8b3fde287036845",
+      "title": "Le ministère américain de la Justice victime d'une cyberattaque assistée par l'intelligence artificielle",
+      "url": "https://frenchbreaches.com/blog/cyberattaque-ministere-justice-etats-unis",
+      "source": "French Breaches-blog",
+      "date": "2026-12-17",
+      "published": "2026-12-17T00:13:00+00:00",
+      "desc": "Le ministère américain de la Justice confirme un incident informatique dans un contexte de cyberattaques exploitant une faille critique de Microsoft.",
+      "type": "alerte",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "41e37f21001f77893f2b",
+      "title": "Wonder e-card",
+      "url": "https://frenchbreaches.com/alertes/wonder-e-card-mxqszodfibe7nox2l0f",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T00:08:00+00:00",
+      "desc": "Cyberattaque chez Wonder e-card : des clients privés de leurs cartes cadeaux à l'approche de Noël Mauvaise surprise pour les détenteurs de cartes cadeaux Wonder e-card à quelques jours de Noël. Le service proposé par Wonderbox confirme avoir été victime d'une cyberattaque, entraî…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "6201fa604b00c912529b",
+      "title": "OMEGA",
+      "url": "https://frenchbreaches.com/alertes/omega-mxqs9fjnrahm1a8e",
+      "source": "French Breaches",
+      "date": "2026-12-16",
+      "published": "2026-12-16T23:44:00+00:00",
+      "desc": "OMEGA victime d'une cyberattaque, des données de clients compromises Le célèbre horloger suisse OMEGA, propriété de Swatch Group, confirme une fuite de données personnelles après une intrusion informatique visant sa boutique en ligne. Des informations relatives à des achats effec…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "a04967ebbe42daee407a",
       "title": "Asnières-sur-Seine",
@@ -959,18 +1043,6 @@
       "category": "actualite"
     },
     {
-      "id": "1eb1a0c9f2bbd2e9a92d",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "source": "BleepingComputer",
-      "date": "2026-12-15",
-      "published": "2026-12-15T20:53:52+00:00",
-      "desc": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "c1d9c80357542f2c51c6",
       "title": "Cdiscount",
       "url": "https://frenchbreaches.com/alertes/cdiscount-mxp5g220b2thqfla8cu",
@@ -1855,30 +1927,6 @@
       "published": "2026-12-14T20:48:00+00:00",
       "desc": "La cybersécurité OT doit concilier la protection des équipements industriels et le partage des informations. ... Lire plus L’article Et si l’usage de data diode mettait les cyberattaques industrielles en sens interdit ? est apparu en premier sur cyber-securite.fr .",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "7656ef37d0557f3104b6",
-      "title": "Cyberattaque : une association internationale du secteur pétrolier visée par des pirates",
-      "url": "https://frenchbreaches.com/blog/iploca-cyberattaque-fuite-donnees-secteur-petrolier",
-      "source": "French Breaches-blog",
-      "date": "2026-12-14",
-      "published": "2026-12-14T17:57:00+00:00",
-      "desc": "L'IPLOCA, association regroupant notamment TotalEnergies, VINCI et Renault Trucks, serait victime d'un vol de documents financiers confidentiels.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "3e36d5e41ccc8789e82c",
-      "title": "Fuite de données chez Cerballiance : le géant des analyses médicales confirme le piratage, plus de 2 millions de dossiers revendiqués",
-      "url": "https://frenchbreaches.com/blog/cerballiance-piratage-fuite-donnees-patients-laboratoires",
-      "source": "French Breaches-blog",
-      "date": "2026-12-14",
-      "published": "2026-12-14T17:41:00+00:00",
-      "desc": "Cerballiance confirme une fuite de données de patients, un mois après notre alerte sur la mise en vente présumée de plus de 2,1 millions de dossiers.",
-      "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2817,54 +2865,6 @@
       "type": "cve",
       "sev": "Critique",
       "category": "actualite"
-    },
-    {
-      "id": "94b885e7b70cb67f2728",
-      "title": "Hey!",
-      "url": "https://frenchbreaches.com/alertes/hey-mxic8n7876qstf8lhw5",
-      "source": "French Breaches",
-      "date": "2026-12-11",
-      "published": "2026-12-11T01:58:00+00:00",
-      "desc": "Cyberattaque chez hey! : les données de près de 30 000 clients dérobées Des milliers d'abonnés belges sont concernés par une fuite de données particulièrement sensibles. hey!, marque de l'opérateur Orange Belgique, confirme avoir été victime d'une intrusion frauduleuse sur l'une…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "51a199402db342d915f9",
-      "title": "Appart'City",
-      "url": "https://frenchbreaches.com/alertes/appart-city-mxic6d4epm2re2ozub",
-      "source": "French Breaches",
-      "date": "2026-12-11",
-      "published": "2026-12-11T01:54:00+00:00",
-      "desc": "Appart’City alerte ses clients après une cyberattaque chez un prestataire de réservation Vous avez récemment réservé un séjour chez Appart’City ? Vos informations personnelles pourraient avoir été exposées à la suite d’un incident de cybersécurité touchant l’un des prestataires t…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "b2538c5d273596a48edb",
-      "title": "Optic 2000 (via Essilor)",
-      "url": "https://frenchbreaches.com/alertes/optic-2000-via-essilor-mxic29bshrdwm26jmgw",
-      "source": "French Breaches",
-      "date": "2026-12-11",
-      "published": "2026-12-11T01:52:00+00:00",
-      "desc": "Optic 2000 alerte ses clients après le piratage d'un fournisseur de verres optiques Vous avez acheté des lunettes entre le 7 août et le 31 octobre 2026 ? Vos données personnelles pourraient être concernées par une cyberattaque ayant touché le portail de commandes des fournisseurs…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "7d8c7446ae84e74c6040",
-      "title": "Aqua-Techniques",
-      "url": "https://frenchbreaches.com/alertes/aqua-techniques-mxibyvc07gto24r4e9a",
-      "source": "French Breaches",
-      "date": "2026-12-11",
-      "published": "2026-12-11T01:49:00+00:00",
-      "desc": "Aqua-Techniques : les données personnelles de clients exposées après un incident chez un prestataire Les clients d'Aqua-Techniques sont appelés à la vigilance. L'entreprise française spécialisée dans la filtration et le traitement de l'eau aurait informé ses clients d'un accès no…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "31b73be758e363a706fc",
