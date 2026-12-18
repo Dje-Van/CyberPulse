@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:49:35.497572+00:00",
+  "generated_at": "2026-12-18T17:11:47.935388+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,174 @@
     }
   ],
   "items": [
+    {
+      "id": "2a24d51bda85461dc8e3",
+      "title": "TDAH France",
+      "url": "https://frenchbreaches.com/alertes/tdah-france-mxt7whp2ipfpbrx41kh",
+      "source": "French Breaches",
+      "date": "2026-12-18",
+      "published": "2026-12-18T16:41:00+00:00",
+      "desc": "Des informations personnelles de donateurs et d'adhérents de l'association TDAH France potentiellement exposées L'association française HyperSupers – TDAH France, qui accompagne les personnes concernées par le trouble du déficit de l'attention avec ou sans hyperactivité, est visé…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "af2294154cdbe1a22a8d",
+      "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+      "source": "Actualités securite",
+      "date": "2026-12-18",
+      "published": "2026-12-18T15:54:19+00:00",
+      "desc": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de conformité vise notamment à limiter les contournements des restrictions américaines sur les exportations de composants vers la Chine.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "7ee42d518a191b45d042",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "BleepingComputer",
+      "date": "2026-12-18",
+      "published": "2026-12-18T15:00:10+00:00",
+      "desc": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "4c3453f466bcc7d76124",
+      "title": "Passage du désir (via Yotpo)",
+      "url": "https://frenchbreaches.com/alertes/passage-du-d-sir-via-yotpo-mxt3sv36t5iehn9n",
+      "source": "French Breaches",
+      "date": "2026-12-18",
+      "published": "2026-12-18T14:45:00+00:00",
+      "desc": "Fuite de données : Passage du Désir touché par la cyberattaque visant son prestataire Yotpo L’enseigne française spécialisée dans les accessoires intimes et les produits destinés aux couples Passage du Désir est à son tour concernée par le piratage de Yotpo. Dans une notification…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "d7ed9ba88fa4cf732807",
+      "title": "Un faux entretien d’embauche à l’origine du piratage du gestionnaire de mots de passe 1Password",
+      "url": "https://frenchbreaches.com/blog/1password-piratage-faux-entretien-embauche",
+      "source": "French Breaches-blog",
+      "date": "2026-12-18",
+      "published": "2026-12-18T14:41:38+00:00",
+      "desc": "Le gestionnaire de mots de passe 1Password révèle les circonstances de son piratage de novembre 2026. Un développeur a été piégé lors d’un faux entretien d’embauche.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "ac882e156ddbd53e8601",
+      "title": "Infostealers : 3 gestes pour protéger l’ordinateur familial à Noël",
+      "url": "https://www.cyber-securite.fr/infostealers-3-gestes-pour-proteger-lordinateur-familial-a-noel/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-18",
+      "published": "2026-12-18T13:57:21+00:00",
+      "desc": "Les infostealers profitent des fêtes pour viser les ordinateurs partagés en famille. Outpost24 a recensé ... Lire plus L’article Infostealers : 3 gestes pour protéger l’ordinateur familial à Noël est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "73d06870026af4563d6e",
+      "title": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
+      "source": "Actualités securite",
+      "date": "2026-12-18",
+      "published": "2026-12-18T13:34:46+00:00",
+      "desc": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "10426bdf3677144b4a64",
+      "title": "Piratage des frigos : l’ANSSI alerte sur des installations encore vulnérables en France",
+      "url": "https://www.01net.com/actualites/piratage-des-frigos-lanssi-alerte-sur-des-installations-encore-vulnerables-en-france.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-18",
+      "published": "2026-12-18T13:01:20+00:00",
+      "desc": "Deux mois après les cyberattaques contre les systèmes de réfrigération de supermarchés français, l'ANSSI a repéré des installations qui pourraient encore être vulnérables. Les opérateurs Internet relaient l'alerte auprès de leurs abonnés concernés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "8bf1730eb75bb13b779d",
+      "title": "Paymium (via Powens)",
+      "url": "https://frenchbreaches.com/alertes/paymium-via-powens-mxszvaprzmkcbjyn",
+      "source": "French Breaches",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:54:00+00:00",
+      "desc": "Paymium : des données de paiement de clients exposées après le piratage d’un prestataire La plateforme française d'achat et de vente de cryptomonnaies Paymium est concernée par un incident de sécurité informatique chez son prestataire Powens. Selon une notification adressée aux c…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "d6a5e561b2f94bb3f689",
+      "title": "IKEA rattrapé par la cyberattaque de Yotpo, les données de ses clients potentiellement exposées",
+      "url": "https://frenchbreaches.com/blog/ikea-fuite-donnees-clients-yotpo",
+      "source": "French Breaches-blog",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:04:00+00:00",
+      "desc": "IKEA serait à son tour concerné par la cyberattaque de Yotpo, son prestataire spécialisé dans les avis clients. Des données personnelles et des informations relatives aux achats pourraient être exposées.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "ce1d72c135436cd156df",
+      "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+      "source": "Actualités securite",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:03:45+00:00",
+      "desc": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072 bits minimum. Cette mesure transitoire doit accompagner l'accélération de la migration vers la cryptographie post-quantique.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "cc0805a8f1cfd9953667",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:02:23+00:00",
+      "desc": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+      "type": "actualite",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "773366dddb379b702059",
+      "title": "Revoir le webinaire - La procédure de sanction simplifiée",
+      "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+      "source": "CNIL — Actualités",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "desc": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "56f68701694a46955197",
+      "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+      "url": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+      "source": "CNIL — Actualités",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:00:00+00:00",
+      "desc": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «&nbsp;sous-traitant&nbsp;» élaborés par la CNIL en tant que label européen de protection des données.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "15c34f6be7d0260c7f59",
       "title": "Saint-Lô Agglo (via GESBAC)",
@@ -35,6 +203,18 @@
       "category": "fuite"
     },
     {
+      "id": "f2b31041d236f9a1f1e6",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18",
+      "published": "2026-12-18T11:37:38+00:00",
+      "desc": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
       "id": "8e98fb3c762c5c9d5a0c",
       "title": "Le fabricant de coques pour smartphones OtterBox alerte ses clients après une cyberattaque",
       "url": "https://frenchbreaches.com/blog/otterbox-yotpo-fuite-donnees-clients",
@@ -43,6 +223,18 @@
       "published": "2026-12-18T11:27:00+00:00",
       "desc": "OtterBox confirme une fuite de données chez son prestataire Yotpo. Des noms, e-mails, numéros de téléphone et informations de commandes sont concernés.",
       "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "f820ea709164325d8aa1",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18",
+      "published": "2026-12-18T11:25:19+00:00",
+      "desc": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -381,6 +573,42 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
+    },
+    {
+      "id": "0f6b0cbc88128e070f65",
+      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-18",
+      "published": "2026-12-18T00:00:00+00:00",
+      "desc": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "5e74920a77784e93c339",
+      "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-18",
+      "published": "2026-12-18T00:00:00+00:00",
+      "desc": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
+    },
+    {
+      "id": "76da2405e29d0efaf363",
+      "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+      "source": "CERT-FR — Avis et alertes",
+      "date": "2026-12-18",
+      "published": "2026-12-18T00:00:00+00:00",
+      "desc": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "alerte"
     },
     {
       "id": "eb4b4c9b1290b29838b5",
@@ -1218,18 +1446,6 @@
       "date": "2026-12-17",
       "published": "2026-12-17T10:38:03+00:00",
       "desc": "Cybersécurité managée QUIVIV : plus de 1 200 postes protégés chez une centaine de clients. CELESTE en fera sa plateforme cyber après avoir racheté Alekso.L’article CELESTE accélère dans la cyber managée en rachetant Alekso et sa solution QUIVIV est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "e49371dcb3dae8baca5b",
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17",
-      "published": "2026-12-17T10:00:00+00:00",
-      "desc": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -2171,18 +2387,6 @@
       "category": "actualite"
     },
     {
-      "id": "680ba5090e1306d642e6",
-      "title": "Assurance cyber : face à la flambée des sinistres, les assureurs seront-ils les premiers à couper le robinet ?",
-      "url": "https://www.cyber-securite.fr/assurance-cyber-face-a-la-flambee-des-sinistres-les-assureurs-seront-ils-les-premiers-a-couper-le-robinet/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-16",
-      "published": "2026-12-16T07:31:25+00:00",
-      "desc": "Les sinistres cyber mettent sous pression les assureurs et les entreprises françaises. Leur hausse renchérit ... Lire plus L’article Assurance cyber : face à la flambée des sinistres, les assureurs seront-ils les premiers à couper le robinet ? est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "197977f476c3fd77a83a",
       "title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
@@ -2399,30 +2603,6 @@
       "category": "fuite"
     },
     {
-      "id": "1633cb6840c7b34b057e",
-      "title": "Nurtik",
-      "url": "https://frenchbreaches.com/alertes/nurtik-mxpbs5d9hk656pkrp8n",
-      "source": "French Breaches",
-      "date": "2026-12-15",
-      "published": "2026-12-15T23:19:00+00:00",
-      "desc": "Fuite de données chez Nurtik, une plateforme utilisée par plus de 300 destinations touristiques À quelques jours des vacances de Noël, le secteur du tourisme français est frappé par une nouvelle cyberattaque. Nurtik, une plateforme de gestion des contacts et de marketing numériqu…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "a84d1bbc70bb473071d9",
-      "title": "SWICA",
-      "url": "https://frenchbreaches.com/alertes/swica-mxpajze2ksg7ujr0mmd",
-      "source": "French Breaches",
-      "date": "2026-12-15",
-      "published": "2026-12-15T22:45:00+00:00",
-      "desc": "L'assureur suisse SWICA victime d'une cyberattaque, des données de salariés compromises Le secteur suisse de l'assurance de nouveau confronté à une cyberattaque. SWICA, l'un des principaux groupes d'assurance maladie et accidents du pays, confirme avoir été touché par un incident…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "290cde3deb15092f624c",
       "title": "Le géant informatique MSI confirme un incident de sécurité touchant son service membres",
       "url": "https://frenchbreaches.com/blog/msi-cyberattaque-fuite-donnees-clients-decembre-2026",
@@ -2469,18 +2649,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "e0df5bcde364b7ab50f9",
-      "title": "BTEE SA",
-      "url": "https://frenchbreaches.com/alertes/btee-sa-mxp0d4hyaosgpmvc7xo",
-      "source": "French Breaches",
-      "date": "2026-12-15",
-      "published": "2026-12-15T17:57:00+00:00",
-      "desc": "BTEE SA confirme une cyberattaque chez son prestataire informatique, des aéroports concernés L'entreprise suisse BTEE SA, spécialisée notamment dans la sécurité aéroportuaire, confirme avoir été touchée par une cyberattaque visant l'infrastructure informatique de l'un de ses pres…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "51148e3898cc7615d514",
@@ -2531,18 +2699,6 @@
       "category": "actualite"
     },
     {
-      "id": "d20c67d0cf53f28890ee",
-      "title": "Cyberattaques : la France s'apprête à durcir les règles pour protéger des millions de citoyens",
-      "url": "https://frenchbreaches.com/blog/nis2-loi-resilience-cyberattaques-france-entreprises",
-      "source": "French Breaches-blog",
-      "date": "2026-12-15",
-      "published": "2026-12-15T15:19:00+00:00",
-      "desc": "Face aux cyberattaques, la France veut imposer de nouvelles obligations à 15 000 organisations",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "d4fc128c885de35c35c4",
       "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
       "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
@@ -2550,18 +2706,6 @@
       "date": "2026-12-15",
       "published": "2026-12-15T14:27:17+00:00",
       "desc": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "6d96db6146253b699730",
-      "title": "Adresses IP, cartes d'identité, appels téléphoniques : la Belgique intensifie sa lutte contre le piratage",
-      "url": "https://frenchbreaches.com/blog/belgique-piratage-adresses-ip-visiteurs-donnees-personnelles",
-      "source": "French Breaches-blog",
-      "date": "2026-12-15",
-      "published": "2026-12-15T13:10:00+00:00",
-      "desc": "La Belgique exige la transmission d'adresses IP de visiteurs de sites pirates, de pièces d'identité, de coordonnées bancaires et de relevés d'appels.",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -3045,42 +3189,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "860b8c99f41c0fa4d1a7",
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-      "source": "The Hacker News",
-      "date": "2026-12-14",
-      "published": "2026-12-14T11:40:03+00:00",
-      "desc": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "d9c9bfbd9f1d3bdda7a0",
-      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-      "source": "The Hacker News",
-      "date": "2026-12-14",
-      "published": "2026-12-14T10:59:08+00:00",
-      "desc": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "891a414a100159e54904",
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-      "source": "The Hacker News",
-      "date": "2026-12-14",
-      "published": "2026-12-14T10:03:00+00:00",
-      "desc": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "d70301c1c7fe817340f7",
@@ -3599,18 +3707,6 @@
       "category": "alerte"
     },
     {
-      "id": "424c5cdde5620029135a",
-      "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-12-10",
-      "published": "2026-12-10T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
       "id": "1e660248c6771dfa6202",
       "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
@@ -3642,18 +3738,6 @@
       "date": "2026-12-10",
       "published": "2026-12-10T00:00:00+00:00",
       "desc": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
-    },
-    {
-      "id": "6f398b4c25b3f5e67f35",
-      "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-12-10",
-      "published": "2026-12-10T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
@@ -3729,18 +3813,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "b054e04ae5558264629c",
-      "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-      "source": "CERT-FR — Avis et alertes",
-      "date": "2026-12-09",
-      "published": "2026-12-09T00:00:00+00:00",
-      "desc": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "alerte"
     },
     {
       "id": "daed721da8c3136093a1",
@@ -3835,18 +3907,6 @@
       "published": "2026-12-08T06:57:53+00:00",
       "desc": "Un simple changement de carte SIM peut parfois suffire à vider un compte bancaire. C'est ce qu'a découvert un buraliste du Nord, victime d'une fraude qui lui a coûté près de 11 000 euros. Son nom : le SIM swapping. Une technique encore peu connue, mais dont les conséquences peuvent être particulièrement lourdes.",
       "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "d4a5a94cb0a7e548e459",
-      "title": "Apple a vendu la première place de l’App Store à de fausses applis qui volaient des comptes Facebook",
-      "url": "https://www.01net.com/actualites/apple-a-vendu-la-premiere-place-de-lapp-store-a-de-fausses-applis-qui-volaient-des-comptes-facebook.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-07",
-      "published": "2026-12-07T17:02:40+00:00",
-      "desc": "Un chercheur en sécurité a découvert 19 fausses versions de Meta Ads Manager sur l'App Store, validées par Apple en moins de deux semaines. Deux d'entre elles s'affichaient même en publicité au-dessus de l'application officielle.",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -4019,18 +4079,6 @@
       "category": "actualite"
     },
     {
-      "id": "7c19fb424ecb3fcc9854",
-      "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
-      "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
-      "source": "CNIL — Actualités",
-      "date": "2026-12-04",
-      "published": "2026-12-04T12:00:00+00:00",
-      "desc": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducation, mais aussi sur l’évolution du rôle des DPO.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "eda5a8c5fe9af2796cc6",
       "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
@@ -4050,54 +4098,6 @@
       "date": "2026-12-03",
       "published": "2026-12-03T16:52:52+00:00",
       "desc": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels difficiles à mettre à jour et demande aux fournisseurs d'anticiper cette migration.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "d23f26de1a3decb21426",
-      "title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
-      "source": "Actualités securite",
-      "date": "2026-12-03",
-      "published": "2026-12-03T13:17:04+00:00",
-      "desc": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des projets liés à la plateforme Vera Rubin.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "f2124a8e40713c727ad1",
-      "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
-      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
-      "source": "CNIL — Actualités",
-      "date": "2026-12-03",
-      "published": "2026-12-03T12:00:00+00:00",
-      "desc": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "732065ad9fedc7dbb560",
-      "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
-      "source": "Actualités securite",
-      "date": "2026-12-01",
-      "published": "2026-12-01T10:39:25+00:00",
-      "desc": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de déploiement continus. Microsoft recommande de reconstruire les environnements touchés et de renouveler les identifiants susceptibles d'avoir été exposés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "877a0587157d00ea5fc8",
-      "title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
-      "source": "Actualités securite",
-      "date": "2026-12-01",
-      "published": "2026-12-01T09:49:16+00:00",
-      "desc": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle Claude encore inédit, ces découvertes soulèvent des interrogations sur la robustesse à long terme de certains standards post-quantiques, sans remettre en cause la sécurité des systèmes actuellement déployés.",
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
