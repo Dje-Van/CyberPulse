@@ -1,15 +1,147 @@
 {
-  "generated_at": "2026-12-17T21:40:01.329878+00:00",
+  "generated_at": "2026-12-18T03:26:20.308688+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
   "errors": [
     {
       "source": "CISA — Known Exploited Vulnerabilities",
-      "error": "404 Client Error: Not Found for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
+      "error": "503 Server Error: Service Unavailable for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
     }
   ],
   "items": [
+    {
+      "id": "125462836b2db92e281c",
+      "title": "Le géant pharmaceutique Grifols victime d'une cyberattaque",
+      "url": "https://frenchbreaches.com/blog/grifols-cyberattaque-fuite-donnees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-18",
+      "published": "2026-12-18T03:14:00+00:00",
+      "desc": "Le laboratoire pharmaceutique espagnol Grifols confirme un incident de cybersécurité ayant entraîné une exposition de données dont l'étendue reste à déterminer.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "df808badf4d596270fa9",
+      "title": "Fuite de données : la marque de puériculture Tommee Tippee alerte ses clients",
+      "url": "https://frenchbreaches.com/blog/tommee-tippee-fuite-donnees-clients-yotpo",
+      "source": "French Breaches-blog",
+      "date": "2026-12-18",
+      "published": "2026-12-18T03:12:00+00:00",
+      "desc": "Tommee Tippee confirme que les noms, adresses e-mail et numéros de téléphone de clients ont été compromis chez son prestataire informatique Yotpo.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "bdcfc4ec595cdc90bc2f",
+      "title": "Cyberattaque : SEUR, transporteur du groupe La Poste, alerte ses client",
+      "url": "https://frenchbreaches.com/blog/seur-groupe-la-poste-cyberattaque-fuite-donnees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-18",
+      "published": "2026-12-18T03:10:00+00:00",
+      "desc": "SEUR, transporteur espagnol du groupe La Poste, confirme un incident de sécurité susceptible d'avoir exposé des données clients et des informations de livraison.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b6737bbc856fd3b8b81b",
+      "title": "eToro aurait été piraté, les données de près de 500 000 investisseurs menacées",
+      "url": "https://frenchbreaches.com/blog/etoro-piratage-fuite-donnees-investisseurs",
+      "source": "French Breaches-blog",
+      "date": "2026-12-18",
+      "published": "2026-12-18T00:59:00+00:00",
+      "desc": "Des pirates revendiquent le vol de données de 486 064 comptes eToro, dont 115 753 comptes vérifiés, et réclament 450 000 dollars.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "eb4b4c9b1290b29838b5",
+      "title": "Enseignement catholique",
+      "url": "https://frenchbreaches.com/alertes/enseignement-catholique-mxsbgy7wwjuw8qpyk4f",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T23:50:00+00:00",
+      "desc": "Enseignement catholique : plus de 363 000 données revendiquées après un premier piratage en mars L'Enseignement catholique de nouveau dans le viseur des cybercriminels. Ce jeudi 17 décembre 2026, un pirate informatique affirme détenir une base de 363 159 enregistrements attribués…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "9fb4280686cfa73488ea",
+      "title": "Dieppe-Maritime (via GESBAC)",
+      "url": "https://frenchbreaches.com/alertes/dieppe-maritime-via-gesbac-mxs6b615ve99vt988je",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T23:06:00+00:00",
+      "desc": "Cyberattaque : les données personnelles des usagers de Dieppe-Maritime pourraient être exposées La communauté d'agglomération Dieppe-Maritime est concernée par la cyberattaque visant GESBAC, son prestataire informatique spécialisé dans la gestion des déchets. Des données personne…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "49ae892f9016c62b4775",
+      "title": "Interco Normandie Sud Eure (via GESBAC)",
+      "url": "https://frenchbreaches.com/alertes/interco-normandie-sud-eure-via-gesbac-mxs64l1zsuba6or85t",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T23:04:00+00:00",
+      "desc": "Cyberattaque en Normandie : les données des usagers de 41 communes potentiellement exposées L'Interco Normandie Sud Eure a annoncé ce mercredi 16 décembre 2026 avoir été touchée par une cyberattaque visant son prestataire informatique GESBAC. Des données personnelles concernant l…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "bfd52143e6b8eebd35ca",
+      "title": "GESBAC",
+      "url": "https://frenchbreaches.com/alertes/gesbac-mxs5uf7bxnsbaxvtps",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T22:56:00+00:00",
+      "desc": "Cyberattaque chez GESBAC : les données des habitants de 49 collectivités françaises menacées Une nouvelle cyberattaque touche les collectivités territoriales françaises. GESBAC, un prestataire informatique spécialisé dans la gestion des déchets et des déchèteries, a été victime d…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "faefdafd0898113937fe",
+      "title": "Les médiathèques du Mans",
+      "url": "https://frenchbreaches.com/alertes/les-m-diath-ques-du-mans-mxs5rrekx7yqjnvzka",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T22:53:00+00:00",
+      "desc": "Les médiathèques du Mans victimes d'une cyberattaque, leur site Internet paralysé Le réseau des cinq médiathèques du Mans, dans la Sarthe, a été victime d'une cyberattaque dans la nuit du 6 au 7 décembre 2026. Le piratage a entraîné le détournement de son site Internet et l'envoi…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "59ab8ff75e9e57d345ef",
+      "title": "Sonepar",
+      "url": "https://frenchbreaches.com/alertes/sonepar-mxs4vglmi0dfukerm8",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T22:28:00+00:00",
+      "desc": "Sonepar aurait été piraté, des données de salariés dans 10 pays menacées de divulgation Le géant français de la distribution de matériel électrique Sonepar est visé par une revendication de cyberattaque ce jeudi 17 décembre 2026. Un groupe de ransomware affirme détenir des donnée…",
+      "type": "alerte",
+      "sev": "Haute",
+      "category": "fuite"
+    },
+    {
+      "id": "19f24eeff96f9e365738",
+      "title": "Ledger (via Yotpo)",
+      "url": "https://frenchbreaches.com/alertes/ledger-via-yotpo-mxsb4ckmw70raql10fs",
+      "source": "French Breaches",
+      "date": "2026-12-17",
+      "published": "2026-12-17T22:01:00+00:00",
+      "desc": "Ledger : nouvelle fuite de données chez le géant français des portefeuilles de cryptomonnaies Le fabricant français de portefeuilles de cryptomonnaies Ledger confirme une nouvelle fuite de données personnelles ce jeudi 17 décembre 2026. Un pirate informatique a accédé à des infor…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "bcd2b6e5002fddf87108",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -545,7 +677,7 @@
       "source": "CISA — Cybersecurity Advisories",
       "date": "2026-12-17",
       "published": "2026-12-17T12:00:00+00:00",
-      "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-Site Request Forgery (CSRF), Use of Hard-coded Cryptographic Key Background Critical Infrastructure Sectors: Communications, Energy, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-149932 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk. Read More 0 Affected Product Additional Metrics Relevant CWE: CWE-306 Missing Authentication for Critical Function CVSS Version Base Score Base Severity Vector String 3.1 10 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H 4.0 9.9 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:H/SA:H View CVE Details CVE-2026-149933 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper verification of firmware update authenticity, relying only on checksum and h",
+      "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937) CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-Site Request Forgery (CSRF), Use of Hard-coded Cryptographic Key Background Critical Infrastructure Sectors: Communications, Energy, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-149932 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk. Read More 1 Affected Product Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 Product Status: known_affected Remediations Vendor fix Tycon Systems recommends updating the TPDIN-SC48-20 V3 switch board firmware to 3.2.0 or a later published release, following the firmware download page https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware and the release notes https://firm.tyco",
       "type": "cve",
       "sev": "Critique",
       "category": "alerte"
@@ -581,7 +713,7 @@
       "source": "CISA — Cybersecurity Advisories",
       "date": "2026-12-17",
       "published": "2026-12-17T12:00:00+00:00",
-      "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-1234 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations Mitigation Oxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-824 Access of Uninitialized Pointer CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-12345 A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execute arb",
+      "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-155310 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations Mitigation Oxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-824 Access of Uninitialized Pointer CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-155311 A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execu",
       "type": "cve",
       "sev": "Critique",
       "category": "alerte"
@@ -2171,42 +2303,6 @@
       "category": "fuite"
     },
     {
-      "id": "de6f9013305a06c3f49b",
-      "title": "Le géant du luxe Gucci menacé d'une nouvelle fuite de données",
-      "url": "https://frenchbreaches.com/blog/gucci-kering-cyberattaque-fuite-donnees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-15",
-      "published": "2026-12-15T12:52:00+00:00",
-      "desc": "Gucci, propriété du groupe français Kering, est visé par une revendication de piratage portant sur 32 583 comptes et des milliers de données bancaires.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "8facdd243087a5e28974",
-      "title": "Le géant du luxe Prada visé par une cyberattaque, plus de 22 000 personnes potentiellement concernées",
-      "url": "https://frenchbreaches.com/blog/prada-group-cyberattaque-fuite-donnees-miu-miu",
-      "source": "French Breaches-blog",
-      "date": "2026-12-15",
-      "published": "2026-12-15T12:50:00+00:00",
-      "desc": "Prada Group fait l'objet d'une revendication de piratage portant sur plus de 22 000 participants à des événements et les coordonnées de 619 boutiques.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "84f8d2a4fc22f918bf93",
-      "title": "FLOA : près de 80 000 comptes potentiellement touchés, les risques liés au vol de votre IBAN",
-      "url": "https://frenchbreaches.com/blog/floa-fuite-donnees-iban-risques-protection",
-      "source": "French Breaches-blog",
-      "date": "2026-12-15",
-      "published": "2026-12-15T12:43:00+00:00",
-      "desc": "Près de 80 000 comptes seraient concernés par la fuite de données interne chez FLOA. Découvrez les risques liés au vol de votre IBAN et comment vous protéger.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "b1149635f405707a1009",
       "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
       "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
@@ -2615,18 +2711,6 @@
       "category": "actualite"
     },
     {
-      "id": "b4457cec81b68236f4a4",
-      "title": "Vous avez acheté un forfait de ski en ligne ? Attention à vos données personnelles",
-      "url": "https://frenchbreaches.com/blog/vacances-ski-cyberattaque-forfaits-stations-donnees-personnelles",
-      "source": "French Breaches-blog",
-      "date": "2026-12-15",
-      "published": "2026-12-15T03:37:00+00:00",
-      "desc": "À l'approche des vacances de Noël, le piratage d'e-Liberty, spécialiste de la vente de forfaits de ski, expose potentiellement les données des vacanciers.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "8ad2977d031ce27924e8",
       "title": "Étoffe",
       "url": "https://frenchbreaches.com/alertes/toffe-mxo5b85eorp3vl3lioe",
@@ -2723,18 +2807,6 @@
       "category": "fuite"
     },
     {
-      "id": "668a8ed77fd6deb6b63d",
-      "title": "SNCF Optim’services (via Medius)",
-      "url": "https://frenchbreaches.com/alertes/sncf-optim-services-via-medius-mxnsig9f50z54yu1vu2",
-      "source": "French Breaches",
-      "date": "2026-12-14",
-      "published": "2026-12-14T21:31:00+00:00",
-      "desc": "SNCF : des salariés exposés à un risque de fuite de leurs données bancaires après une cyberattaque Les cheminots appelés à la vigilance. SNCF Optim’services, structure chargée de fonctions support au sein du groupe ferroviaire, alerte les salariés à la suite d'une cyberattaque vi…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "89f4fff0c56d76b67676",
       "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
       "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
@@ -2747,18 +2819,6 @@
       "category": "actualite"
     },
     {
-      "id": "fe32087dbd0513a3d08a",
-      "title": "Ordre de Malte France (via Flatchr)",
-      "url": "https://frenchbreaches.com/alertes/ordre-de-malte-france-via-flatchr-mxnjrl7diyueupeozch",
-      "source": "French Breaches",
-      "date": "2026-12-14",
-      "published": "2026-12-14T17:00:00+00:00",
-      "desc": "Les données des candidats de l’Ordre de Malte France exposées après le piratage d’un prestataire La liste des organisations françaises touchées par le piratage de Flatchr continue de s'allonger. L'Ordre de Malte France, association humanitaire intervenant notamment dans les domai…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "8c8f2f3fb2bf405bf19f",
       "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
       "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
@@ -2769,42 +2829,6 @@
       "type": "alerte",
       "sev": "Haute",
       "category": "actualite"
-    },
-    {
-      "id": "2834ef138003858c2ab2",
-      "title": "Globecast",
-      "url": "https://frenchbreaches.com/alertes/globecast-mxnhksasqm5ypz0pcyi",
-      "source": "French Breaches",
-      "date": "2026-12-14",
-      "published": "2026-12-14T16:21:00+00:00",
-      "desc": "Une filiale d'Orange spécialisée dans la diffusion TV menacée d'une fuite massive de données Nouvelle alerte dans le secteur français des télécommunications. Globecast, entreprise du groupe Orange spécialisée dans la diffusion de chaînes de télévision et la transmission d'événeme…",
-      "type": "alerte",
-      "sev": "Haute",
-      "category": "fuite"
-    },
-    {
-      "id": "774b6033374057062e21",
-      "title": "Alltricks (via Bazaarvoice)",
-      "url": "https://frenchbreaches.com/alertes/alltricks-via-bazaarvoice-mxngtd2ta7hrqu6rs5u",
-      "source": "French Breaches",
-      "date": "2026-12-14",
-      "published": "2026-12-14T16:05:00+00:00",
-      "desc": "Alltricks victime d'une fuite de données à la suite d'une cyberattaque chez son prestataire Bazaarvoice Vous avez récemment acheté un vélo, des chaussures de running ou des équipements sportifs chez Alltricks ? Certaines informations relatives à vos achats pourraient désormais se…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "13c5b32cb8a6ee59bdcb",
-      "title": "DomiFa",
-      "url": "https://frenchbreaches.com/alertes/domifa-mxngnfsouwx3mgj7wo",
-      "source": "French Breaches",
-      "date": "2026-12-14",
-      "published": "2026-12-14T16:01:00+00:00",
-      "desc": "Cyberattaque chez DomiFa : des données sensibles de personnes sans domicile stable compromises Situation professionnelle, difficultés de logement, composition du foyer, documents justificatifs… Des informations particulièrement sensibles concernant des personnes en situation de p…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "d5b3f94df14b5c93642b",
@@ -3023,18 +3047,6 @@
       "category": "actualite"
     },
     {
-      "id": "cf1b6ad1bcfdfb48cec6",
-      "title": "Atlantique Caisses Systèmes (ACS)",
-      "url": "https://frenchbreaches.com/alertes/atlantique-caisses-syst-mes-acs-mxmmtqttw9i9dyffqsq",
-      "source": "French Breaches",
-      "date": "2026-12-14",
-      "published": "2026-12-14T02:03:00+00:00",
-      "desc": "Atlantique Caisses Systèmes : des milliers de données professionnelles et personnelles potentiellement compromises Les données de milliers de professionnels français pourraient se retrouver entre les mains de cybercriminels. Atlantique Caisses Systèmes (ACS), entreprise spécialis…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "d6c4255275302c42b5ea",
       "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
@@ -3057,18 +3069,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "bd9fd14342786a200c09",
-      "title": "Coopérative U (via Bazaarvoice)",
-      "url": "https://frenchbreaches.com/alertes/coop-rative-u-via-bazaarvoice-mxm3mddzbsoqft7i6uu",
-      "source": "French Breaches",
-      "date": "2026-12-13",
-      "published": "2026-12-13T16:07:00+00:00",
-      "desc": "Cyberattaque : Super U alerte ses clients sur une possible fuite de données personnelles Vous faites régulièrement vos courses chez Super U ou Hyper U en passant par le site ou l'application Courses U ? Vos informations personnelles, mais aussi le contenu de votre panier et le mo…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "6bb88a075a783424c68c",
