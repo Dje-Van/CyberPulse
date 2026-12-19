@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:17:07.512806+00:00",
+  "generated_at": "2026-12-19T16:20:07.254505+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,246 @@
     }
   ],
   "items": [
+    {
+      "id": "685ebd8607c23003946a",
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "source": "BleepingComputer",
+      "date": "2026-12-19",
+      "published": "2026-12-19T15:26:32+00:00",
+      "desc": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "6ef2aa8a40362a04aa78",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "date": "2026-12-19",
+      "published": "2026-12-19T15:17:34+00:00",
+      "desc": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "e0f99da7d481b0820f91",
+      "title": "Wylson et Fuchsia Paris (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/wylson-et-fuchsia-paris-via-arobases-mxujm7l8wugags9jnu",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T14:57:00+00:00",
+      "desc": "Cyberattaque : plus de 200 000 adresses e-mail et des mots de passe en clair revendiqués chez Wylson et Fuchsia Paris Les marques françaises de maroquinerie Wylson Paris et Fuchsia Paris sont visées par une nouvelle revendication de fuite de données ce samedi 19 décembre 2026. Un…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "ed874c6e8acee2db9bab",
+      "title": "Challenge Diffusion (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/challenge-diffusion-via-arobases-mxujbn596t0znbil2we",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T14:47:00+00:00",
+      "desc": "Cyberattaque : plus de 2 millions de lignes de données revendiquées chez Challenge Diffusion Le grossiste français Challenge Diffusion, spécialisé dans la commercialisation d'accessoires de cuisine, de cadeaux et d'articles pour la maison, fait l'objet d'une revendication de fuit…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "93331709bca5ce321869",
+      "title": "Bijouterie Salam (via Arobases)",
+      "url": "https://frenchbreaches.com/alertes/bijouterie-salam-via-arobases-mxuj2f125stfb38qa88",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T14:35:00+00:00",
+      "desc": "Cyberattaque : les données de milliers de clients d'une bijouterie lyonnaise potentiellement compromises La Bijouterie Salam, spécialisée dans la vente de bijoux en or, en argent et en pierres précieuses, est concernée par une nouvelle revendication de fuite de données ce samedi…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "5dff78956bb30c56c52d",
+      "title": "OpenAI, Google et Anthropic en alerte après le nouveau piratage de leur prestataire Mercor",
+      "url": "https://frenchbreaches.com/blog/mercor-cyberattaque-google-anthropic-openai",
+      "source": "French Breaches-blog",
+      "date": "2026-12-19",
+      "published": "2026-12-19T14:31:00+00:00",
+      "desc": "Mercor confirme une nouvelle cyberattaque le 17 décembre 2026. Plusieurs projets liés à l’intelligence artificielle ont été suspendus par précaution.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "5f756e1587ad0344644a",
+      "title": "ISSeP",
+      "url": "https://frenchbreaches.com/alertes/issep-mxuiedhyc01jzgoka4q",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T14:21:00+00:00",
+      "desc": "Cyberattaque en Wallonie : des documents administratifs et scientifiques de l'ISSeP potentiellement compromis L'Institut scientifique de service public (ISSeP), organisme public belge placé sous l'autorité du gouvernement wallon, est victime d'une cyberattaque. Un groupe de cyber…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "79d501f71ad043c27fb5",
+      "title": "Cyberattaque : la Fédération néerlandaise de football annonce une fuite de données",
+      "url": "https://frenchbreaches.com/blog/knvb-cyberattaque-fuite-donnees-football-pays-bas",
+      "source": "French Breaches-blog",
+      "date": "2026-12-19",
+      "published": "2026-12-19T13:07:00+00:00",
+      "desc": "La Fédération néerlandaise de football (KNVB) confirme une fuite de données chez un prestataire informatique et alerte les utilisateurs de ses sites Internet.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "862d1391624df4298592",
+      "title": "Solidaris Brabant",
+      "url": "https://frenchbreaches.com/alertes/solidaris-brabant-mxuffqouxgyjsb2unm",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T13:01:00+00:00",
+      "desc": "Une cyberattaque frappe Solidaris Brabant : des données sensibles d'affiliés dérobées La mutualité belge Solidaris Brabant confirme avoir été victime d'une cyberattaque visant son portail en ligne Mon e-Mut. Des données personnelles particulièrement sensibles ont été dérobées, no…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "8a0e76b168f22a601980",
+      "title": "Transa",
+      "url": "https://frenchbreaches.com/alertes/transa-mxufe0f7hll5ueevn1h",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T12:59:00+00:00",
+      "desc": "Transa victime d'une cyberattaque : les données de ses clients potentiellement compromises L'enseigne suisse Transa, spécialisée dans les équipements de randonnée, de voyage et de plein air, annonce ce vendredi 18 décembre 2026 avoir été victime d'une cyberattaque. Des données pe…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "33441a5367ae84d05c10",
+      "title": "Quiksilver victime d'une fuite de données : les informations de ses clients dérobées chez un prestataire",
+      "url": "https://frenchbreaches.com/blog/quiksilver-cyberattaque-yotpo-fuite-donnees-clients",
+      "source": "French Breaches-blog",
+      "date": "2026-12-19",
+      "published": "2026-12-19T12:29:00+00:00",
+      "desc": "Quiksilver confirme une fuite de données chez Yotpo. Billabong, Roxy et Volcom sont également concernés par cet incident de sécurité.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b6036642cb47fdfbe840",
+      "title": "Kamera Express victime d'une fuite de données : les informations personnelles de ses clients dérobées",
+      "url": "https://frenchbreaches.com/blog/kamera-express-cyberattaque-fuite-donnees-clients",
+      "source": "French Breaches-blog",
+      "date": "2026-12-19",
+      "published": "2026-12-19T12:26:00+00:00",
+      "desc": "Kamera Express alerte ses clients après le piratage de son prestataire Yotpo. Des coordonnées personnelles et des informations de commandes sont compromises.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "1a22c3528fccbcd07ca3",
+      "title": "Rolex",
+      "url": "https://frenchbreaches.com/alertes/rolex-mxuee6owgxjj0jyro1v",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T12:20:00+00:00",
+      "desc": "Cyberattaque : le géant suisse de l'horlogerie Rolex alerte ses clients après un vol de données La célèbre marque de montres de luxe Rolex confirme avoir été victime d'une cyberattaque ayant entraîné l'extraction de données personnelles de clients. L'entreprise suisse, qui a comm…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "6b5588386ebc66e83c43",
+      "title": "Mairie de Thiverval-Grignon",
+      "url": "https://frenchbreaches.com/alertes/mairie-de-thiverval-grignon-mxude2oodhve9xrft5l",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T12:02:00+00:00",
+      "desc": "Des documents administratifs de la mairie de Thiverval-Grignon potentiellement dérobés La mairie de Thiverval-Grignon, commune située dans le département des Yvelines, en Île-de-France, est visée par une revendication de cyberattaque. Un groupe de hackers affirme avoir récupéré d…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "c440b23133caa0907531",
+      "title": "Numeripharm",
+      "url": "https://frenchbreaches.com/alertes/numeripharm-mxud2ssbio5bor4k79",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T11:52:00+00:00",
+      "desc": "Une pharmacie en ligne française visée par une fuite de données potentiellement sensibles Le site français de pharmacie en ligne Numeripharm est visé par une revendication de piratage ce samedi 19 décembre 2026. Un cybercriminel affirme avoir diffusé plus de 6,3 millions d'enregi…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "e56ba13f6fc1da70925f",
+      "title": "C-Négoce",
+      "url": "https://frenchbreaches.com/alertes/c-n-goce-mxucx9ulxz116a9qqf",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T11:47:00+00:00",
+      "desc": "Fuite de données chez C-Négoce : des comptes clients, factures et e-mails potentiellement compromis L'entreprise française C-Négoce, spécialisée dans la commercialisation de pierres naturelles et de matériaux de décoration, est visée par une revendication de piratage ce samedi 19…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "00dec8f6cd6eaf914378",
+      "title": "Rasoir Expert",
+      "url": "https://frenchbreaches.com/alertes/rasoir-expert-mxucrpl1abtfusq7aoc",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T11:43:00+00:00",
+      "desc": "Fuite de données chez Rasoir Expert : factures, identités et coordonnées de clients potentiellement compromises Le site français de vente en ligne Rasoir Expert est visé par une revendication de piratage ce samedi 19 décembre 2026. Un cybercriminel affirme avoir diffusé plus d'un…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "c24941b2c60e0904d261",
+      "title": "Equipièce",
+      "url": "https://frenchbreaches.com/alertes/equipi-ce-mxtwt2d5ngsrtfgl7v",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T11:43:00+00:00",
+      "desc": "Des milliers de données clients d'Equipiece.com exposées sur Internet Le spécialiste français de la vente de pièces détachées et d'accessoires pour remorques Equipiece.com serait victime d'une importante fuite de données. Ce 19 décembre 2026, un pirate informatique revendique la…",
+      "type": "fuite",
+      "sev": "Haute",
+      "category": "fuite"
+    },
+    {
+      "id": "ed7e4a0278373820ff58",
+      "title": "E.Leclerc",
+      "url": "https://frenchbreaches.com/alertes/e-leclerc-mxuc76npl6lxrx7i2jp",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T11:29:00+00:00",
+      "desc": "E.Leclerc victime d'une nouvelle cyberattaque à quelques jours de Noël Le géant français de la grande distribution E.Leclerc fait de nouveau face à une violation de données personnelles. À quelques jours de Noël, l'enseigne alerte ses clients après la découverte, le 18 décembre 2…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "0ba221ac3de8fd025055",
+      "title": "Fausses primes de Noël : attention à la vague d’arnaques qui déferle en France",
+      "url": "https://www.01net.com/actualites/fausses-primes-de-noel-attention-a-la-vague-darnaques-qui-deferle-en-france.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-19",
+      "published": "2026-12-19T11:18:45+00:00",
+      "desc": "Alors que le versement de la prime de Noël bat son plein, les arnaques qui promettent de fausses aides de la CAF se multiplient par SMS, mail ou courrier. Récolte de données personnelles, vol de coordonnées bancaires ou faux conseillers : voici les pièges à éviter pour ne pas se faire escroquer.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "2ba68555826629688228",
       "title": "Paiement en ligne : séparez vos comptes et vos cartes pour mieux vous protéger",
@@ -1211,18 +1451,6 @@
       "category": "fuite"
     },
     {
-      "id": "fa2520f70da195395bdb",
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17",
-      "published": "2026-12-17T15:29:51+00:00",
-      "desc": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "3a555c9c5fd05a4544d5",
       "title": "TikTok écope d'une amende record de 1,91 milliard d'euros pour avoir rendu son application addictive",
       "url": "https://frenchbreaches.com/blog/tiktok-amende-191-milliard-euros-addiction-utilisateurs",
@@ -1268,18 +1496,6 @@
       "desc": "Google accepte une sanction record d'un milliard de dollars aux États-Unis pour avoir activé son intelligence artificielle sans le consentement des parents.",
       "type": "actualite",
       "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "ca265c59c926456fa022",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17",
-      "published": "2026-12-17T15:01:11+00:00",
-      "desc": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "type": "alerte",
-      "sev": "Haute",
       "category": "actualite"
     },
     {
@@ -2231,18 +2447,6 @@
       "category": "fuite"
     },
     {
-      "id": "67f7869e79089d00fb9a",
-      "title": "Simba Sleep a quitté la France, mais les données de ses anciens clients pourraient être compromises",
-      "url": "https://frenchbreaches.com/blog/simba-sleep-cyberattaque-yotpo-fuite-donnees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-16",
-      "published": "2026-12-16T20:39:00+00:00",
-      "desc": "Le fabricant de matelas Simba Sleep confirme une fuite de données chez Yotpo, près de trois ans après avoir quitté le marché français.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "186e22f60cfdd05ee34b",
       "title": "Ardian France",
       "url": "https://frenchbreaches.com/alertes/ardian-france-mxql73wpjrqwcvic9d",
@@ -2303,18 +2507,6 @@
       "category": "fuite"
     },
     {
-      "id": "9b52660c494a2251b5e4",
-      "title": "Un pirate revendique un accès administrateur à un service gouvernemental français lié au logement",
-      "url": "https://frenchbreaches.com/blog/etat-francais-acces-administrateur-gouv-fr-piratage-logement",
-      "source": "French Breaches-blog",
-      "date": "2026-12-16",
-      "published": "2026-12-16T17:29:00+00:00",
-      "desc": "Un pirate informatique affirme détenir et vendre un accès administrateur à un environnement gouvernemental français lié au secteur du logement.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "b8765a052e1a1af51f5c",
       "title": "Atida Santédiscount (via Yotpo)",
       "url": "https://frenchbreaches.com/alertes/atida-sant-discount-via-yotpo-mxqezxmdmxdoc6qo8cf",
@@ -2322,18 +2514,6 @@
       "date": "2026-12-16",
       "published": "2026-12-16T17:08:00+00:00",
       "desc": "Atida Santédiscount : le géant français de la parapharmacie en ligne victime d'une fuite de données La liste des enseignes victimes de fuites de données s'allonge en cette fin d'année. Atida Santédiscount, l'un des principaux acteurs français de la parapharmacie en ligne, confirm…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "9aebecf5de49a530cbc9",
-      "title": "Stade Rennais",
-      "url": "https://frenchbreaches.com/alertes/stade-rennais-mxqdyxk6xqewgk0np",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T17:08:00+00:00",
-      "desc": "Cyberattaque : le Stade Rennais alerte ses supporters après une fuite de données Après le FC Nantes, l'Olympique Lyonnais et le FC Lorient, c'est au tour du Stade Rennais d'alerter ses supporters. Le club breton informe les utilisateurs de son application mobile d'un incident de…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -2361,42 +2541,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "b8311259db75193328ab",
-      "title": "Cyberattaque chez Linxo, filiale du Crédit Agricole : des données bancaires dérobées",
-      "url": "https://frenchbreaches.com/blog/linxo-credit-agricole-cyberattaque-fuite-donnees-bancaires",
-      "source": "French Breaches-blog",
-      "date": "2026-12-16",
-      "published": "2026-12-16T16:51:00+00:00",
-      "desc": "Linxo, filiale du Crédit Agricole, confirme une cyberattaque ayant entraîné le vol d'IBAN, de soldes de comptes et de transactions bancaires.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "ab9f495c4730ec096199",
-      "title": "Linxo",
-      "url": "https://frenchbreaches.com/alertes/linxo-mxqcxz96bhw5miv37of",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T16:40:00+00:00",
-      "desc": "Linxo victime d'une cyberattaque, des IBAN, soldes bancaires et transactions dérobés Mise à jour du 16 décembre 2026 à 20h00 Le Crédit Agricole indique qu'environ 400 000 utilisateurs de Linxo sont potentiellement concernés par cette fuite de données. Seuls les utilisateurs direc…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "485f194b57797b633792",
-      "title": "Quad Lock (via Yotpo)",
-      "url": "https://frenchbreaches.com/alertes/quad-lock-via-yotpo-mxqdrstj9gpxh3zysgo",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T16:10:00+00:00",
-      "desc": "Cyberattaque chez Yotpo : les données des clients de Quad Lock compromises La liste des entreprises touchées par le piratage de Yotpo continue de s'allonger. Quad Lock, célèbre fabricant australien de supports pour smartphones destinés notamment aux motards et aux cyclistes, aler…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "37f9f2fbe97144bbee16",
@@ -2435,30 +2579,6 @@
       "category": "actualite"
     },
     {
-      "id": "175890bb9ef52341e436",
-      "title": "CadoMaestro",
-      "url": "https://frenchbreaches.com/alertes/cadomaestro-mxq78om18f9cuv528sa",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T13:36:00+00:00",
-      "desc": "Le spécialiste français des cadeaux CadoMaestro victime d'une cyberattaque avant Noël À quelques jours de Noël, les clients de CadoMaestro sont appelés à la vigilance. Le site français de vente de cadeaux originaux et personnalisés confirme avoir été victime d'un incident de sécu…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "517b19275d933b3aabab",
-      "title": "Un logiciel largement utilisé en France visé par des pirates, les chercheurs alertent",
-      "url": "https://frenchbreaches.com/blog/redis-cyberattaque-alerte-entreprises-francaises",
-      "source": "French Breaches-blog",
-      "date": "2026-12-16",
-      "published": "2026-12-16T13:10:00+00:00",
-      "desc": "Redis, un logiciel utilisé par de nombreuses entreprises françaises, est visé par une cyberattaque. Des chercheurs alertent sur les risques liés aux mises à jour.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "25fccf9df3fabbff63b6",
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
@@ -2469,54 +2589,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "ba56c91a089a708e5d87",
-      "title": "Conservatoire d'espaces naturels des Pays de la Loire (CEN)",
-      "url": "https://frenchbreaches.com/alertes/conservatoire-d-espaces-naturels-des-pays-de-la-loire-cen-mxq470ns1y66wzp6hth",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T12:32:00+00:00",
-      "desc": "Des données personnelles potentiellement dérobées au Conservatoire d'espaces naturels des Pays de la Loire Le Conservatoire d'espaces naturels des Pays de la Loire annonce avoir été victime d'une cyberattaque. Des informations personnelles concernant ses adhérents et partenaires…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "f89e869d8bf57f1d61c6",
-      "title": "Oh My Cream (via Yotpo)",
-      "url": "https://frenchbreaches.com/alertes/oh-my-cream-via-yotpo-mxq3krf84r56i1polqn",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T12:17:00+00:00",
-      "desc": "Oh My Cream : les données personnelles et les achats de ses clients compromis après une cyberattaque Une nouvelle enseigne française de cosmétiques est touchée par la cyberattaque visant Yotpo. Oh My Cream, spécialiste des produits de beauté et des soins de la peau, informe ses c…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "b9ac3f33fa70c0a349ab",
-      "title": "Carrom Online (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/carrom-online-via-arobases-mxq35zwdjbihrhdwsu",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T12:06:00+00:00",
-      "desc": "Carrom Online : des milliers de données clients potentiellement compromises via Arobases La liste des entreprises françaises potentiellement touchées par une fuite de données chez le prestataire informatique Arobases continue de s'allonger. Carrom Online, boutique en ligne spécia…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "f0824947a09e2e1e70b3",
-      "title": "Grappin Annat Como (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/grappin-annat-como-via-arobases-mxq330v20iwap8cvy1o5",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T12:03:00+00:00",
-      "desc": "Grappin Annat Como : une nouvelle fuite de données potentiellement liée au prestataire Arobases Un troisième site marchand français apparaît dans une série de fuites de données potentiellement liées au prestataire informatique Arobases. Grappin Annat Como, spécialiste historique…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "5d490b5b0726077fa822",
@@ -2538,30 +2610,6 @@
       "date": "2026-12-16",
       "published": "2026-12-16T12:00:00+00:00",
       "desc": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux. Avec 81 000 téléchargements et un déploiement qui se poursuit en Europe, le premier bilan est encourageant.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "3c29731e3ea4c55c7f32",
-      "title": "Serrures & Clefs (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/serrures-clefs-via-arobases-mxq2zqdxhcbszwb0nmj",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T12:00:00+00:00",
-      "desc": "Serrures & Clefs : des milliers de données clients potentiellement compromises via Arobases Adresses de livraison, coordonnées personnelles, factures… Les données de milliers de clients d'un spécialiste français de la vente de serrures et de la reproduction de clés pourraient avo…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "7b43a965e26e04ee6b2f",
-      "title": "Season Paris (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/season-paris-via-arobases-mxq2wfrpze6kll1f0et",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T11:57:00+00:00",
-      "desc": "Fuite de données chez Season Paris : près de 6 000 adresses e-mail exposées via Arobases selon une revendication Une nouvelle enseigne française de restauration apparaît dans une fuite de données revendiquée sur Internet. Season Paris, spécialisée dans les brunchs et la cuisine a…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -2687,18 +2735,6 @@
       "category": "actualite"
     },
     {
-      "id": "4a0d50ac7c2689068da7",
-      "title": "Scalingo",
-      "url": "https://frenchbreaches.com/alertes/scalingo-mxpkqq6xccje3iok4ve",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T03:30:00+00:00",
-      "desc": "Scalingo piraté : l'hébergeur cloud français confirme une fuite de données touchant 1 500 personnes Nouvelle cyberattaque dans le secteur de l'hébergement informatique en France. Scalingo, spécialiste du cloud et de l'hébergement d'applications, confirme une intrusion dans son in…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "b1894e2648a823596778",
       "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
@@ -2721,18 +2757,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "ea9b01c522e3cda67813",
-      "title": "Le Paradis du Fruit (via La Bonne App)",
-      "url": "https://frenchbreaches.com/alertes/le-paradis-du-fruit-via-la-bonne-app-mxpd50h97sek9oo1ywd",
-      "source": "French Breaches",
-      "date": "2026-12-15",
-      "published": "2026-12-15T23:57:00+00:00",
-      "desc": "Les clients du Paradis du Fruit potentiellement exposés après une fuite de données chez La Bonne App Les clients du Paradis du Fruit inscrits au programme de fidélité La Bonne App pourraient être concernés par une violation de données personnelles. Le gestionnaire de ce programme…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "51148e3898cc7615d514",
@@ -3129,6 +3153,18 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
+    },
+    {
+      "id": "2834ef138003858c2ab2",
+      "title": "Globecast",
+      "url": "https://frenchbreaches.com/alertes/globecast-mxnhksasqm5ypz0pcyi",
+      "source": "French Breaches",
+      "date": "2026-12-14",
+      "published": "2026-12-14T16:21:00+00:00",
+      "desc": "Une filiale d'Orange spécialisée dans la diffusion TV menacée d'une fuite massive de données Mise à jour du 15 décembre 2026 Le groupe Orange a confirmé auprès de l'AFP que sa filiale Globecast a été victime d'une cyberattaque visant ses systèmes informatiques aux États-Unis. Les…",
+      "type": "alerte",
+      "sev": "Haute",
+      "category": "fuite"
     },
     {
       "id": "d5b3f94df14b5c93642b",
@@ -3899,18 +3935,6 @@
       "category": "actualite"
     },
     {
-      "id": "b780811325bc4f2dea1f",
-      "title": "Voici comment ne pas perdre 11 000 euros à cause de votre carte SIM",
-      "url": "https://www.01net.com/actualites/voici-comment-ne-pas-perdre-11-000-euros-a-cause-de-votre-carte-sim.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-08",
-      "published": "2026-12-08T06:57:53+00:00",
-      "desc": "Un simple changement de carte SIM peut parfois suffire à vider un compte bancaire. C'est ce qu'a découvert un buraliste du Nord, victime d'une fraude qui lui a coûté près de 11 000 euros. Son nom : le SIM swapping. Une technique encore peu connue, mais dont les conséquences peuvent être particulièrement lourdes.",
-      "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "a274d802403862cb471b",
       "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
@@ -4103,18 +4127,6 @@
       "category": "actualite"
     },
     {
-      "id": "786740bbf27326abd39a",
-      "title": "Bébé 9",
-      "url": "https://frenchbreaches.com/alertes/b-b-9-mx0wximnp2rfv3uf4l",
-      "source": "French Breaches",
-      "date": "2026-11-28",
-      "published": "2026-11-28T21:14:00+00:00",
-      "desc": "Cyberattaque : Bébé 9 piraté, près de 5 millions d'enregistrements mis en vente sur un forum cybercriminel Mise à jour le 16 decembre à 08h00 Bébé 9 confirme une fuite de données personnelles après avoir découvert, le 28 novembre 2026, que des informations clients étaient proposé…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "3189c3ea8b7eb6d36f71",
       "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
@@ -4137,18 +4149,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "6441410cc718cce38511",
-      "title": "Marbres & Design",
-      "url": "https://frenchbreaches.com/alertes/marbres-design-rw_VFdGeVluSmxJRVJsYzJsbmJrQndZWGxzYjJGaw",
-      "source": "French Breaches",
-      "date": "2026-10-28",
-      "published": "2026-10-28T19:20:00+00:00",
-      "desc": "Cyberattaque chez Marbres & Design : des milliers de clients et des salariés exposés Numéros de Sécurité sociale, coordonnées bancaires, pièces d'identité et bulletins de paie figureraient parmi les données dérobées à Marbres & Design. L'entreprise française spécialisée dans la t…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     }
   ]
 }
