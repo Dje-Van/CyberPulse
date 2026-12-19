@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:20:07.254505+00:00",
+  "generated_at": "2026-12-19T20:45:32.956619+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -11,9 +11,57 @@
   ],
   "items": [
     {
-      "id": "685ebd8607c23003946a",
-      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "id": "f0037d9247d95fbd52ed",
+      "title": "Dealabs et iGraal : le groupe Atolls touché par plusieurs fuites de données en Europe",
+      "url": "https://frenchbreaches.com/blog/atolls-cyberattaque-fuite-donnees-dealabs-igraal",
+      "source": "French Breaches-blog",
+      "date": "2026-12-19",
+      "published": "2026-12-19T19:37:00+00:00",
+      "desc": "Plusieurs plateformes de bons plans du groupe Atolls confirment des fuites de données. Le groupe possède également Dealabs et iGraal, dont la situation reste inconnue.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "09d9f3172140a9817d32",
+      "title": "Le transporteur GLS victime d'une cyberattaque en Espagne : des données de clients dérobées",
+      "url": "https://frenchbreaches.com/blog/gls-espagne-cyberattaque-fuite-donnees-clients",
+      "source": "French Breaches-blog",
+      "date": "2026-12-19",
+      "published": "2026-12-19T19:11:00+00:00",
+      "desc": "GLS Espagne confirme une fuite de données : noms, adresses postales, e-mails et numéros de téléphone de destinataires de colis compromis.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "1fb70b04023c4a953cb1",
+      "title": "CONSUEL",
+      "url": "https://frenchbreaches.com/alertes/consuel-mxuslp49xffi47mmuf",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T19:09:00+00:00",
+      "desc": "Cyberattaque en France : des données liées aux installations électriques des particuliers dérobées Le Comité national pour la sécurité des usagers de l'électricité (CONSUEL) confirme avoir été victime d'une cyberattaque détectée le 16 décembre 2026. Un individu malveillant a expl…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "128a5cc915c967f47b93",
+      "title": "bpost",
+      "url": "https://frenchbreaches.com/alertes/bpost-mxusjj5x3t2ohv4dnme",
+      "source": "French Breaches",
+      "date": "2026-12-19",
+      "published": "2026-12-19T19:07:00+00:00",
+      "desc": "Cyberattaque en Belgique : plusieurs services de bpost paralysés à l'approche de Noël Le groupe postal belge bpost confirme ce samedi 19 décembre 2026 avoir été victime d'une intrusion dans ses systèmes informatiques. Plusieurs services numériques sont indisponibles, perturbant n…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "69409391dcca332bda76",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
       "date": "2026-12-19",
       "published": "2026-12-19T15:26:32+00:00",
@@ -29,7 +77,7 @@
       "source": "BleepingComputer",
       "date": "2026-12-19",
       "published": "2026-12-19T15:17:34+00:00",
-      "desc": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "desc": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -83,9 +131,9 @@
       "category": "actualite"
     },
     {
-      "id": "5f756e1587ad0344644a",
-      "title": "ISSeP",
-      "url": "https://frenchbreaches.com/alertes/issep-mxuiedhyc01jzgoka4q",
+      "id": "a2df90c8d346b43a4981",
+      "title": "Institut scientifique de service public (ISSeP)",
+      "url": "https://frenchbreaches.com/alertes/institut-scientifique-de-service-public-issep-mxuiedhyc01jzgoka4q",
       "source": "French Breaches",
       "date": "2026-12-19",
       "published": "2026-12-19T14:21:00+00:00",
@@ -468,12 +516,12 @@
     },
     {
       "id": "abe60a6965211197e95b",
-      "title": "Coinbase, PayPal, Uber, LinkedIn : leur spécialiste de la vérification d'identité victime d'une cyberattaque",
+      "title": "Google, Coinbase, PayPal, Uber, Santander : leur spécialiste de la vérification d’identité piraté",
       "url": "https://frenchbreaches.com/blog/au10tix-cyberattaque-fuite-donnees-kyc-clients",
       "source": "French Breaches-blog",
       "date": "2026-12-18",
       "published": "2026-12-18T19:15:00+00:00",
-      "desc": "Le géant de la vérification d'identité AU10TIX victime d'une cyberattaque. Plusieurs clients confirment des fuites de données sensibles, dont des pièces d'identité et des selfies.",
+      "desc": "Google, Coinbase, PayPal, Uber, Santander ou encore Airbnb figurent parmi les références commerciales d’AU10TIX, victime d’une cyberattaque. Plus de 30 clients et partenaires identifiés, des pièces d’identité et des selfies dérobés chez plusieurs clients.",
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
@@ -2273,22 +2321,10 @@
       "source": "French Breaches",
       "date": "2026-12-17",
       "published": "2026-12-17T00:19:00+00:00",
-      "desc": "Les transports publics de Lausanne victimes d'une cyberattaque Les transports publics de la région lausannoise (TL), en Suisse, ont confirmé ce mercredi 16 décembre 2026 avoir été victimes d'une cyberattaque. Plusieurs services numériques ont été mis hors service à la suite de l'…",
+      "desc": "Cyberattaque en Suisse : les transports publics lausannois confirment un vol de données clients Les transports publics de la région lausannoise (TL), en Suisse, ont confirmé ce vendredi 18 décembre 2026 que des données personnelles de leurs clients avaient été dérobées lors de la…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "3056c8b3fde287036845",
-      "title": "Le ministère américain de la Justice victime d'une cyberattaque assistée par l'intelligence artificielle",
-      "url": "https://frenchbreaches.com/blog/cyberattaque-ministere-justice-etats-unis",
-      "source": "French Breaches-blog",
-      "date": "2026-12-17",
-      "published": "2026-12-17T00:13:00+00:00",
-      "desc": "Le ministère américain de la Justice confirme un incident informatique dans un contexte de cyberattaques exploitant une faille critique de Microsoft.",
-      "type": "alerte",
-      "sev": "Critique",
-      "category": "actualite"
     },
     {
       "id": "41e37f21001f77893f2b",
@@ -2399,18 +2435,6 @@
       "category": "fuite"
     },
     {
-      "id": "9889c428746adcd7bec7",
-      "title": "Cyberattaque : les données des supporters de Liverpool FC dérobées chez un prestataire",
-      "url": "https://frenchbreaches.com/blog/liverpool-fc-cyberattaque-fuite-donnees-supporters-yotpo",
-      "source": "French Breaches-blog",
-      "date": "2026-12-16",
-      "published": "2026-12-16T22:42:00+00:00",
-      "desc": "Liverpool FC alerte ses supporters après une cyberattaque chez Yotpo. Des coordonnées personnelles et des informations sur leurs achats ont été dérobées.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "0458389e393afb85b714",
       "title": "Alerte de sécurité mondiale : PHP annonce de nouvelles failles critiques pour ce jeudi",
       "url": "https://frenchbreaches.com/blog/php-alerte-failles-critiques-decembre-2026",
@@ -2435,18 +2459,6 @@
       "category": "fuite"
     },
     {
-      "id": "6f5f9025b1a0d5ff7880",
-      "title": "Adecco Belgique",
-      "url": "https://frenchbreaches.com/alertes/adecco-belgique-mxqljh9wy4lifpkw6l",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T20:39:00+00:00",
-      "desc": "Adecco victime d'une fuite de données, les informations bancaires de 60 000 personnes compromises Numéros de compte bancaire, données d'identification et numéros de registre national figurent parmi les informations compromises à la suite d'une cyberattaque touchant Adecco Belgiqu…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "186e22f60cfdd05ee34b",
       "title": "Ardian France",
       "url": "https://frenchbreaches.com/alertes/ardian-france-mxql73wpjrqwcvic9d",
@@ -2454,18 +2466,6 @@
       "date": "2026-12-16",
       "published": "2026-12-16T20:31:00+00:00",
       "desc": "Un géant français de la finance visé par des pirates qui réclament 10 millions de dollars Mise à jour du 17 décembre 2026 à 13h19 Contacté par L’AFP à la suite de notre alerte, Ardian confirme être victime d’un incident majeur de cybersécurité ayant affecté plusieurs de ses systè…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "5ed9559782e33be68e06",
-      "title": "Rip Curl (via Yotpo)",
-      "url": "https://frenchbreaches.com/alertes/rip-curl-via-yotpo-mxqkyucx46flli41d2l",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T20:23:00+00:00",
-      "desc": "Rip Curl à son tour touché par la cyberattaque visant Yotpo La liste des enseignes touchées par le piratage de Yotpo continue de s'allonger. Rip Curl, célèbre marque australienne de vêtements et d'équipements de surf dont le siège européen est installé à Hossegor, dans les Landes…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -2493,30 +2493,6 @@
       "type": "cve",
       "sev": "Critique",
       "category": "actualite"
-    },
-    {
-      "id": "d8285d03c3d5b7a91615",
-      "title": "All Specialty Underwriting",
-      "url": "https://frenchbreaches.com/alertes/all-specialty-underwriting-mxqflo7ikwi0ltftrb",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T17:52:00+00:00",
-      "desc": "All Specialty Underwriting : un spécialiste belge de l'assurance visé par une cyberattaque All Specialty Underwriting (ASU), une société belge spécialisée dans les assurances et la réassurance, est visée par une revendication de cyberattaque ce mercredi 16 décembre 2026. Des pira…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "b8765a052e1a1af51f5c",
-      "title": "Atida Santédiscount (via Yotpo)",
-      "url": "https://frenchbreaches.com/alertes/atida-sant-discount-via-yotpo-mxqezxmdmxdoc6qo8cf",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T17:08:00+00:00",
-      "desc": "Atida Santédiscount : le géant français de la parapharmacie en ligne victime d'une fuite de données La liste des enseignes victimes de fuites de données s'allonge en cette fin d'année. Atida Santédiscount, l'un des principaux acteurs français de la parapharmacie en ligne, confirm…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "a55e01e3a2a41ea8a86e",
@@ -3935,6 +3911,18 @@
       "category": "actualite"
     },
     {
+      "id": "d206fe624a7e7d8826a1",
+      "title": "Megalis Bretagne",
+      "url": "https://frenchbreaches.com/alertes/megalis-bretagne-mxdd8hu3vrixzo2ej4g",
+      "source": "French Breaches",
+      "date": "2026-12-07",
+      "published": "2026-12-07T14:22:00+00:00",
+      "desc": "Un syndicat mixte au service des collectivités bretonnes visé par une vaste fuite de données Mise à jour du 9 décembre 2026 à 16h00 Dans son communiqué officiel, Mégalis Bretagne confirme le vol de près de 800 Mo de fichiers ainsi que l'exfiltration de comptes utilisateurs. Les p…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
       "id": "a274d802403862cb471b",
       "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
@@ -4065,6 +4053,18 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
+    },
+    {
+      "id": "eca7bd038e3cc90e9c7b",
+      "title": "Gironde Numérique",
+      "url": "https://frenchbreaches.com/alertes/gironde-num-rique-mx96up6m8puromdyvqu",
+      "source": "French Breaches",
+      "date": "2026-12-04",
+      "published": "2026-12-04T16:14:00+00:00",
+      "desc": "Gironde Numérique : des milliers de documents personnels d'habitants et de collectivités auraient été dérobés Mise à jour du 7 décembre 2026 à 17h00 Dans un communiqué officiel, Gironde Numérique confirme l'exfiltration de données concernant une partie des utilisateurs de ses ser…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
     },
     {
       "id": "dec609393a22624f6af8",
