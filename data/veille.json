@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:20:42.300916+00:00",
+  "generated_at": "2026-12-19T11:17:07.512806+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,54 @@
     }
   ],
   "items": [
+    {
+      "id": "2ba68555826629688228",
+      "title": "Paiement en ligne : séparez vos comptes et vos cartes pour mieux vous protéger",
+      "url": "https://www.cyber-securite.fr/paiement-en-ligne-separez-vos-comptes-et-vos-cartes-pour-mieux-vous-proteger/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-19",
+      "published": "2026-12-19T07:34:11+00:00",
+      "desc": "Le paiement en ligne expose les cartes bancaires aux fuites et aux faux sites. Une ... Lire plus L’article Paiement en ligne : séparez vos comptes et vos cartes pour mieux vous protéger est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "237f9ceaedca1265a4ba",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News",
+      "date": "2026-12-19",
+      "published": "2026-12-19T07:23:54+00:00",
+      "desc": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+      "type": "actualite",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "492f9b46b46e28d3ce7d",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "The Hacker News",
+      "date": "2026-12-19",
+      "published": "2026-12-19T06:57:04+00:00",
+      "desc": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "712f9ddd456c9f3fb919",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "date": "2026-12-19",
+      "published": "2026-12-19T06:49:06+00:00",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "7231f983886e0a241faf",
       "title": "Toys “R” Us alerte ses clients après une possible fuite de données chez un prestataire",
@@ -821,7 +869,7 @@
       "source": "The Hacker News",
       "date": "2026-12-18",
       "published": "2026-12-18T05:18:19+00:00",
-      "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+      "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:",
       "type": "cve",
       "sev": "Critique",
       "category": "actualite"
@@ -2255,18 +2303,6 @@
       "category": "fuite"
     },
     {
-      "id": "0a5f184eedea3d591897",
-      "title": "Cybercriminalité IA 2027 : l’IA change l’équation économique",
-      "url": "https://www.cyber-securite.fr/cybercriminalite-ia-2027-change-equation/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-16",
-      "published": "2026-12-16T17:41:48+00:00",
-      "desc": "Cybercriminalité IA 2027 : un expert estime que l'IA abaisse le coût des campagnes. Il cite 84 % d'outils système détournés dans 700 000 incidents graves.L’article Cybercriminalité IA 2027 : l’IA change l’équation économique est apparu en premier sur cyber-securite.fr .",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "9b52660c494a2251b5e4",
       "title": "Un pirate revendique un accès administrateur à un service gouvernemental français lié au logement",
       "url": "https://frenchbreaches.com/blog/etat-francais-acces-administrateur-gouv-fr-piratage-logement",
@@ -3095,30 +3131,6 @@
       "category": "alerte"
     },
     {
-      "id": "89f4fff0c56d76b67676",
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "source": "The Hacker News",
-      "date": "2026-12-14",
-      "published": "2026-12-14T17:01:55+00:00",
-      "desc": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "8c8f2f3fb2bf405bf19f",
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "source": "The Hacker News",
-      "date": "2026-12-14",
-      "published": "2026-12-14T16:52:05+00:00",
-      "desc": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
-      "type": "alerte",
-      "sev": "Haute",
-      "category": "actualite"
-    },
-    {
       "id": "d5b3f94df14b5c93642b",
       "title": "Macron, Sam Altman, Bill Gates : les passeports et visas de personnalités ont été exposés par des failles béantes dans six pays",
       "url": "https://www.01net.com/actualites/macron-sam-altman-bill-gates-les-passeports-et-visas-de-personnalites-ont-ete-exposes-par-des-failles-beantes-dans-six-pays.html",
@@ -3127,18 +3139,6 @@
       "published": "2026-12-14T16:00:22+00:00",
       "desc": "Un chercheur en cybersécurité affirme avoir pu accéder aux systèmes d'immigration du Nigeria, de l'Éthiopie, du Ghana, de la Zambie, des Fidji et du Sri Lanka. Des millions de demandes de passeports et de visas étaient exposées, dont celles de personnalités comme Bill Gates ou Sam Altman. Le Nigeria reconnaît une cyberattaque en 2025, et Londres a ouvert une enquête.",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "23ee196d7203101fe999",
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "source": "The Hacker News",
-      "date": "2026-12-14",
-      "published": "2026-12-14T15:37:39+00:00",
-      "desc": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
