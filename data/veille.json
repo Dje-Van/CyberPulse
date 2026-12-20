@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:35:27.548312+00:00",
+  "generated_at": "2026-12-20T20:57:24.250476+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,54 @@
     }
   ],
   "items": [
+    {
+      "id": "1660149a26adec41a5ae",
+      "title": "Meet5",
+      "url": "https://frenchbreaches.com/alertes/meet5-mxwawjrau5k3o3cjby",
+      "source": "French Breaches",
+      "date": "2026-12-20",
+      "published": "2026-12-20T20:29:00+00:00",
+      "desc": "Cyberattaque chez Meet5 : l'application de rencontres amicales alerte ses utilisateurs Photos de profil, localisation, situation amoureuse, mots de passe et même messages privés pour certains comptes : l'application de rencontres amicales Meet5 confirme avoir été victime d'une cy…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "fb83ac7fbc3384318a85",
+      "title": "Loop Earplugs (via Yotpo)",
+      "url": "https://frenchbreaches.com/alertes/loop-earplugs-via-yotpo-mxwar8rsubjy9n4da1",
+      "source": "French Breaches",
+      "date": "2026-12-20",
+      "published": "2026-12-20T20:25:00+00:00",
+      "desc": "Cyberattaque : les données de clients de Loop Earplugs compromises depuis des commandes remontant à 2022 La marque belge Loop Earplugs, spécialisée dans les protections auditives pour les concerts, les festivals et le quotidien, confirme une fuite de données chez son prestataire…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "b502b98741412f0833b1",
+      "title": "bpost piraté : 29,4 millions d'enregistrements clients et de livraison revendiqués",
+      "url": "https://frenchbreaches.com/blog/bpost-cyberattaque-fuite-donnees-29-millions-colis",
+      "source": "French Breaches-blog",
+      "date": "2026-12-20",
+      "published": "2026-12-20T18:23:00+00:00",
+      "desc": "Le géant postal belge bpost est visé par une revendication de fuite massive portant sur 29,4 millions d'enregistrements. Identités, coordonnées personnelles, historiques de livraison et codes de retrait seraient compromis.",
+      "type": "actualite",
+      "sev": "Haute",
+      "category": "actualite"
+    },
+    {
+      "id": "ac16bfce9be49c26cb3b",
+      "title": "Pour la Science",
+      "url": "https://frenchbreaches.com/alertes/pour-la-science-mxw57jt2xn43xgjd",
+      "source": "French Breaches",
+      "date": "2026-12-20",
+      "published": "2026-12-20T17:48:00+00:00",
+      "desc": "Cyberattaque chez Pour la Science : les lecteurs contraints de changer leur mot de passe Le magazine français de vulgarisation scientifique Pour la Science annonce que son prestataire chargé de la gestion des abonnements a été victime d’une cyberattaque les 18 et 19 décembre 2026…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "cd2a3b2ea1def180bd97",
       "title": "Eurostar piraté : les données personnelles et les réservations de voyageurs exposées",
@@ -1847,18 +1895,6 @@
       "category": "actualite"
     },
     {
-      "id": "328da4bfd6ff1f0a4f01",
-      "title": "PHP corrige 15 failles de sécurité, dont 5 critiques : mettez vos sites Internet à jour",
-      "url": "https://frenchbreaches.com/blog/php-correctifs-15-failles-critiques-decembre-2026",
-      "source": "French Breaches-blog",
-      "date": "2026-12-17",
-      "published": "2026-12-17T14:53:00+00:00",
-      "desc": "PHP publie des correctifs pour 15 failles, dont 5 critiques pouvant permettre le piratage de serveurs. WordPress, PrestaShop : vérifiez vos installations.",
-      "type": "actualite",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "63680ff5e096b1698ebf",
       "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
       "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
@@ -1879,18 +1915,6 @@
       "published": "2026-12-17T14:48:00+00:00",
       "desc": "Bonsoirs victime d'une fuite de données après le piratage de son prestataire Yotpo Les victimes du piratage de Yotpo continuent de se multiplier. Bonsoirs, marque française spécialisée dans le linge de maison haut de gamme, informe à son tour ses clients d'une fuite de données pe…",
       "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "4bcab2053888d3b1dd92",
-      "title": "Club Employés",
-      "url": "https://frenchbreaches.com/alertes/club-employ-s-mxrnn9o616cafy6zgq9",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T14:25:00+00:00",
-      "desc": "Club Employés : des données personnelles et des avantages salariés compromis chez le spécialiste des CSE Une plateforme utilisée par plus de 1,6 million de personnes confrontée à un incident de sécurité. Club Employés, spécialiste français des avantages salariés qui accompagne pl…",
-      "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
     },
@@ -1941,18 +1965,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "cd2b92083bc93b7043df",
-      "title": "Primotexto",
-      "url": "https://frenchbreaches.com/alertes/primotexto-mxrjwosuxrjxhyuo1e",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T12:43:00+00:00",
-      "desc": "Cyberattaque chez Primotexto : des identifiants exposés et les envois de SMS interrompus Les entreprises utilisant Primotexto pour communiquer avec leurs clients sont victimes d'une interruption de service à la suite d'une cyberattaque. La plateforme française spécialisée dans l'…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "fba74147c8a8490f0e47",
@@ -2469,18 +2481,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "186e22f60cfdd05ee34b",
-      "title": "Ardian France",
-      "url": "https://frenchbreaches.com/alertes/ardian-france-mxql73wpjrqwcvic9d",
-      "source": "French Breaches",
-      "date": "2026-12-16",
-      "published": "2026-12-16T20:31:00+00:00",
-      "desc": "Un géant français de la finance visé par des pirates qui réclament 10 millions de dollars Mise à jour du 17 décembre 2026 à 13h19 Contacté par L’AFP à la suite de notre alerte, Ardian confirme être victime d’un incident majeur de cybersécurité ayant affecté plusieurs de ses systè…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "9899deee36c60c274d3f",
