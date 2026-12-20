@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:26:21.725583+00:00",
+  "generated_at": "2026-12-20T16:35:27.548312+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,102 @@
     }
   ],
   "items": [
+    {
+      "id": "cd2a3b2ea1def180bd97",
+      "title": "Eurostar piraté : les données personnelles et les réservations de voyageurs exposées",
+      "url": "https://frenchbreaches.com/blog/eurostar-piratage-fuite-donnees-voyageurs-reservations",
+      "source": "French Breaches-blog",
+      "date": "2026-12-20",
+      "published": "2026-12-20T15:46:00+00:00",
+      "desc": "Eurostar alerte ses voyageurs après le piratage d’un prestataire. Identités, coordonnées, références de réservation et trajets sont potentiellement exposés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "64c9a29ff2bc00dc7a36",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "date": "2026-12-20",
+      "published": "2026-12-20T15:26:44+00:00",
+      "desc": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "a428e6de5b9c045b5cd0",
+      "title": "Amadeus piraté : des centaines de milliers de réservations exposées en plus de trois ans",
+      "url": "https://frenchbreaches.com/blog/amadeus-piratage-fuite-donnees-reservations-voyageurs",
+      "source": "French Breaches-blog",
+      "date": "2026-12-20",
+      "published": "2026-12-20T15:06:00+00:00",
+      "desc": "Le géant mondial des réservations de voyages Amadeus est touché par une fuite de données concernant plusieurs centaines de milliers de réservations et de voyageurs. Des traces d'accès non autorisés ont été identifiées sur une période de plus de trois ans.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "d4a1edeb57100c8f68eb",
+      "title": "« Un ver capable de se propager de manière autonome » : la faille NemesIIS des serveurs Microsoft franchit un cap inquiétant",
+      "url": "https://www.01net.com/actualites/un-ver-capable-de-se-propager-de-maniere-autonome-la-faille-nemesiis-des-serveurs-microsoft-franchit-un-cap-inquietant.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-20",
+      "published": "2026-12-20T15:04:08+00:00",
+      "desc": "Bien que corrigée par Microsoft, la faille NemesIIS est actuellement exploitée par des pirates du monde entier. Des agents IA ont même été impliqués dans certaines attaques. Pire, la faille s'est muée en un ver informatique...",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "3becc889584921418276",
+      "title": "Syndex (via Flatchr)",
+      "url": "https://frenchbreaches.com/alertes/syndex-via-flatchr-mxvwhkdax7vc1iu80i",
+      "source": "French Breaches",
+      "date": "2026-12-20",
+      "published": "2026-12-20T13:44:00+00:00",
+      "desc": "Cyberattaque chez Flatchr : les données des candidats à un emploi chez Syndex potentiellement dérobées Les personnes ayant postulé à un emploi auprès du cabinet français Syndex pourraient avoir été victimes d'une importante fuite de données personnelles. Le piratage de son presta…",
+      "type": "fuite",
+      "sev": "Haute",
+      "category": "fuite"
+    },
+    {
+      "id": "47318bc5daeaa5ea9985",
+      "title": "Unis-Cité",
+      "url": "https://frenchbreaches.com/alertes/unis-cit-mxvv49h1ke0rfd80pso",
+      "source": "French Breaches",
+      "date": "2026-12-20",
+      "published": "2026-12-20T13:03:00+00:00",
+      "desc": "Unis-Cité : une nouvelle fuite de données revendiquée dix mois après un premier piratage Déjà victime d'une cyberattaque en février 2026 ayant concerné environ 80 000 personnes, l'association française Unis-Cité est de nouveau visée par une revendication de piratage ce dimanche 2…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "292ba0ffd4503ec69666",
+      "title": "Eurostar",
+      "url": "https://frenchbreaches.com/alertes/eurostar-mxvu0jwi0nmwai30",
+      "source": "French Breaches",
+      "date": "2026-12-20",
+      "published": "2026-12-20T12:33:00+00:00",
+      "desc": "Eurostar victime d’un incident de cybersécurité : les données de voyageurs potentiellement compromises À quelques jours de Noël, Eurostar alerte ses clients après un incident de cybersécurité impliquant l’un de ses prestataires informatiques. Des données personnelles ainsi que de…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "d9cc9fa5e0b33254cc49",
+      "title": "Miason Thiriet (via Flatchr)",
+      "url": "https://frenchbreaches.com/alertes/miason-thiriet-via-flatchr-mxvuqw17pxtkswx1mhs",
+      "source": "French Breaches",
+      "date": "2026-12-20",
+      "published": "2026-12-20T12:10:00+00:00",
+      "desc": "Piratage de Flatchr : les données de candidats à un emploi chez Thiriet potentiellement compromises La Maison Thiriet, spécialiste français des produits surgelés, informe les personnes ayant postulé auprès de l'entreprise d'une possible fuite de données personnelles à la suite du…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "2e803ffe2daa82ad2380",
       "title": "Impôts, hôpitaux, supermarchés : retour sur les 10 cyberattaques qui ont marqué la France en 2026",
@@ -65,7 +161,7 @@
       "source": "French Breaches",
       "date": "2026-12-20",
       "published": "2026-12-20T02:28:00+00:00",
-      "desc": "Un important bailleur social de Seine-Saint-Denis dans le viseur de pirates informatiques L'Office public de l'habitat d'Aubervilliers, principal bailleur social de cette commune de Seine-Saint-Denis, est visé par une revendication de cyberattaque publiée sur une plateforme de cy…",
+      "desc": "Un bailleur social de Seine-Saint-Denis visé par une cyberattaque, plus de 455 000 fichiers revendiqués L'Office public de l'habitat d'Aubervilliers, principal bailleur social de cette commune de Seine-Saint-Denis, annonce d'importantes perturbations de ses services informatiques…",
       "type": "alerte",
       "sev": "Haute",
       "category": "fuite"
@@ -137,8 +233,8 @@
       "source": "French Breaches",
       "date": "2026-12-19",
       "published": "2026-12-19T21:58:00+00:00",
-      "desc": "Fuite de données en Suisse : la fédération du personnel de l'État du Valais ciblée La Fédération des magistrats, des enseignants et du personnel de l'État du Valais (FMEP) est concernée par une fuite de données revendiquée ce 19 décembre 2026. FrenchBreaches a analysé une archive…",
-      "type": "fuite",
+      "desc": "Cyberattaque en Suisse : les données de magistrats, d'enseignants et de policiers potentiellement exposées La Fédération des magistrats, des enseignants et du personnel de l'État du Valais (FMEP) confirme avoir été touchée par une cyberattaque visant son prestataire informatique.…",
+      "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
     },
@@ -1643,18 +1739,6 @@
       "category": "actualite"
     },
     {
-      "id": "53ccede5130ce8b5de8e",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17",
-      "published": "2026-12-17T16:38:25+00:00",
-      "desc": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "type": "actualite",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "b1464b2243182447b907",
       "title": "Cybercriminalité et IA : PME et ETI, cibles potentielles en 2027",
       "url": "https://www.cyber-securite.fr/agents-ia-cybercriminels-cybercriminalite-pme/",
@@ -1844,18 +1928,6 @@
       "desc": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans attendre la mise à jour des scanners. Encore en développement, la solution doit être proposée à ses premiers clients début 2027.",
       "type": "cve",
       "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "f52c4923f2b1dedad463",
-      "title": "Govee : de graves failles exposaient 14,8 millions de comptes, dont 271 000 en France",
-      "url": "https://frenchbreaches.com/blog/govee-faille-securite-objets-connectes-france",
-      "source": "French Breaches-blog",
-      "date": "2026-12-17",
-      "published": "2026-12-17T13:00:00+00:00",
-      "desc": "De graves failles de sécurité chez Govee exposaient 14,8 millions de comptes, dont 271 000 en France, et 37,6 millions d'objets connectés.",
-      "type": "actualite",
-      "sev": "Faible",
       "category": "actualite"
     },
     {
@@ -2159,30 +2231,6 @@
       "category": "actualite"
     },
     {
-      "id": "bae4df568e690e880cb1",
-      "title": "Van der Valk",
-      "url": "https://frenchbreaches.com/alertes/van-der-valk-mxrfnry73ko0izs13bx",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T10:43:00+00:00",
-      "desc": "Fuite de données chez Van der Valk : les informations de réservation des voyageurs compromises Le groupe hôtelier néerlandais Van der Valk, qui possède notamment des établissements en France et en Belgique, informe ses clients d'une fuite de données survenue chez son prestataire…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "b87d884add72754d10b1",
-      "title": "The Peninsula Hotels",
-      "url": "https://frenchbreaches.com/alertes/the-peninsula-hotels-mxrfkte9te34maqz9c",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T10:39:00+00:00",
-      "desc": "The Peninsula Hotels : les données de réservation de clients compromises après une cyberattaque Le groupe hôtelier de luxe The Peninsula Hotels, notamment présent à Paris, alerte ses clients après un incident de sécurité chez l'un de ses prestataires informatiques. Des informatio…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "f6c19672af5df9cfee57",
       "title": "CELESTE accélère dans la cyber managée en rachetant Alekso et sa solution QUIVIV",
       "url": "https://www.cyber-securite.fr/cybersecurite-managee-quiviv-plateforme-celeste/",
@@ -2195,30 +2243,6 @@
       "category": "actualite"
     },
     {
-      "id": "c5579442984ed3e80432",
-      "title": "L'OR Espresso (via Yotpo)",
-      "url": "https://frenchbreaches.com/alertes/l-or-espresso-via-yotpo-mxre0gvhqjxbjffirtr",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T09:57:00+00:00",
-      "desc": "Fuite de données chez L'OR Espresso : les clients de la marque de café concernés Après plusieurs enseignes de cosmétiques et de prêt-à-porter, c'est au tour de L'OR Espresso de confirmer une fuite de données personnelles. La célèbre marque de café et de capsules est touchée par l…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "ca46075a7d2bb5f3999e",
-      "title": "TASSIMO (via Yopto)",
-      "url": "https://frenchbreaches.com/alertes/tassimo-via-yopto-mxrdycsij6hbuxs3l9d",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T09:55:00+00:00",
-      "desc": "TASSIMO : la célèbre marque de café victime d'une fuite de données La liste des entreprises touchées par la cyberattaque visant Yotpo continue de s'allonger. TASSIMO, célèbre marque de machines à café et de dosettes, confirme que des informations personnelles concernant ses clien…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "b5a262df4e52f866b079",
       "title": "Jacquie et Michel",
       "url": "https://frenchbreaches.com/alertes/jacquie-et-michel-mxrd6m9aygzrr3w68dr",
@@ -2226,18 +2250,6 @@
       "date": "2026-12-17",
       "published": "2026-12-17T09:36:00+00:00",
       "desc": "Jacquie et Michel : les données de près de 67 000 membres du site pornographique revendiquées Les données personnelles de milliers d'utilisateurs du célèbre site pornographique Jacquie et Michel pourraient avoir été compromises. Ce jeudi 17 décembre 2026, un pirate affirme déteni…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "26c2dcacdf146fc06f9c",
-      "title": "Coucou Suzette (via Yotpo)",
-      "url": "https://frenchbreaches.com/alertes/coucou-suzette-via-yotpo-mxrcq9d0o7w6q0fpzz",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T09:21:00+00:00",
-      "desc": "Cyberattaque chez Yotpo : les clients de Coucou Suzette également touchés Une nouvelle marque française touchée par le piratage de Yotpo. Coucou Suzette, spécialisée dans les accessoires de mode colorés, informe ses clients d'un vol de données personnelles survenu chez son presta…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -2457,18 +2469,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "0458389e393afb85b714",
-      "title": "Alerte de sécurité mondiale : PHP annonce de nouvelles failles critiques pour ce jeudi",
-      "url": "https://frenchbreaches.com/blog/php-alerte-failles-critiques-decembre-2026",
-      "source": "French Breaches-blog",
-      "date": "2026-12-16",
-      "published": "2026-12-16T22:02:00+00:00",
-      "desc": "PHP annonce de nouvelles vulnérabilités critiques. Des correctifs de sécurité seront publiés le 17 décembre 2026 pour toutes les versions maintenues.",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
     },
     {
       "id": "186e22f60cfdd05ee34b",
@@ -3863,18 +3863,6 @@
       "category": "actualite"
     },
     {
-      "id": "83d0e5f2bbf8f3adffc5",
-      "title": "Cyberattaques dopées à l’IA : le FBI appelle à riposter à « la vitesse des machines »",
-      "url": "https://www.01net.com/actualites/cyberattaques-dopees-a-lia-le-fbi-appelle-a-riposter-a-la-vitesse-des-machines.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-08",
-      "published": "2026-12-08T12:00:35+00:00",
-      "desc": "Le FBI a lancé une nouvelle alerte. La police fédérale américaine pointe du doigt les campagnes de cyberattaques assistées par l’intelligence artificielle. Ces attaques animées par l'IA se multiplient ces dernières semaines. Pour empêcher les pirates de faire des dégâts, la police fédérale recommande d’automatiser certaines mesures d’urgence. L'idée est de répondre au feu par le jeu.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "7118acb56dd253ab0465",
       "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
       "url": "https://www.cnil.fr/fr/paname",
@@ -4149,6 +4137,18 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
+    },
+    {
+      "id": "5c065a63c6a2bb91068f",
+      "title": "Trezor (via Skladon)",
+      "url": "https://frenchbreaches.com/alertes/trezor-via-skladon-mwjkjxhye52llr9qs3f",
+      "source": "French Breaches",
+      "date": "2026-11-16",
+      "published": "2026-11-16T17:59:00+00:00",
+      "desc": "Trezor touché par une fuite de données chez son prestataire de livraison Skladon Le fabricant de portefeuilles matériels pour cryptomonnaies Trezor informe ses clients d'une fuite de données personnelles survenue chez Skladon, l'un de ses partenaires chargés de la livraison des c…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
     }
   ]
 }
