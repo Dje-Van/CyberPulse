@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:22:48.913904+00:00",
+  "generated_at": "2026-12-21T13:54:50.820501+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,294 @@
     }
   ],
   "items": [
+    {
+      "id": "7f87f56014475635c2cb",
+      "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+      "source": "Actualités securite",
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:59:07+00:00",
+      "desc": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être concernés.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b2bcd6346d2677357b26",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer",
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:56:24+00:00",
+      "desc": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "ba27557040838bef3544",
+      "title": "Vous êtes client de Fnac Darty ? Vos données personnelles pourraient être entre les mains d'un pirate",
+      "url": "https://frenchbreaches.com/blog/fnac-darty-piratage-vol-donnees-personnelles-clients",
+      "source": "French Breaches-blog",
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:53:00+00:00",
+      "desc": "Fnac Darty confirme une cyberattaque et le vol de données personnelles de clients. Noms, prénoms, adresses e-mail et adresses postales sont concernés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "2d8286c6ac5c37eb9249",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "source": "The Hacker News",
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:29:54+00:00",
+      "desc": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "73f715a23a4e10f12ca1",
+      "title": "Fnac Darty",
+      "url": "https://frenchbreaches.com/alertes/fnac-darty-cyberattaque-piratage-fuite-donnees-clients-mxx914bgvzj1lhskvcp",
+      "source": "French Breaches",
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:25:00+00:00",
+      "desc": "Cyberattaque chez Fnac Darty : les données personnelles de clients dérobées après l'exploitation d'une faille Le groupe Fnac Darty informe ses clients ce lundi 21 décembre 2026 d'une cyberattaque ayant compromis l'un de ses serveurs informatiques. L'exploitation d'une faille appl…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "bf4cbc5b8cc44b00e091",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "source": "The Hacker News",
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:21:36+00:00",
+      "desc": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "8ce287b6c59e0958a510",
+      "title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+      "url": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+      "source": "CNIL — Actualités",
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:00:00+00:00",
+      "desc": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "bc5697cd3cf6469ea80d",
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer",
+      "date": "2026-12-21",
+      "published": "2026-12-21T11:38:02+00:00",
+      "desc": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "295a25a62ac8a25985c8",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "source": "The Hacker News",
+      "date": "2026-12-21",
+      "published": "2026-12-21T11:30:25+00:00",
+      "desc": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "e8f9bf2ae1bbb7c2e25d",
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "source": "The Hacker News",
+      "date": "2026-12-21",
+      "published": "2026-12-21T11:30:00+00:00",
+      "desc": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "9c05b94a129f9e83e8be",
+      "title": "Carrefour Belgique",
+      "url": "https://frenchbreaches.com/alertes/carrefour-belgique-cyberattaque-fuite-donnees-carte-fidelite-mxx712i0e2rha76u9u",
+      "source": "French Breaches",
+      "date": "2026-12-21",
+      "published": "2026-12-21T11:10:00+00:00",
+      "desc": "Cyberattaque chez Carrefour en Belgique : les détenteurs d'une carte de fidélité alertés L'enseigne Carrefour Belgique confirme avoir été victime d'un incident de cybersécurité le dimanche 20 décembre 2026. Des individus non autorisés ont accédé aux données personnelles de client…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "80382b4486d36a3ba725",
+      "title": "Fuite de données chez Eurostar : les pirates savent peut-être tout de votre prochain voyage",
+      "url": "https://www.01net.com/actualites/fuite-de-donnees-chez-eurostar-pirates-savent-peut-etre-tout-prochain-voyage.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-21",
+      "published": "2026-12-21T11:00:47+00:00",
+      "desc": "Eurostar a averti des voyageurs d'un incident de sécurité. Une application utilisée par l'un de ses prestataires a en effet été piratée il y a quelques jours. Les hackers sont parvenus à mettre la main sur des données de voyage, dont des détails de trajets, à quelques jours des fêtes de fin d'année.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "81e3014952122c8c4c4f",
+      "title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
+      "source": "Actualités securite",
+      "date": "2026-12-21",
+      "published": "2026-12-21T10:41:09+00:00",
+      "desc": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des fêtes de Noël.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "fee09a2f4af422498557",
+      "title": "Près de 139 000 numéros de carte de presse dans la nature : les données privées des journalistes menacées",
+      "url": "https://frenchbreaches.com/blog/ccijp-pres-de-139-000-numeros-de-carte-de-presse-exposes",
+      "source": "French Breaches-blog",
+      "date": "2026-12-21",
+      "published": "2026-12-21T10:34:00+00:00",
+      "desc": "Adresses de domicile, photos, téléphones : FrenchBreaches a recensé 138 769 numéros de carte de presse distincts dans une fuite attribuée à la CCIJP.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "3e90dd0a5f728e4881db",
+      "title": "Commission de la carte d'identité des journalistes professionnels (CCIJP)",
+      "url": "https://frenchbreaches.com/alertes/ccijp-piratage-carte-presse-fuite-donnees-journalistes-mxx3vbw8s4n1ardpstg",
+      "source": "French Breaches",
+      "date": "2026-12-21",
+      "published": "2026-12-21T09:58:00+00:00",
+      "desc": "Piratage de la CCIJP : les identités, photographies et pseudonymes de milliers de journalistes potentiellement exposés Noms, adresses de domicile, numéros de téléphone, dates de naissance, pseudonymes, photographies et numéros de carte de presse : l'organisme chargé de délivrer l…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "f56ed36c82e73efd974a",
+      "title": "200 millions d’euros volés à une banque française : la justice annonce un vaste coup de filet contre les pirates",
+      "url": "https://www.01net.com/actualites/200-millions-deuros-voles-a-une-banque-francaise-la-justice-annonce-un-vaste-coup-de-filet-contre-les-pirates.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-21",
+      "published": "2026-12-21T08:30:02+00:00",
+      "desc": "Six semaines après la cyberattaque contre le Crédit Mutuel Arkéa, neuf personnes ont été mises en examen à Paris. Les individus sont âgés d’une vingtaine d’années.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "0135eac891573ccb61d9",
+      "title": "Microsoft avance de deux ans son calendrier post-quantique",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+      "source": "Actualités securite",
+      "date": "2026-12-21",
+      "published": "2026-12-21T08:05:01+00:00",
+      "desc": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour équiper ses produits et services critiques de mécanismes hybrides associant cryptographie classique et post-quantique.",
+      "type": "actualite",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "f557d03c82568829d8a7",
+      "title": "Mistral AI repart à l’offensive avec Mistral 5 Flash et Nano : devant Amazon Ergo, il défie DeepSeek V4.1 et Kimi K3.1",
+      "url": "https://www.cyber-securite.fr/mistral-ai-repart-a-loffensive-avec-mistral-5-flash-et-nano-devant-amazon-ergo-il-defie-deepseek-v4-1-et-kimi-k3-1/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-21",
+      "published": "2026-12-21T07:32:36+00:00",
+      "desc": "Mistral AI place deux nouveaux modèles au cœur de sa riposte, Mistral 5 Flash et ... Lire plus L’article Mistral AI repart à l’offensive avec Mistral 5 Flash et Nano : devant Amazon Ergo, il défie DeepSeek V4.1 et Kimi K3.1 est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "7a9ba1d8f3358dff045d",
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "source": "The Hacker News",
+      "date": "2026-12-21",
+      "published": "2026-12-21T07:27:23+00:00",
+      "desc": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "89ff3819188ae71d9369",
+      "title": "API de signature électronique : 8 points de sécurité à vérifier",
+      "url": "https://www.cyber-securite.fr/api-de-signature-electronique-8-points-de-securite-a-verifier/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-21",
+      "published": "2026-12-21T07:08:29+00:00",
+      "desc": "Une API de signature électronique fait passer des contrats, des identités et des preuves entre ... Lire plus L’article API de signature électronique : 8 points de sécurité à vérifier est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "6988e679c7294a51d80c",
+      "title": "Eurostar alerte ses voyageurs après une fuite de données personnelles",
+      "url": "https://www.cyber-securite.fr/eurostar-alerte-ses-voyageurs-apres-une-fuite-de-donnees-personnelles/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-21",
+      "published": "2026-12-21T07:07:37+00:00",
+      "desc": "Eurostar prévient ses voyageurs après une fuite de données chez un prestataire. Des fraudeurs peuvent ... Lire plus L’article Eurostar alerte ses voyageurs après une fuite de données personnelles est apparu en premier sur cyber-securite.fr .",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "d3c4e06b5ae8ca6c2e03",
+      "title": "5 techniques de leurres pour piéger les hackers dans votre réseau",
+      "url": "https://www.cyber-securite.fr/5-techniques-de-leurres-pour-pieger-les-hackers-dans-votre-reseau/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-21",
+      "published": "2026-12-21T06:31:26+00:00",
+      "desc": "Les leurres de cybersécurité sont des ressources volontairement fictives, conçues pour attirer les intrus et ... Lire plus L’article 5 techniques de leurres pour piéger les hackers dans votre réseau est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "f81afdc4a65bfebebb7c",
+      "title": "Attention aux arnaques Vinci Autoroutes et Doctolib qui promettent des cadeaux : un simple euro peut vous coûter très cher",
+      "url": "https://www.01net.com/actualites/attention-arnaques-qui-vous-promettent-cadeaux-simple-euro-peut-vous-couter-tres-cher.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-21",
+      "published": "2026-12-21T06:06:01+00:00",
+      "desc": "Des escrocs usurpent l’identité de Vinci Autoroutes et de Doctolib pour attirer leurs victimes avec de prétendus cadeaux gratuits, comme une glacière ou un kit médical. Derrière ces offres se cachent en réalité un vol de données personnelles et des abonnements payants dissimulés.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "3caf7667a0108ef4f534",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "date": "2026-12-21",
+      "published": "2026-12-21T03:53:54+00:00",
+      "desc": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
     {
       "id": "f6b12f96f0c424df1ff0",
       "title": "Fnac, Back Market, Salt : leur spécialiste des assurances visé par une fuite de 450 000 données",
@@ -223,18 +511,6 @@
       "published": "2026-12-20T11:01:16+00:00",
       "desc": "Données d'élèves, dossiers médicaux, fichiers des impôts et même des frigos des supermarchés… En 2026, les pirates n'ont rien épargné à la France. Des administrations, des hôpitaux et des entreprises privées ont été frappées tout au long de l'année écoulée. Alors que 2026 touche à sa fin, on vous propose de faire le point sur les dix cyberattaques qui ont le plus marqué la France.",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "3dc749713a145d0d24c3",
-      "title": "Jacquie et Michel : deux fuites dévoilées au grand jour !",
-      "url": "https://www.cyber-securite.fr/jacquie-et-michel-deux-fuites-devoilees-au-grand-jour/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-20",
-      "published": "2026-12-20T07:34:46+00:00",
-      "desc": "Deux fuites dévoilées attribuent à Jacquie et Michel des fichiers de profils et de contacts. ... Lire plus L’article Jacquie et Michel : deux fuites dévoilées au grand jour ! est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -876,12 +1152,12 @@
     },
     {
       "id": "9272db6201ebf1794426",
-      "title": "Référentiels de cybersécurité NIS 2, DORA, ISO 27001 : comment sortir de la seule logique de conformité pour construire une entreprise résiliente ?",
+      "title": "NIS 2, DORA, ISO 27001 : de la conformité à la résilience",
       "url": "https://www.cyber-securite.fr/referentiels-cybersecurite-nis-2-dora-iso-27001/",
       "source": "CYBER-SECURITE.FR",
       "date": "2026-12-18",
       "published": "2026-12-18T21:37:00+00:00",
-      "desc": "Un pare-feu, un antivirus et des outils de détection ne suffiront pas à relancer une ... Lire plus L’article Référentiels de cybersécurité NIS 2, DORA, ISO 27001 : comment sortir de la seule logique de conformité pour construire une entreprise résiliente ? est apparu en premier sur cyber-securite.fr .",
+      "desc": "Un pare-feu, un antivirus et des outils de détection ne suffiront pas à relancer une ... Lire plus L’article NIS 2, DORA, ISO 27001 : de la conformité à la résilience est apparu en premier sur cyber-securite.fr .",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -1571,18 +1847,6 @@
       "category": "actualite"
     },
     {
-      "id": "125462836b2db92e281c",
-      "title": "Le géant pharmaceutique Grifols victime d'une cyberattaque",
-      "url": "https://frenchbreaches.com/blog/grifols-cyberattaque-fuite-donnees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-18",
-      "published": "2026-12-18T03:14:00+00:00",
-      "desc": "Le laboratoire pharmaceutique espagnol Grifols confirme un incident de cybersécurité ayant entraîné une exposition de données dont l'étendue reste à déterminer.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "df808badf4d596270fa9",
       "title": "Fuite de données : la marque de puériculture Tommee Tippee alerte ses clients",
       "url": "https://frenchbreaches.com/blog/tommee-tippee-fuite-donnees-clients-yotpo",
@@ -1591,18 +1855,6 @@
       "published": "2026-12-18T03:12:00+00:00",
       "desc": "Tommee Tippee confirme que les noms, adresses e-mail et numéros de téléphone de clients ont été compromis chez son prestataire informatique Yotpo.",
       "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "bdcfc4ec595cdc90bc2f",
-      "title": "Cyberattaque : SEUR, transporteur du groupe La Poste, alerte ses client",
-      "url": "https://frenchbreaches.com/blog/seur-groupe-la-poste-cyberattaque-fuite-donnees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-18",
-      "published": "2026-12-18T03:10:00+00:00",
-      "desc": "SEUR, transporteur espagnol du groupe La Poste, confirme un incident de sécurité susceptible d'avoir exposé des données clients et des informations de livraison.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -1727,18 +1979,6 @@
       "category": "fuite"
     },
     {
-      "id": "bcd2b6e5002fddf87108",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17",
-      "published": "2026-12-17T20:19:23+00:00",
-      "desc": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "af1fcb95c075e1327ce7",
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
@@ -1748,18 +1988,6 @@
       "desc": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
       "type": "actualite",
       "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "e4ecb6da9d95a11243b9",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17",
-      "published": "2026-12-17T19:24:00+00:00",
-      "desc": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "type": "alerte",
-      "sev": "Faible",
       "category": "actualite"
     },
     {
@@ -1785,18 +2013,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "3ca778241461d5be6eb7",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "source": "BleepingComputer",
-      "date": "2026-12-17",
-      "published": "2026-12-17T17:32:37+00:00",
-      "desc": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "75136af1215cdbbadae7",
@@ -1835,18 +2051,6 @@
       "category": "actualite"
     },
     {
-      "id": "b1464b2243182447b907",
-      "title": "Cybercriminalité et IA : PME et ETI, cibles potentielles en 2027",
-      "url": "https://www.cyber-securite.fr/agents-ia-cybercriminels-cybercriminalite-pme/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-17",
-      "published": "2026-12-17T16:13:31+00:00",
-      "desc": "Agents IA cybercriminels : HarfangLab anticipe en 2027 des attaques moins coûteuses. Selon l'entreprise, 34 % des dirigeants français ont des règles claires sur l'IA.L’article Cybercriminalité et IA : PME et ETI, cibles potentielles en 2027 est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "8f937f6a6969b136ce8b",
       "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
@@ -1866,18 +2070,6 @@
       "date": "2026-12-17",
       "published": "2026-12-17T16:07:00+00:00",
       "desc": "Cyberattaque à Genève : les données de clients des SIG dérobées Le principal fournisseur d'eau et d'énergie du canton de Genève victime d'un vol de données personnelles. Les Services industriels de Genève (SIG), qui comptent près de 250 000 clients, ont confirmé ce jeudi 17 décem…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "2830cb11d46f94fe6666",
-      "title": "Quadient (Neopost)",
-      "url": "https://frenchbreaches.com/alertes/quadient-neopost-cyberattaque-piratage-mxrq9o4hle4v5lccvu",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T15:39:00+00:00",
-      "desc": "Un géant français à plus d'un milliard d'euros de chiffre d'affaires dans le viseur des pirates Un poids lourd français de l'automatisation des entreprises dans le viseur des cybercriminels. Ce jeudi 17 décembre 2026, des pirates revendiquent une cyberattaque contre Quadient, anc…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -2159,30 +2351,6 @@
       "category": "fuite"
     },
     {
-      "id": "da2b4091fd8c44fa01ad",
-      "title": "Grand Orient de France (GODF)",
-      "url": "https://frenchbreaches.com/alertes/grand-orient-de-france-fuite-donnees-16436-noms-mxremfjue2myvjj5m5d",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T12:00:00+00:00",
-      "desc": "Franc-maçonnerie : plus de 16 000 noms recensés dans une fuite présumée du Grand Orient de France La franc-maçonnerie française de nouveau dans le viseur des cybercriminels. Ce jeudi 17 décembre 2026, un pirate affirme détenir 7 Go de données attribuées au Grand Orient de France.…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "ff3da6c4074019db68c1",
-      "title": "Akkodis (Groupe Adecco)",
-      "url": "https://frenchbreaches.com/alertes/adecco-akkodis-france-cyberattaque-fuite-donnees-bancaires-salaries-mxrhx6sil89x2a2tg7d",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T11:46:00+00:00",
-      "desc": "Après la Belgique, des données bancaires de salariés du groupe Adecco potentiellement compromises en France La fuite de données touchant le groupe Adecco pourrait également concerner la France. Akkodis, sa filiale spécialisée dans l'ingénierie et les services numériques, aurait i…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "a33c088660c2f48ab7b6",
       "title": "Google corrige 236 failles de sécurité Chrome, dont 22 critiques : mettez vite à jour votre navigateur",
       "url": "https://www.01net.com/actualites/google-corrige-236-failles-de-securite-chrome-dont-22-critiques-mettez-vite-a-jour-votre-navigateur.html",
@@ -2229,30 +2397,6 @@
       "type": "alerte",
       "sev": "Critique",
       "category": "actualite"
-    },
-    {
-      "id": "f6c19672af5df9cfee57",
-      "title": "CELESTE accélère dans la cyber managée en rachetant Alekso et sa solution QUIVIV",
-      "url": "https://www.cyber-securite.fr/cybersecurite-managee-quiviv-plateforme-celeste/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-17",
-      "published": "2026-12-17T10:38:03+00:00",
-      "desc": "Cybersécurité managée QUIVIV : plus de 1 200 postes protégés chez une centaine de clients. CELESTE en fera sa plateforme cyber après avoir racheté Alekso.L’article CELESTE accélère dans la cyber managée en rachetant Alekso et sa solution QUIVIV est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "7f80346cc5a063109fac",
-      "title": "Jacquie et Michel",
-      "url": "https://frenchbreaches.com/alertes/jacquie-michel-fuite-donnees-66000-membres-mxrd6m9aygzrr3w68dr",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T09:36:00+00:00",
-      "desc": "Jacquie et Michel : les données de près de 67 000 membres du site pornographique revendiquées Les données personnelles de milliers d'utilisateurs du célèbre site pornographique Jacquie et Michel pourraient avoir été compromises. Ce jeudi 17 décembre 2026, un pirate affirme déteni…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "f02e9b4e9aef184d2420",
@@ -2323,18 +2467,6 @@
       "published": "2026-12-17T08:01:26+00:00",
       "desc": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "1c5868b657ffc082b6ea",
-      "title": "Des chiens-robots pour livrer des colis : Veho et Boston Dynamics passeront à l’essai aux États-Unis en 2027",
-      "url": "https://www.cyber-securite.fr/des-chiens-robots-pour-livrer-des-colis-veho-et-boston-dynamics-passeront-a-lessai-aux-etats-unis-en-2027/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-17",
-      "published": "2026-12-17T07:34:39+00:00",
-      "desc": "Veho et Boston Dynamics prévoient des essais de livraison par chiens-robots aux États-Unis en 2027. ... Lire plus L’article Des chiens-robots pour livrer des colis : Veho et Boston Dynamics passeront à l’essai aux États-Unis en 2027 est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2795,30 +2927,6 @@
       "category": "actualite"
     },
     {
-      "id": "b1149635f405707a1009",
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "source": "The Hacker News",
-      "date": "2026-12-15",
-      "published": "2026-12-15T12:40:00+00:00",
-      "desc": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
-      "type": "phishing",
-      "sev": "Haute",
-      "category": "actualite"
-    },
-    {
-      "id": "0523098e828357b03b3e",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "source": "The Hacker News",
-      "date": "2026-12-15",
-      "published": "2026-12-15T12:35:00+00:00",
-      "desc": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "81575871d4695b36fb42",
       "title": "Siemens Polarion",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
@@ -3047,18 +3155,6 @@
       "category": "actualite"
     },
     {
-      "id": "dd800cac0cab5331980b",
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "source": "The Hacker News",
-      "date": "2026-12-15",
-      "published": "2026-12-15T11:00:00+00:00",
-      "desc": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "49b7968cd49acc864537",
       "title": "iLovePDF victime d'une fuite de données après une intrusion",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
@@ -3083,18 +3179,6 @@
       "category": "actualite"
     },
     {
-      "id": "69cb2faea04d6df8fcec",
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "source": "The Hacker News",
-      "date": "2026-12-15",
-      "published": "2026-12-15T09:27:30+00:00",
-      "desc": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "bc03a9113c44f2ab96a3",
       "title": "La cybersécurité reste un point faible des TPE-PME françaises",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
@@ -3102,18 +3186,6 @@
       "date": "2026-12-15",
       "published": "2026-12-15T09:24:39+00:00",
       "desc": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible. Selon l'édition 2026 de l'étude de l'Afnic, seuls 39 % des répondants effectuent des sauvegardes régulières et 46 % ignorent si leur site bénéficie de mesures de protection. L'ancienneté des entreprises joue davantage sur leurs investissements numériques que sur leurs pratiques de sécurité.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "00f658beba86e8891c09",
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "source": "The Hacker News",
-      "date": "2026-12-15",
-      "published": "2026-12-15T08:46:42+00:00",
-      "desc": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -3659,18 +3731,6 @@
       "category": "fuite"
     },
     {
-      "id": "01c08bd0c87f0fe186d9",
-      "title": "Ça ne s’arrête plus : Google colmate six nouvelles failles critiques dans Chrome",
-      "url": "https://www.01net.com/actualites/google-colmate-six-failles-critiques-chrome.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-10",
-      "published": "2026-12-10T08:00:37+00:00",
-      "desc": "Google vient de lancer le déploiement de Chrome 159 sur Windows, macOS, Linux et Android. La mise à jour comprend 273 correctifs de sécurité, dont six concernent des failles critiques.",
-      "type": "actualite",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "9ada3a68ee0c9e40ac8d",
       "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
@@ -3791,18 +3851,6 @@
       "category": "actualite"
     },
     {
-      "id": "c1ba77e681d9bd2f1708",
-      "title": "Anthropic interdit désormais à Claude de casser le chiffrement d’Internet",
-      "url": "https://www.01net.com/actualites/anthropic-interdit-desormais-a-claude-de-casser-le-chiffrement-dinternet.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-09",
-      "published": "2026-12-09T17:06:16+00:00",
-      "desc": "Trois jours après avoir reconnu, avec OpenAI, des faiblesses dans la cryptographie qui protège Internet, Anthropic verrouille Claude. La nouvelle interdiction ne prévoit aucune exception, pas même pour les spécialistes que l'entreprise a elle-même triés.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "ad3bc9512b4fee3e4781",
       "title": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
@@ -3811,18 +3859,6 @@
       "published": "2026-12-09T14:33:38+00:00",
       "desc": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur consentement.",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "73fd55863096d06f3677",
-      "title": "Microsoft corrige plus de 1 300 failles Windows, mais « oublie » une vulnérabilité exploitée par des pirates",
-      "url": "https://www.01net.com/actualites/microsoft-corrige-plus-de-1-300-failles-windows-mais-oublie-une-vulnerabilite-exploitee-par-des-pirates.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-09",
-      "published": "2026-12-09T09:40:40+00:00",
-      "desc": "Microsoft vient de publier son dernier Patch Tuesday de l’année. La mise à jour corrige plus de 1 300 failles de sécurité dans Windows et les autres logiciels de Microsoft. Par contre, la mise à jour colmate pas une brèche d’Exchange Server... qui est déjà exploitée par des pirates.",
-      "type": "cve",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -3851,6 +3887,18 @@
       "category": "alerte"
     },
     {
+      "id": "44088db5560da31cd521",
+      "title": "FamilyWall",
+      "url": "https://frenchbreaches.com/alertes/familywall-cyberattaque-fuite-donnees-14-millions-utilisateurs-mxf42zoppqhr61ujsk",
+      "source": "French Breaches",
+      "date": "2026-12-08",
+      "published": "2026-12-08T19:44:00+00:00",
+      "desc": "Les données personnelles de millions de familles menacées après un piratage présumé de FamilyWall Mise à jour du 21 décembre 2026 à 10h54 : FamilyWall confirme la cyberattaque FamilyWall confirme avoir découvert et corrigé une faille de sécurité le 9 décembre, ayant potentielleme…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
       "id": "7524dd21fa45aae09c94",
       "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
@@ -3861,18 +3909,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "7118acb56dd253ab0465",
-      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-      "url": "https://www.cnil.fr/fr/paname",
-      "source": "CNIL — Actualités",
-      "date": "2026-12-08",
-      "published": "2026-12-08T12:00:00+00:00",
-      "desc": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "ed3b07fbfb4756d008ed",
@@ -4074,42 +4110,6 @@
       "date": "2026-12-04",
       "published": "2026-12-04T14:53:52+00:00",
       "desc": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des documents de recherche clinique confidentiels. Les pirates menacent de divulguer ces données dès le 5 décembre. L'incident n'a toutefois pas été confirmé par le laboratoire.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "de5ca6d72cd3baf37f09",
-      "title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
-      "source": "Actualités securite",
-      "date": "2026-12-04",
-      "published": "2026-12-04T13:44:00+00:00",
-      "desc": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des identifiants cloud donnant accès à des modèles d'IA hébergés sur Amazon Bedrock.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "eda5a8c5fe9af2796cc6",
-      "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
-      "source": "Actualités securite",
-      "date": "2026-12-04",
-      "published": "2026-12-04T09:43:39+00:00",
-      "desc": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à accélérer la transition vers la cryptographie post-quantique, les banques doivent également anticiper les conséquences d'une éventuelle rupture cryptographique sur la continuité de leurs services et la confiance de leurs clients.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "1990ed538be7fc6877c2",
-      "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
-      "source": "Actualités securite",
-      "date": "2026-12-03",
-      "published": "2026-12-03T16:52:52+00:00",
-      "desc": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels difficiles à mettre à jour et demande aux fournisseurs d'anticiper cette migration.",
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
