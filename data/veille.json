@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:56:56.932454+00:00",
+  "generated_at": "2026-12-22T05:24:18.118270+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,66 @@
     }
   ],
   "items": [
+    {
+      "id": "1275d9a358d9f7db2dda",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "The Hacker News",
+      "date": "2026-12-22",
+      "published": "2026-12-22T02:39:40+00:00",
+      "desc": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "03e08597edede43fb38f",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "The Hacker News",
+      "date": "2026-12-22",
+      "published": "2026-12-22T02:28:11+00:00",
+      "desc": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "54b25a0b61cc7207c503",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "source": "The Hacker News",
+      "date": "2026-12-22",
+      "published": "2026-12-22T02:26:28+00:00",
+      "desc": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "5871ea7b84c9516f34ec",
+      "title": "Loge Pythagore",
+      "url": "https://frenchbreaches.com/alertes/loge-pythagore-suisse-piratage-fuite-donnees-francs-macons-mxxxpp7ctv401vz8ik",
+      "source": "French Breaches",
+      "date": "2026-12-21",
+      "published": "2026-12-21T23:58:00+00:00",
+      "desc": "Des correspondances privées et des candidatures de francs-maçons potentiellement compromises en Suisse La loge maçonnique Pythagore, située à Aubonne, dans le canton de Vaud, est visée par une revendication de piratage publiée le 21 décembre 2026. Un cybercriminel affirme avoir d…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "f29a8e6da85678a390c0",
+      "title": "Maisons connectées : le géant Shelly, qui compte 3,4 millions d'utilisateurs, victime d'une cyberattaque",
+      "url": "https://frenchbreaches.com/blog/shelly-cyberattaque-fuite-donnees-maisons-connectees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-21",
+      "published": "2026-12-21T23:52:00+00:00",
+      "desc": "Shelly, spécialiste des objets connectés pour la maison, confirme une cyberattaque. Les utilisateurs français sont également susceptibles d'être concernés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "0491282ce80774512afd",
       "title": "Les Frères Gourmands",
@@ -1727,30 +1787,6 @@
       "category": "actualite"
     },
     {
-      "id": "4c122b886d30e1612ce3",
-      "title": "Piratages, données KYC et enlèvements : les détenteurs de cryptomonnaies face à une double menace",
-      "url": "https://frenchbreaches.com/blog/cryptomonnaies-piratage-donnees-kyc-investisseurs-cryptorapts-france",
-      "source": "French Breaches-blog",
-      "date": "2026-12-18",
-      "published": "2026-12-18T19:01:00+00:00",
-      "desc": "Paymium et Bitstack touchés par des incidents de sécurité chez leurs prestataires, alors que les enlèvements liés aux cryptomonnaies se multiplient en France.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "a62b4996591f052c530c",
-      "title": "SPF Finances (Belgique)",
-      "url": "https://frenchbreaches.com/alertes/belgique-spf-finances-cyberattaque-fuite-donnees-600000-personnes-mxtc8fk7j2wpx9dy",
-      "source": "French Breaches",
-      "date": "2026-12-18",
-      "published": "2026-12-18T18:41:00+00:00",
-      "desc": "Cyberattaque au SPF Finances : des données personnelles et bancaires dans la nature Moins de deux mois après une première cyberattaque ayant paralysé plusieurs de ses services numériques, l’administration fiscale belge est de nouveau confrontée à un incident de cybersécurité. Ce…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "56a1b8d9002a2563a0cb",
       "title": "Cyberattaque chez Mipise : la fintech équipant plus de 70 plateformes financières confirme un vol de données",
       "url": "https://frenchbreaches.com/blog/mipise-cyberattaque-suspension-plateformes-investissement",
@@ -2843,18 +2879,6 @@
       "category": "actualite"
     },
     {
-      "id": "060ccb7239dabcea1159",
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "source": "The Hacker News",
-      "date": "2026-12-16",
-      "published": "2026-12-16T11:24:34+00:00",
-      "desc": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "672cd7965e3d58ed5741",
       "title": "Fuite de données chez une filiale de BNP Paribas : des IBAN français ont été compromis",
       "url": "https://www.01net.com/actualites/fuite-donnees-filiale-bnp-paribas-iban-francais-pirates.html",
@@ -2863,18 +2887,6 @@
       "published": "2026-12-16T11:00:21+00:00",
       "desc": "FLOA, une société de crédit appartenant au groupe BNP Paribas, a informé certains de ses clients d’une fuite de données. Des noms, des prénoms et des coordonnées bancaires ont été extraits par les attaquants à la suite de l'intrusion. La société précise bien qu'il ne s'agit pas d'une cyberattaque.",
       "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "f6332e48a957833fcd09",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "source": "The Hacker News",
-      "date": "2026-12-16",
-      "published": "2026-12-16T10:24:02+00:00",
-      "desc": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
-      "type": "cve",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2911,18 +2923,6 @@
       "published": "2026-12-16T07:30:00+00:00",
       "desc": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins de 80 000 comptes. Des noms, des adresses électroniques et des IBAN figurent parmi les informations compromises.",
       "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "a2a123c48734bd400dfe",
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "source": "The Hacker News",
-      "date": "2026-12-16",
-      "published": "2026-12-16T07:14:09+00:00",
-      "desc": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -3924,13 +3924,13 @@
     },
     {
       "id": "69351117f11cffbf6453",
-      "title": "Cyberattaque : après Nantes, Lyon, Lorient et Rennes, le PSG alerte à son tour ses supporters",
+      "title": "Cyberattaque : après Nantes, Lyon, Lorient et Rennes, le PSG alerte ses supporters",
       "url": "https://frenchbreaches.com/blog/bfan-sports-cyberattaque-fuite-donnees-clubs-sportifs",
       "source": "French Breaches-blog",
       "date": "2026-12-07",
       "published": "2026-12-07T16:18:00+00:00",
-      "desc": "Prestataire de nombreux clubs sportifs, bFAN Sports pourrait être à l’origine des incidents de sécurité touchant le FC Nantes, l’OL et le FC Lorient.",
-      "type": "alerte",
+      "desc": "Cinq clubs français ont alerté leurs supporters d'une possible fuite de données personnelles. Les investigations de FrenchBreaches convergent vers un prestataire commun : bFAN Sports.",
+      "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
     },
