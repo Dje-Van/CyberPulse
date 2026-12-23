@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:14:56.138945+00:00",
+  "generated_at": "2026-12-23T12:56:02.321280+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,210 @@
     }
   ],
   "items": [
+    {
+      "id": "34cc6ecab36a394c161a",
+      "title": "Visilab",
+      "url": "https://frenchbreaches.com/alertes/visilab-mcoptic-linsenmax-cyberattaque-fuite-donnees-sante-suisse-my04w5thecnrh81wotq",
+      "source": "French Breaches",
+      "date": "2026-12-23",
+      "published": "2026-12-23T12:50:00+00:00",
+      "desc": "Suisse : trois enseignes d’optique victimes d’une cyberattaque, les clients des magasins également concernés Les enseignes suisses Visilab, McOptic et Linsenmax, appartenant au groupe EssilorLuxottica, confirment avoir été victimes d'une cyberattaque. Des données personnelles de…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "a5d9871699cf210645d9",
+      "title": "Total Waste Solutions",
+      "url": "https://frenchbreaches.com/alertes/total-waste-solutions-cyberattaque-fuite-donnees-communes-belgique-my040ghiev2tuztkkk7",
+      "source": "French Breaches",
+      "date": "2026-12-23",
+      "published": "2026-12-23T12:28:00+00:00",
+      "desc": "Belgique : le piratage d'un prestataire informatique menace les données personnelles de 143 communes Le piratage de Total Waste Solutions (TWS), un fournisseur de logiciels utilisé par de nombreuses collectivités belges, prend une ampleur considérable. La liste publiée par les au…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "566a05487a208cf7b771",
+      "title": "Casio et G-SHOCK alertent leurs clients après le piratage d'un prestataire",
+      "url": "https://frenchbreaches.com/blog/casio-g-shock-cyberattaque-fuite-donnees-clients-yotpo",
+      "source": "French Breaches-blog",
+      "date": "2026-12-23",
+      "published": "2026-12-23T12:26:00+00:00",
+      "desc": "Casio et G-SHOCK alertent leurs clients après le piratage de Yotpo. Noms, adresses e-mail et numéros de téléphone potentiellement compromis dans trois pays.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "2d2912567389b76e9040",
+      "title": "Ma Garantie Auto (Inassur)",
+      "url": "https://frenchbreaches.com/alertes/ma-garantie-auto-inassur-cyberattaque-fuite-donnees-my03uiinzcml8a7a4g",
+      "source": "French Breaches",
+      "date": "2026-12-23",
+      "published": "2026-12-23T12:19:00+00:00",
+      "desc": "Cyberattaque présumée chez Ma Garantie Auto : les données des automobilistes menacées Ma Garantie Auto, spécialiste français des garanties contre les pannes mécaniques des véhicules d'occasion, est visée par une revendication de cyberattaque ce mercredi 23 décembre 2026. Un pirat…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "c681b6e8b50e5041922b",
+      "title": "Cyberattaque chez Cegid : le piratage du géant français perturbe les services bancaires",
+      "url": "https://frenchbreaches.com/blog/cegid-cyberattaque-banques-paiements-suspendus",
+      "source": "French Breaches-blog",
+      "date": "2026-12-23",
+      "published": "2026-12-23T12:12:00+00:00",
+      "desc": "Le géant français Cegid confirme une cyberattaque. Qonto suspend certains paiements, Thémis Banque coupe ses services en ligne et Transcash alerte ses clients.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b0ced90562c7d0b02da9",
+      "title": "MyVariations (via Yotpo)",
+      "url": "https://frenchbreaches.com/alertes/myvariations-cyberattaque-fuite-donnees-clients-yotpo-my02xqkxfiaxidtk3yi",
+      "source": "French Breaches",
+      "date": "2026-12-23",
+      "published": "2026-12-23T11:55:00+00:00",
+      "desc": "Cyberattaque chez Yotpo : les données des clients de MyVariations dérobées La marque française MyVariations, spécialisée dans les brosses à dents électriques et les produits d'hygiène bucco-dentaire, informe ses clients d'une fuite de données personnelles survenue chez son presta…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "0d3d09ed0caa8ff1796c",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23",
+      "published": "2026-12-23T11:43:04+00:00",
+      "desc": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "54049e9b12cae2ee9878",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23",
+      "published": "2026-12-23T11:41:17+00:00",
+      "desc": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "a86d813e5cc9ecb31cc5",
+      "title": "Vous roulez en Renault, Peugeot ou Citroën ? Deux cyberattaques ont peut-être exposé vos données",
+      "url": "https://www.01net.com/actualites/vous-roulez-en-renault-peugeot-ou-citroen-deux-cyberattaques-ont-peut-etre-expose-vos-donnees.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-23",
+      "published": "2026-12-23T11:00:21+00:00",
+      "desc": "Deux réseaux de concessionnaires automobiles alertent leurs clients en France. Après des cyberattaques récentes, des plaques d'immatriculation et des coordonnées ont pu être compromises par des cybercriminels. Les concessionnaires touchés sont spécialisés dans la vente de voitures Renault, Peugeot et Citroën.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "0abda17ccc7f50053c94",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23",
+      "published": "2026-12-23T10:40:05+00:00",
+      "desc": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "06bbdc7dd2993926fffb",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23",
+      "published": "2026-12-23T10:00:46+00:00",
+      "desc": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "3380de9b3fc1eca463c9",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23",
+      "published": "2026-12-23T09:34:17+00:00",
+      "desc": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "5bb4628e172e19f989ac",
+      "title": "Pseudonymes, adresses, photos : le piratage de la carte de presse expose des milliers de journalistes en France",
+      "url": "https://www.01net.com/actualites/pseudonymes-adresses-photos-le-piratage-de-la-carte-de-presse-expose-des-milliers-de-journalistes-en-france.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-23",
+      "published": "2026-12-23T09:33:03+00:00",
+      "desc": "La Commission de la carte d'identité des journalistes professionnels (CCIJP) vient d'être victime d'une cyberattaque. Elle confirme le vol de données personnelles liées à 156 839 comptes. Des données d'identité, des adresses, des photos et des pseudonymes ont été compromis. Cette nouvelle fuite, particulièrement sensible, risque de mettre en danger les professionnels de l'information.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "cd3a286659bce5e64cfe",
+      "title": "Une fuite de données touche la carte de presse des journalistes français",
+      "url": "https://www.cyber-securite.fr/la-fuite-de-donnees-touchant-des-journalistes-francais-revele-lampleur-de-lexposition-aux-cybermenaces/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-23",
+      "published": "2026-12-23T09:13:08+00:00",
+      "desc": "Une fuite de données visant des journalistes français alerte sur les risques pour les rédactions. ... Lire plus L’article Une fuite de données touche la carte de presse des journalistes français est apparu en premier sur cyber-securite.fr .",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "4dd3bd62ddb05d2790b4",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23",
+      "published": "2026-12-23T08:30:49+00:00",
+      "desc": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "c64642f5acc640f9f0e1",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23",
+      "published": "2026-12-23T08:21:46+00:00",
+      "desc": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "6ecc14606646cf0568c8",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23",
+      "published": "2026-12-23T08:06:55+00:00",
+      "desc": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "0f42270624862f2f8c72",
       "title": "Linvosges (via INFFLUX)",
@@ -245,7 +449,7 @@
       "source": "The Hacker News",
       "date": "2026-12-22",
       "published": "2026-12-22T14:53:38+00:00",
-      "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -1091,18 +1295,6 @@
       "category": "fuite"
     },
     {
-      "id": "70e7cc9552d3c1ac57bd",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "source": "BleepingComputer",
-      "date": "2026-12-21",
-      "published": "2026-12-21T16:01:21+00:00",
-      "desc": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-      "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "2f5f7b02cccb29438692",
       "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
@@ -1163,18 +1355,6 @@
       "category": "actualite"
     },
     {
-      "id": "caa805b824a98fa821f8",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "source": "BleepingComputer",
-      "date": "2026-12-21",
-      "published": "2026-12-21T15:26:55+00:00",
-      "desc": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "d9f2803ea162891b9577",
       "title": "Sumeria",
       "url": "https://frenchbreaches.com/alertes/sumeria-cyberattaque-piratage-lydia-solutions-services-bancaires-mxxff2gx8q0a233waga",
@@ -1194,18 +1374,6 @@
       "date": "2026-12-21",
       "published": "2026-12-21T15:10:41+00:00",
       "desc": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "656b04257dac10fd5b0d",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "source": "BleepingComputer",
-      "date": "2026-12-21",
-      "published": "2026-12-21T15:01:11+00:00",
-      "desc": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -1955,30 +2123,6 @@
       "category": "fuite"
     },
     {
-      "id": "9aa27ffe94b061c2b2c5",
-      "title": "Wylson et Fuchsia Paris (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/wylson-fuchsia-paris-piratage-fuite-donnees-clients-mxujm7l8wugags9jnu",
-      "source": "French Breaches",
-      "date": "2026-12-19",
-      "published": "2026-12-19T14:57:00+00:00",
-      "desc": "Cyberattaque : plus de 200 000 adresses e-mail et des mots de passe en clair revendiqués chez Wylson et Fuchsia Paris Les marques françaises de maroquinerie Wylson Paris et Fuchsia Paris sont visées par une nouvelle revendication de fuite de données ce samedi 19 décembre 2026. Un…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "5dff78956bb30c56c52d",
-      "title": "OpenAI, Google et Anthropic en alerte après le nouveau piratage de leur prestataire Mercor",
-      "url": "https://frenchbreaches.com/blog/mercor-cyberattaque-google-anthropic-openai",
-      "source": "French Breaches-blog",
-      "date": "2026-12-19",
-      "published": "2026-12-19T14:31:00+00:00",
-      "desc": "Mercor confirme une nouvelle cyberattaque le 17 décembre 2026. Plusieurs projets liés à l’intelligence artificielle ont été suspendus par précaution.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "37fd8da82a33117562d7",
       "title": "Institut scientifique de service public (ISSeP)",
       "url": "https://frenchbreaches.com/alertes/issep-cyberattaque-fuite-donnees-wallonie-belgique-mxuiedhyc01jzgoka4q",
@@ -1989,18 +2133,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "79d501f71ad043c27fb5",
-      "title": "Cyberattaque : la Fédération néerlandaise de football annonce une fuite de données",
-      "url": "https://frenchbreaches.com/blog/knvb-cyberattaque-fuite-donnees-football-pays-bas",
-      "source": "French Breaches-blog",
-      "date": "2026-12-19",
-      "published": "2026-12-19T13:07:00+00:00",
-      "desc": "La Fédération néerlandaise de football (KNVB) confirme une fuite de données chez un prestataire informatique et alerte les utilisateurs de ses sites Internet.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "ea4cb117f50231752feb",
@@ -2034,18 +2166,6 @@
       "date": "2026-12-19",
       "published": "2026-12-19T11:18:45+00:00",
       "desc": "Alors que le versement de la prime de Noël bat son plein, les arnaques qui promettent de fausses aides de la CAF se multiplient par SMS, mail ou courrier. Récolte de données personnelles, vol de coordonnées bancaires ou faux conseillers : voici les pièges à éviter pour ne pas se faire escroquer.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "2ba68555826629688228",
-      "title": "Paiement en ligne : séparez vos comptes et vos cartes pour mieux vous protéger",
-      "url": "https://www.cyber-securite.fr/paiement-en-ligne-separez-vos-comptes-et-vos-cartes-pour-mieux-vous-proteger/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-19",
-      "published": "2026-12-19T07:34:11+00:00",
-      "desc": "Le paiement en ligne expose les cartes bancaires aux fuites et aux faux sites. Une ... Lire plus L’article Paiement en ligne : séparez vos comptes et vos cartes pour mieux vous protéger est apparu en premier sur cyber-securite.fr .",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -2819,30 +2939,6 @@
       "category": "actualite"
     },
     {
-      "id": "ed76fc4433e88c586523",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17",
-      "published": "2026-12-17T08:36:28+00:00",
-      "desc": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
-      "type": "actualite",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "a6e45c30f29014203a9a",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17",
-      "published": "2026-12-17T08:30:11+00:00",
-      "desc": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "99e0984263b2a168387d",
       "title": "Passeports, cartes d’identité et selfies : Booking.com alerte ses utilisateurs après un piratage",
       "url": "https://www.01net.com/actualites/passeports-cartes-didentite-et-selfies-booking-com-alerte-ses-utilisateurs-apres-un-piratage.html",
@@ -2850,18 +2946,6 @@
       "date": "2026-12-17",
       "published": "2026-12-17T08:15:35+00:00",
       "desc": "Booking.com alerte certains de ses utilisateurs d'un incident de sécurité. Après le piratage de l'un de ses prestataires de vérification d'identité, des passeports, des cartes d'identité et des selfies ont pu être consultés par des tiers.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "02cc7869213cb1c6ac2e",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17",
-      "published": "2026-12-17T08:01:26+00:00",
-      "desc": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
@@ -2879,18 +2963,6 @@
       "category": "actualite"
     },
     {
-      "id": "708f0d816b50c7409ac7",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17",
-      "published": "2026-12-17T07:14:15+00:00",
-      "desc": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "100748bdfe5eee9c3bf1",
       "title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
@@ -2901,30 +2973,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "3f6148b68b3bf0a628ff",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17",
-      "published": "2026-12-17T05:16:22+00:00",
-      "desc": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "021da6683a62efe8bdf5",
-      "title": "Transports publics lausannois (TL)",
-      "url": "https://frenchbreaches.com/alertes/cyberattaque-transports-publics-lausanne-mxqtd8wqq83skod6uy",
-      "source": "French Breaches",
-      "date": "2026-12-17",
-      "published": "2026-12-17T00:19:00+00:00",
-      "desc": "Cyberattaque en Suisse : les transports publics lausannois confirment un vol de données clients Les transports publics de la région lausannoise (TL), en Suisse, ont confirmé ce vendredi 18 décembre 2026 que des données personnelles de leurs clients avaient été dérobées lors de la…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "4b1dc276d57b9aea4bf3",
@@ -3431,18 +3479,6 @@
       "category": "fuite"
     },
     {
-      "id": "d5b3f94df14b5c93642b",
-      "title": "Macron, Sam Altman, Bill Gates : les passeports et visas de personnalités ont été exposés par des failles béantes dans six pays",
-      "url": "https://www.01net.com/actualites/macron-sam-altman-bill-gates-les-passeports-et-visas-de-personnalites-ont-ete-exposes-par-des-failles-beantes-dans-six-pays.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-14",
-      "published": "2026-12-14T16:00:22+00:00",
-      "desc": "Un chercheur en cybersécurité affirme avoir pu accéder aux systèmes d'immigration du Nigeria, de l'Éthiopie, du Ghana, de la Zambie, des Fidji et du Sri Lanka. Des millions de demandes de passeports et de visas étaient exposées, dont celles de personnalités comme Bill Gates ou Sam Altman. Le Nigeria reconnaît une cyberattaque en 2025, et Londres a ouvert une enquête.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "fff7f0069b8c4b498a8c",
       "title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
@@ -3489,18 +3525,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "d70301c1c7fe817340f7",
-      "title": "Un géant français des logiciels de santé piraté : les pirates du CHU de Bordeaux ont encore frappé",
-      "url": "https://www.01net.com/actualites/un-geant-francais-des-logiciels-de-sante-pirate-les-pirates-du-chu-de-bordeaux-ont-encore-frappe.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-14",
-      "published": "2026-12-14T09:00:41+00:00",
-      "desc": "Cegedim, une entreprise française qui propose des logiciels de gestion, a été victime d'une cyberattaque. Les pirates ont compromis un outil d'assistance, utilisé par certains de ses clients, pour s'emparer de données.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "cafe118ec49b95bc481d",
@@ -3983,18 +4007,6 @@
       "category": "actualite"
     },
     {
-      "id": "642d3ae8b524a9542d85",
-      "title": "Megalis Bretagne",
-      "url": "https://frenchbreaches.com/alertes/megalis-bretagne-cyberattaque-fuite-donnees-mxdd8hu3vrixzo2ej4g",
-      "source": "French Breaches",
-      "date": "2026-12-07",
-      "published": "2026-12-07T14:22:00+00:00",
-      "desc": "Un syndicat mixte au service des collectivités bretonnes visé par une vaste fuite de données Mise à jour du 9 décembre 2026 à 16h00 Dans son communiqué officiel, Mégalis Bretagne confirme le vol de près de 800 Mo de fichiers ainsi que l'exfiltration de comptes utilisateurs. Les p…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "a274d802403862cb471b",
       "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
@@ -4077,18 +4089,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "7a862fdee72b442190e2",
-      "title": "Gironde Numérique",
-      "url": "https://frenchbreaches.com/alertes/gironde-numerique-cyberattaque-fuite-donnees-collectivites-mx96up6m8puromdyvqu",
-      "source": "French Breaches",
-      "date": "2026-12-04",
-      "published": "2026-12-04T16:14:00+00:00",
-      "desc": "Gironde Numérique : des milliers de documents personnels d'habitants et de collectivités auraient été dérobés Mise à jour du 7 décembre 2026 à 17h00 Dans un communiqué officiel, Gironde Numérique confirme l'exfiltration de données concernant une partie des utilisateurs de ses ser…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "b2386849d95cb0f7723b",
