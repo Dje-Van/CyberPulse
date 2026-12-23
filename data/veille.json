@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:39:56.728173+00:00",
+  "generated_at": "2026-12-23T04:14:56.138945+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,30 @@
     }
   ],
   "items": [
+    {
+      "id": "0f42270624862f2f8c72",
+      "title": "Linvosges (via INFFLUX)",
+      "url": "https://frenchbreaches.com/alertes/linvosges-fuite-donnees-clients-infflux-mxzkiypob4w1zdrn",
+      "source": "French Breaches",
+      "date": "2026-12-23",
+      "published": "2026-12-23T03:21:00+00:00",
+      "desc": "Fuite de données chez Linvosges : des clients concernés après le piratage d’un prestataire À quelques jours de Noël, l’enseigne françaiseLinvosges informe ses clients d’un incident desécurité survenu chez son prestataire informatiqueINFFLUX. Des données personnelles ont étédérobé…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "54adf3781c64ee03acca",
+      "title": "IKEA Suisse (via Yotpo)",
+      "url": "https://frenchbreaches.com/alertes/ikea-suisse-cyberattaque-fuite-donnees-723000-clients-yotpo-mxzaz28o3p22ijyg0od",
+      "source": "French Breaches",
+      "date": "2026-12-22",
+      "published": "2026-12-22T22:54:00+00:00",
+      "desc": "Après la Belgique, IKEA Suisse confirme le vol de données de 723 000 clients La cyberattaque visant Yotpo, prestataire informatique du géant IKEA, prend une nouvelle ampleur. IKEA Suisse confirme ce mardi 22 décembre 2026 qu'environ 723 000 clients suisses sont concernés par une…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "f3449fcf073e300b23ab",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -293,7 +317,7 @@
       "source": "French Breaches",
       "date": "2026-12-22",
       "published": "2026-12-22T13:20:00+00:00",
-      "desc": "Cyberattaque chez IKEA : près d'un million de clients belges victimes d'une fuite de données Les données personnelles de plus de 935 000 clients d'IKEA Belgique ont été dérobées à la suite d'une cyberattaque visant Yotpo, son prestataire informatique chargé de la gestion des avis…",
+      "desc": "Cyberattaque chez IKEA : près d'un million de clients belges victimes d'une fuite de données Mise à jour du 22 décembre 2026 La fuite de données chez le prestataire Yotpo est désormais confirmée par plusieurs filiales d'IKEA. Environ 935 000 clients belges et 723 000 clients suis…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -1049,9 +1073,9 @@
       "source": "French Breaches",
       "date": "2026-12-21",
       "published": "2026-12-21T16:38:00+00:00",
-      "desc": "Cyberattaque massive dans la presse française : OPPER piraté, les données des abonnés dérobées Plus d'une centaine de journaux auraient été touchés par une cyberattaque visant OPPER, un important prestataire informatique spécialisé dans la gestion des abonnements de presse. Ident…",
+      "desc": "Cyberattaque dans la presse française : OPPER confirme qu'une quarantaine de clients sont touchés Le piratage d'OPPER, prestataire spécialisé dans la gestion des abonnements et la commercialisation des médias, concerne une quarantaine de ses clients en France. Son président, Nico…",
       "type": "alerte",
-      "sev": "Haute",
+      "sev": "Faible",
       "category": "fuite"
     },
     {
@@ -1092,13 +1116,13 @@
     },
     {
       "id": "9e288f8f2e5f9e9d2fb8",
-      "title": "OPPER piraté : plus de 100 journaux touchés, les données personnelles des abonnés dérobées",
+      "title": "Cyberattaque chez OPPER : 40 clients français concernés, onze titres de presse alertent leurs abonnés",
       "url": "https://frenchbreaches.com/blog/opper-cyberattaque-fuite-donnees-abonnes-presse-francaise",
       "source": "French Breaches-blog",
       "date": "2026-12-21",
       "published": "2026-12-21T15:53:00+00:00",
-      "desc": "OPPER a été victime d'une cyberattaque touchant plus de 100 journaux selon Charlie Hebdo. L'Humanité confirme le vol de données de ses abonnés.",
-      "type": "alerte",
+      "desc": "OPPER confirme qu'une quarantaine de clients français sont touchés par une cyberattaque. Onze titres de presse ont alerté leurs abonnés après des risques de fuite de données.",
+      "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -1572,14 +1596,14 @@
     },
     {
       "id": "b502b98741412f0833b1",
-      "title": "bpost piraté : 29,4 millions d'enregistrements clients et de livraison revendiqués",
+      "title": "Cyberattaque chez bpost : les données d’identité de 292 000 personnes et 100 000 coordonnées professionnelles dérobées",
       "url": "https://frenchbreaches.com/blog/bpost-cyberattaque-fuite-donnees-29-millions-colis",
       "source": "French Breaches-blog",
       "date": "2026-12-20",
       "published": "2026-12-20T18:23:00+00:00",
-      "desc": "Le géant postal belge bpost est visé par une revendication de fuite massive portant sur 29,4 millions d'enregistrements. Identités, coordonnées personnelles, historiques de livraison et codes de retrait seraient compromis.",
-      "type": "actualite",
-      "sev": "Haute",
+      "desc": "bpost confirme le vol des données de carte d’identité de 292 000 citoyens et d’environ 100 000 coordonnées professionnelles après une cyberattaque.",
+      "type": "alerte",
+      "sev": "Faible",
       "category": "actualite"
     },
     {
@@ -1925,7 +1949,7 @@
       "source": "French Breaches",
       "date": "2026-12-19",
       "published": "2026-12-19T19:07:00+00:00",
-      "desc": "Cyberattaque en Belgique : plusieurs services de bpost paralysés à l'approche de Noël Mise à jour du 22 décembre 2026 Bpost confirme officiellement le vol de données personnelles à la suite de la cyberattaque du 18 décembre. Selon les premières informations relayées par la presse…",
+      "desc": "Cyberattaque en Belgique : plusieurs services de bpost paralysés à l'approche de Noël Mise à jour du 22 décembre 2026 Bpost confirme officiellement le vol des données de carte d'identité de 292 000 utilisateurs de son service Sign4Me, ainsi que d'une base distincte contenant envi…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -1938,30 +1962,6 @@
       "date": "2026-12-19",
       "published": "2026-12-19T14:57:00+00:00",
       "desc": "Cyberattaque : plus de 200 000 adresses e-mail et des mots de passe en clair revendiqués chez Wylson et Fuchsia Paris Les marques françaises de maroquinerie Wylson Paris et Fuchsia Paris sont visées par une nouvelle revendication de fuite de données ce samedi 19 décembre 2026. Un…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "a7ae2b791792743e3bce",
-      "title": "Challenge Diffusion (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/challenge-diffusion-piratage-fuite-donnees-clients-mxujbn596t0znbil2we",
-      "source": "French Breaches",
-      "date": "2026-12-19",
-      "published": "2026-12-19T14:47:00+00:00",
-      "desc": "Cyberattaque : plus de 2 millions de lignes de données revendiquées chez Challenge Diffusion Le grossiste français Challenge Diffusion, spécialisé dans la commercialisation d'accessoires de cuisine, de cadeaux et d'articles pour la maison, fait l'objet d'une revendication de fuit…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "7e953de7a65bf8214e8c",
-      "title": "Bijouterie Salam (via Arobases)",
-      "url": "https://frenchbreaches.com/alertes/bijouterie-salam-fuite-donnees-clients-arobases-mxuj2f125stfb38qa88",
-      "source": "French Breaches",
-      "date": "2026-12-19",
-      "published": "2026-12-19T14:35:00+00:00",
-      "desc": "Cyberattaque : les données de milliers de clients d'une bijouterie lyonnaise potentiellement compromises La Bijouterie Salam, spécialisée dans la vente de bijoux en or, en argent et en pierres précieuses, est concernée par une nouvelle revendication de fuite de données ce samedi…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -1998,18 +1998,6 @@
       "date": "2026-12-19",
       "published": "2026-12-19T13:07:00+00:00",
       "desc": "La Fédération néerlandaise de football (KNVB) confirme une fuite de données chez un prestataire informatique et alerte les utilisateurs de ses sites Internet.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "33441a5367ae84d05c10",
-      "title": "Quiksilver victime d'une fuite de données : les informations de ses clients dérobées chez un prestataire",
-      "url": "https://frenchbreaches.com/blog/quiksilver-cyberattaque-yotpo-fuite-donnees-clients",
-      "source": "French Breaches-blog",
-      "date": "2026-12-19",
-      "published": "2026-12-19T12:29:00+00:00",
-      "desc": "Quiksilver confirme une fuite de données chez Yotpo. Billabong, Roxy et Volcom sont également concernés par cet incident de sécurité.",
       "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
@@ -2178,6 +2166,18 @@
       "date": "2026-12-18",
       "published": "2026-12-18T13:01:20+00:00",
       "desc": "Deux mois après les cyberattaques contre les systèmes de réfrigération de supermarchés français, l'ANSSI a repéré des installations qui pourraient encore être vulnérables. Les opérateurs Internet relaient l'alerte auprès de leurs abonnés concernés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "d6a5e561b2f94bb3f689",
+      "title": "Cyberattaque chez IKEA : plus de 1,65 million de clients concernés en Belgique et en Suisse",
+      "url": "https://frenchbreaches.com/blog/ikea-fuite-donnees-clients-yotpo",
+      "source": "French Breaches-blog",
+      "date": "2026-12-18",
+      "published": "2026-12-18T12:04:00+00:00",
+      "desc": "IKEA : plus de 1,65 million de clients concernés en Belgique et en Suisse après une cyberattaque chez un prestataire. La France reste à confirmer.",
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
