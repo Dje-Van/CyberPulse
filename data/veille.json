@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:21:42.249198+00:00",
+  "generated_at": "2026-12-24T13:00:26.500809+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,210 @@
     }
   ],
   "items": [
+    {
+      "id": "ecbb753a8eb0ad06a185",
+      "title": "Hello Fresh",
+      "url": "https://frenchbreaches.com/alertes/hellofresh-cyberattaque-ia-fuite-donnees-clients-france-my1jd2exba2nu312",
+      "source": "French Breaches",
+      "date": "2026-12-24",
+      "published": "2026-12-24T12:23:00+00:00",
+      "desc": "12 262 337 enregistrements ; 6 943 381 enregistrements comportant une adresse e-mail. L’origine de cette base était toutefois considérée comme insuffisamment établie par le service de veille. Aucun élément ne permet actuellement de relier formellement cette revendication à la cyb…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "970cea380ae49839b2e9",
+      "title": "Cyberattaque chez Cegid : des milliers d’entreprises confrontées à des problèmes de paiement",
+      "url": "https://www.01net.com/actualites/cyberattaque-chez-cegid-des-milliers-dentreprises-confrontees-a-des-problemes-de-paiement.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-24",
+      "published": "2026-12-24T12:00:14+00:00",
+      "desc": "Des entreprises avaient simplement relié leur compte Qonto à leur comptabilité. Le lyonnais Cegid, qui leur sert de passerelle, s'est fait pirater, et quelque 22 000 clients de la néobanque se retrouvent débranchés en pleine clôture des comptes.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "c182a14806e86f7f8b9b",
+      "title": "Ankama Shop",
+      "url": "https://frenchbreaches.com/alertes/ankama-shop-cyberattaque-fuite-donnees-dofus-wakfu-my1gppx7pf5tpfzm5dp",
+      "source": "French Breaches",
+      "date": "2026-12-24",
+      "published": "2026-12-24T11:10:00+00:00",
+      "desc": "Nouvelle cyberattaque chez Ankama : les données personnelles et les achats de ses clients compromis Nouvelle cyberattaque chez le créateur français des célèbres jeux vidéo Dofus et Wakfu. Ankama confirme un incident de sécurité ayant touché sa boutique en ligne Ankama Shop, perme…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "12d56cf81b9cf4ed1cad",
+      "title": "BNP Paribas : des opérations suspectes contraignent le groupe à fermer un portail financier",
+      "url": "https://frenchbreaches.com/blog/bnp-paribas-factor-suspicion-cyberattaque-portail-financier",
+      "source": "French Breaches-blog",
+      "date": "2026-12-24",
+      "published": "2026-12-24T11:04:00+00:00",
+      "desc": "BNP Paribas Factor suspend son portail financier après la détection d'opérations inhabituelles. Au Luxembourg, BGL BNP Paribas rencontre également des perturbations.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "08afa8dbd7cbce1a871e",
+      "title": "Le ministère de l'Intérieur visé par une cyberattaque : un système de messagerie suspendu",
+      "url": "https://frenchbreaches.com/blog/ministere-interieur-cyberattaque-telephones-professionnels-hesperis",
+      "source": "French Breaches-blog",
+      "date": "2026-12-24",
+      "published": "2026-12-24T11:01:00+00:00",
+      "desc": "Le ministère de l'Intérieur suspend son système de gestion des téléphones professionnels après une alerte de l'ANSSI. Une enquête judiciaire est ouverte.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "149133e2d413c7a46f70",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer",
+      "date": "2026-12-24",
+      "published": "2026-12-24T10:50:25+00:00",
+      "desc": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "1b7ae7f779631e123a84",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "source": "BleepingComputer",
+      "date": "2026-12-24",
+      "published": "2026-12-24T09:49:51+00:00",
+      "desc": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "512773064f91325065ac",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source": "The Hacker News",
+      "date": "2026-12-24",
+      "published": "2026-12-24T09:24:19+00:00",
+      "desc": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "ce0a01345b9eb5a20a05",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "date": "2026-12-24",
+      "published": "2026-12-24T09:24:16+00:00",
+      "desc": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "b99b68fbe018ebdb66c0",
+      "title": "Le fichier national des drones a été piraté, le cauchemar des fuites continue en France",
+      "url": "https://www.01net.com/actualites/le-fichier-national-des-drones-a-ete-pirate-le-cauchemar-des-fuites-continue-en-france.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-24",
+      "published": "2026-12-24T09:00:48+00:00",
+      "desc": "AlphaTango, le portail officiel de l'aviation civile qui recense les utilisateurs de drones, a été piraté. Des données personnelles ont été extraites durant l'intrusion. La justice vient d'ouvrir une enquête. Le portail a été fermé par mesure de sécurité.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "5813650a15b5d294036f",
+      "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+      "source": "Actualités securite",
+      "date": "2026-12-24",
+      "published": "2026-12-24T08:00:00+00:00",
+      "desc": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal configurés révèlent comment les agents se répartissent les tâches et prennent leurs propres décisions.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "e0ade14be5ace8d536b3",
+      "title": "Un nouveau malware « WA Sync » dérobe les sessions WhatsApp Web",
+      "url": "https://www.cyber-securite.fr/un-nouveau-malware-wa-sync-derobe-les-sessions-whatsapp-web/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-24",
+      "published": "2026-12-24T07:01:58+00:00",
+      "desc": "WA Sync vise les accès déjà ouverts, pas seulement les appareils. Pour une PME, une ... Lire plus L’article Un nouveau malware « WA Sync » dérobe les sessions WhatsApp Web est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "1d81e82624abee63893b",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "date": "2026-12-24",
+      "published": "2026-12-24T06:32:03+00:00",
+      "desc": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "d2f6be6baec3986e435f",
+      "title": "Tutoriel OpenVPN : installer et sécuriser son serveur VPN pas à pas",
+      "url": "https://www.cyber-securite.fr/tutoriel-openvpn-installer-et-securiser-son-serveur-vpn-pas-a-pas/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-24",
+      "published": "2026-12-24T06:32:03+00:00",
+      "desc": "Un serveur VPN mal réglé peut ouvrir un accès direct aux ressources internes de l’entreprise. ... Lire plus L’article Tutoriel OpenVPN : installer et sécuriser son serveur VPN pas à pas est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "345cdcb168dd43d053d4",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News",
+      "date": "2026-12-24",
+      "published": "2026-12-24T05:48:28+00:00",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "3271c3497e136e64d057",
+      "title": "Cyberattaque chez Basware : un géant de la facturation électronique utilisé par de grandes entreprises françaises piraté",
+      "url": "https://frenchbreaches.com/blog/basware-cyberattaque-facturation-electronique-france",
+      "source": "French Breaches-blog",
+      "date": "2026-12-24",
+      "published": "2026-12-24T05:12:00+00:00",
+      "desc": "Basware, prestataire de facturation électronique de Michelin, VINCI ou Carglass, victime d’une cyberattaque. Engie Belgique et une filiale de Loxam alertent.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "e86977fc918275861a7c",
+      "title": "H.I.S. International Tours France",
+      "url": "https://frenchbreaches.com/alertes/his-international-tours-france-cyberattaque-fuite-donnees-my13l1ay0xjz6q0n",
+      "source": "French Breaches",
+      "date": "2026-12-24",
+      "published": "2026-12-24T04:59:00+00:00",
+      "desc": "Le voyagiste H.I.S. France victime d’une cyberattaque chez un prestataire Le groupe japonais H.I.S. révèle une cyberattaque visant le système de réservation hôtelière de sa filiale française, H.I.S. International Tours France. Jusqu’à 560 000 enregistrements contenant des données…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "a60c099776e9a0c252de",
       "title": "Detego Global : un fournisseur de la police et du renseignement, partenaire de ChapsVision, visé par des pirates",
@@ -959,18 +1163,6 @@
       "category": "actualite"
     },
     {
-      "id": "2b58a55869d5c2f8abc9",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22",
-      "published": "2026-12-22T15:36:47+00:00",
-      "desc": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "cff8b466aade372bcc04",
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
@@ -1110,18 +1302,6 @@
       "date": "2026-12-22",
       "published": "2026-12-22T12:30:00+00:00",
       "desc": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur. Les éléments examinés par des chercheurs en cybersécurité ne permettent toutefois pas d'établir une intrusion dans les infrastructures de la firme de Cupertino.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "3e2165c83fe6763132b3",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22",
-      "published": "2026-12-22T12:17:34+00:00",
-      "desc": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -1715,18 +1895,6 @@
       "category": "fuite"
     },
     {
-      "id": "0bcfa2443c56dc68df7b",
-      "title": "Apple visé par des pirates : des secrets industriels et des plans de produits potentiellement dérobés",
-      "url": "https://frenchbreaches.com/blog/apple-piratage-ransomware-fuite-secrets-industriels-iphone-ipad",
-      "source": "French Breaches-blog",
-      "date": "2026-12-21",
-      "published": "2026-12-21T17:10:00+00:00",
-      "desc": "Des pirates affirment détenir des documents confidentiels d'Apple, dont des schémas électroniques, des nomenclatures de composants, des e-mails d'ingénieurs et plus de 5 000 tickets internes.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "1d4821f2fb354f97b7e5",
       "title": "OPPER",
       "url": "https://frenchbreaches.com/alertes/opper-piratage-cyberattaque-fuite-donnees-100-journaux-mxxk8ue6favc7v3sw0w",
@@ -1879,18 +2047,6 @@
       "published": "2026-12-21T12:59:07+00:00",
       "desc": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être concernés.",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "ba27557040838bef3544",
-      "title": "Vous êtes client de Fnac Darty ? Vos données personnelles pourraient être entre les mains d'un pirate",
-      "url": "https://frenchbreaches.com/blog/fnac-darty-piratage-vol-donnees-personnelles-clients",
-      "source": "French Breaches-blog",
-      "date": "2026-12-21",
-      "published": "2026-12-21T12:53:00+00:00",
-      "desc": "Fnac Darty confirme une cyberattaque et le vol de données personnelles de clients. Noms, prénoms, adresses e-mail et adresses postales sont concernés.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2087,30 +2243,6 @@
       "category": "actualite"
     },
     {
-      "id": "6988e679c7294a51d80c",
-      "title": "Eurostar alerte ses voyageurs après une fuite de données personnelles",
-      "url": "https://www.cyber-securite.fr/eurostar-alerte-ses-voyageurs-apres-une-fuite-de-donnees-personnelles/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-21",
-      "published": "2026-12-21T07:07:37+00:00",
-      "desc": "Eurostar prévient ses voyageurs après une fuite de données chez un prestataire. Des fraudeurs peuvent ... Lire plus L’article Eurostar alerte ses voyageurs après une fuite de données personnelles est apparu en premier sur cyber-securite.fr .",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "d3c4e06b5ae8ca6c2e03",
-      "title": "5 techniques de leurres pour piéger les hackers dans votre réseau",
-      "url": "https://www.cyber-securite.fr/5-techniques-de-leurres-pour-pieger-les-hackers-dans-votre-reseau/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-21",
-      "published": "2026-12-21T06:31:26+00:00",
-      "desc": "Les leurres de cybersécurité sont des ressources volontairement fictives, conçues pour attirer les intrus et ... Lire plus L’article 5 techniques de leurres pour piéger les hackers dans votre réseau est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "f81afdc4a65bfebebb7c",
       "title": "Attention aux arnaques Vinci Autoroutes et Doctolib qui promettent des cadeaux : un simple euro peut vous coûter très cher",
       "url": "https://www.01net.com/actualites/attention-arnaques-qui-vous-promettent-cadeaux-simple-euro-peut-vous-couter-tres-cher.html",
@@ -2183,18 +2315,6 @@
       "category": "fuite"
     },
     {
-      "id": "f1c9ba7380d54d3f8812",
-      "title": "Loop Earplugs (via Yotpo)",
-      "url": "https://frenchbreaches.com/alertes/loop-earplugs-cyberattaque-yotpo-fuite-donnees-clients-mxwar8rsubjy9n4da1",
-      "source": "French Breaches",
-      "date": "2026-12-20",
-      "published": "2026-12-20T20:25:00+00:00",
-      "desc": "Cyberattaque : les données de clients de Loop Earplugs compromises depuis des commandes remontant à 2022 La marque belge Loop Earplugs, spécialisée dans les protections auditives pour les concerts, les festivals et le quotidien, confirme une fuite de données chez son prestataire…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "b502b98741412f0833b1",
       "title": "Cyberattaque chez bpost : les données d’identité de 292 000 personnes et 100 000 coordonnées professionnelles dérobées",
       "url": "https://frenchbreaches.com/blog/bpost-cyberattaque-fuite-donnees-29-millions-colis",
@@ -2207,18 +2327,6 @@
       "category": "actualite"
     },
     {
-      "id": "dbd83727acb384415364",
-      "title": "Pour la Science (via OPPER)",
-      "url": "https://frenchbreaches.com/alertes/pour-la-science-cyberattaque-piratage-abonnements-mxw57jt2xn43xgjd",
-      "source": "French Breaches",
-      "date": "2026-12-20",
-      "published": "2026-12-20T17:48:00+00:00",
-      "desc": "Cyberattaque chez Pour la Science : les lecteurs contraints de changer leur mot de passe Le magazine français de vulgarisation scientifique Pour la Science annonce que son prestataire chargé de la gestion des abonnements a été victime d’une cyberattaque les 18 et 19 décembre 2026…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "d4a1edeb57100c8f68eb",
       "title": "« Un ver capable de se propager de manière autonome » : la faille NemesIIS des serveurs Microsoft franchit un cap inquiétant",
       "url": "https://www.01net.com/actualites/un-ver-capable-de-se-propager-de-maniere-autonome-la-faille-nemesiis-des-serveurs-microsoft-franchit-un-cap-inquietant.html",
@@ -2229,18 +2337,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "692918d4d458e722a362",
-      "title": "Syndex (via Flatchr)",
-      "url": "https://frenchbreaches.com/alertes/syndex-cyberattaque-flatchr-fuite-donnees-candidats-recrutement-mxvwhkdax7vc1iu80i",
-      "source": "French Breaches",
-      "date": "2026-12-20",
-      "published": "2026-12-20T13:44:00+00:00",
-      "desc": "Cyberattaque chez Flatchr : les données des candidats à un emploi chez Syndex potentiellement dérobées Les personnes ayant postulé à un emploi auprès du cabinet français Syndex pourraient avoir été victimes d'une importante fuite de données personnelles. Le piratage de son presta…",
-      "type": "fuite",
-      "sev": "Haute",
-      "category": "fuite"
     },
     {
       "id": "8fe8858dcf4ea7afad9a",
@@ -2277,18 +2373,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "f0037d9247d95fbd52ed",
-      "title": "Dealabs et iGraal : le groupe Atolls touché par plusieurs fuites de données en Europe",
-      "url": "https://frenchbreaches.com/blog/atolls-cyberattaque-fuite-donnees-dealabs-igraal",
-      "source": "French Breaches-blog",
-      "date": "2026-12-19",
-      "published": "2026-12-19T19:37:00+00:00",
-      "desc": "Plusieurs plateformes de bons plans du groupe Atolls confirment des fuites de données. Le groupe possède également Dealabs et iGraal, dont la situation reste inconnue.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "e90e39d843ac4f905ef9",
@@ -2603,30 +2687,6 @@
       "category": "actualite"
     },
     {
-      "id": "725df4eb37f79e50da3b",
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "source": "The Hacker News",
-      "date": "2026-12-18",
-      "published": "2026-12-18T05:21:26+00:00",
-      "desc": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "892bd56fb5533e90580a",
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "source": "The Hacker News",
-      "date": "2026-12-18",
-      "published": "2026-12-18T05:18:19+00:00",
-      "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "0f6b0cbc88128e070f65",
       "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
@@ -2673,30 +2733,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "af1fcb95c075e1327ce7",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17",
-      "published": "2026-12-17T19:48:21+00:00",
-      "desc": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-      "type": "actualite",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "1a4b4bb3f56f203a280b",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17",
-      "published": "2026-12-17T18:55:47+00:00",
-      "desc": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
-      "type": "actualite",
-      "sev": "Critique",
-      "category": "actualite"
     },
     {
       "id": "271983fa6d7ea4e538b0",
@@ -3467,18 +3503,6 @@
       "category": "actualite"
     },
     {
-      "id": "e35ea21020650173d35a",
-      "title": "300 serveurs, 12 000 victimes : la police s’attaque à Akira, l’un des géants du ransomware",
-      "url": "https://www.01net.com/actualites/300-serveurs-12-000-victimes-police-attaque-akira-geants-ransomware.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-15",
-      "published": "2026-12-15T10:02:18+00:00",
-      "desc": "Europol et Eurojust viennent de s’en prendre à Akira, l'un des gangs de ransomware les plus actifs au monde. Baptisée Dystopia, l'opération a permis de saisir plus de 300 serveurs et noms de domaine, ainsi que plus de 3 millions d'euros. Dans la foulée, un pirate a été arrêté en Roumanie.",
-      "type": "alerte",
-      "sev": "Haute",
-      "category": "actualite"
-    },
-    {
       "id": "bc03a9113c44f2ab96a3",
       "title": "La cybersécurité reste un point faible des TPE-PME françaises",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
@@ -3487,18 +3511,6 @@
       "published": "2026-12-15T09:24:39+00:00",
       "desc": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible. Selon l'édition 2026 de l'étude de l'Afnic, seuls 39 % des répondants effectuent des sauvegardes régulières et 46 % ignorent si leur site bénéficie de mesures de protection. L'ancienneté des entreprises joue davantage sur leurs investissements numériques que sur leurs pratiques de sécurité.",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "77db1d32107b42069c30",
-      "title": "Frigos de supermarchés piratés : l’Union européenne contre-attaque en sanctionnant trois responsables iraniens",
-      "url": "https://www.01net.com/actualites/frigos-de-supermarches-pirates-lunion-europeenne-contre-attaque-en-sanctionnant-trois-responsables-iraniens.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-15",
-      "published": "2026-12-15T06:14:56+00:00",
-      "desc": "Deux mois après la cyberattaque qui a déréglé les frigos de centaines de supermarchés à travers l'Europe, l'Union européenne vient d'annoncer une contre-attaque. Le Conseil de l'UE a gelé les avoirs de trois responsables iraniens et de Shahid Kaveh, l'unité cyber des Gardiens de la révolution. Les trois hommes visés ne pourront plus entrer sur le territoire européen.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -4087,18 +4099,6 @@
       "published": "2026-12-07T07:30:00+00:00",
       "desc": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305 organisations. Particularité de cette attaque : les pirates peuvent conserver leurs accès aux services cloud même après la réinitialisation des mots de passe des utilisateurs.",
       "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "4728ce2142d9666edf5e",
-      "title": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
-      "source": "Actualités securite",
-      "date": "2026-12-07",
-      "published": "2026-12-07T07:20:00+00:00",
-      "desc": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de l'Agriculture. Initialement conçu pour les tests d'intrusion, cet outil open source fait l'objet d'une nouvelle alerte du FBI.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
