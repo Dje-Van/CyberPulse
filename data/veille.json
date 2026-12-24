@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:27:32.364836+00:00",
+  "generated_at": "2026-12-24T04:21:42.249198+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,54 @@
     }
   ],
   "items": [
+    {
+      "id": "a60c099776e9a0c252de",
+      "title": "Detego Global : un fournisseur de la police et du renseignement, partenaire de ChapsVision, visé par des pirates",
+      "url": "https://frenchbreaches.com/blog/detego-global-piratage-chapsvision-police-renseignement-france",
+      "source": "French Breaches-blog",
+      "date": "2026-12-24",
+      "published": "2026-12-24T03:33:00+00:00",
+      "desc": "Des pirates revendiquent 169 Go de données chez Detego Global, fournisseur des armées et des services de renseignement, partenaire de ChapsVision en France.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "8b0627b5dd92c8168ddd",
+      "title": "Eudonet",
+      "url": "https://frenchbreaches.com/alertes/eudonet-netanswer-cyberattaque-fuite-donnees-alumni-my0yykblv5uri410fch",
+      "source": "French Breaches",
+      "date": "2026-12-24",
+      "published": "2026-12-24T02:54:00+00:00",
+      "desc": "Cyberattaque chez Eudonet : les données des réseaux de diplômés potentiellement menacées L'éditeur français de logiciels Eudonet serait victime d'une cyberattaque, selon une notification attribuée à SKEMA Alumni. Le groupe exploite notamment NetAnswer, une plateforme de gestion d…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "b0bea8f1699521e03fa6",
+      "title": "SKEMA Alumni (via Eudonet)",
+      "url": "https://frenchbreaches.com/alertes/skema-alumni-cyberattaque-eudonet-netanswer-fuite-donnees-my0yw6y7f8h15t6z3sj",
+      "source": "French Breaches",
+      "date": "2026-12-24",
+      "published": "2026-12-24T02:52:00+00:00",
+      "desc": "Les diplômés de SKEMA menacés par le piratage d'une plateforme utilisée par plus de 150 réseaux d'anciens élèves SKEMA Business School, l'une des grandes écoles de commerce françaises, alerte ses anciens élèves à la suite d'une cyberattaque visant son prestataire informatique Eud…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "85f4841fd958e3a34224",
+      "title": "Piratage d’Almerys : 12,5 millions de numéros de Sécurité sociale désormais en accès libre sur le dark web",
+      "url": "https://frenchbreaches.com/blog/almerys-piratage-12-millions-numeros-securite-sociale-dark-web",
+      "source": "French Breaches-blog",
+      "date": "2026-12-24",
+      "published": "2026-12-24T02:13:00+00:00",
+      "desc": "Sept mois après le piratage d’Almerys, plus de 32 millions de données, dont 12,5 millions de numéros de Sécurité sociale distincts, refont surface gratuitement sur le dark web.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "53bd1f4d3b9e484e234e",
       "title": "Cyberattaque chez USPS : les données des clients et des employés potentiellement dérobées",
@@ -108,7 +156,7 @@
     },
     {
       "id": "a4680f4cc4d1a03df36a",
-      "title": "Convention Gymnique de Lyon (MonClub)",
+      "title": "Convention Gymnique de Lyon (via MonClub)",
       "url": "https://frenchbreaches.com/alertes/convention-gymnique-lyon-piratage-monclub-fuite-donnees-enfants-parents-my0hzmzze2is6u3q5cd",
       "source": "French Breaches",
       "date": "2026-12-23",
@@ -941,7 +989,7 @@
       "source": "French Breaches",
       "date": "2026-12-22",
       "published": "2026-12-22T14:42:00+00:00",
-      "desc": "Cyberattaque chez Cegid : deux plateformes bancaires mises hors ligne, Qonto et Thémis Banque touchées Le géant français des logiciels de gestion Cegid confirme avoir été victime d'un incident de cybersécurité touchant ses plateformes CRB et CSB, utilisées pour fournir des servic…",
+      "desc": "Piratage de Cegid : des comptes bancaires ciblés et près de 22 000 clients de Qonto privés de certains services Le géant français des logiciels de gestion Cegid confirme avoir été victime d'un incident de cybersécurité touchant ses plateformes CRB et CSB, utilisées pour fournir d…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -2087,18 +2135,6 @@
       "category": "actualite"
     },
     {
-      "id": "aabc0e3b72aa4718dd28",
-      "title": "Le FBI mobilisé après le piratage d'un géant mondial des paiements utilisé par 175 000 commerçants",
-      "url": "https://frenchbreaches.com/blog/csg-forte-piratage-cyberattaque-fbi-paiements",
-      "source": "French Breaches-blog",
-      "date": "2026-12-21",
-      "published": "2026-12-21T01:29:00+00:00",
-      "desc": "Cyberattaque majeure chez CSG, spécialiste des paiements et de la facturation. Le FBI intervient alors que plusieurs grandes entreprises subissent des perturbations.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "f432caf154da4852ea75",
       "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
@@ -2183,18 +2219,6 @@
       "category": "fuite"
     },
     {
-      "id": "cd2a3b2ea1def180bd97",
-      "title": "Eurostar piraté : les données personnelles et les réservations de voyageurs exposées",
-      "url": "https://frenchbreaches.com/blog/eurostar-piratage-fuite-donnees-voyageurs-reservations",
-      "source": "French Breaches-blog",
-      "date": "2026-12-20",
-      "published": "2026-12-20T15:46:00+00:00",
-      "desc": "Eurostar alerte ses voyageurs après le piratage d’un prestataire. Identités, coordonnées, références de réservation et trajets sont potentiellement exposés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "d4a1edeb57100c8f68eb",
       "title": "« Un ver capable de se propager de manière autonome » : la faille NemesIIS des serveurs Microsoft franchit un cap inquiétant",
       "url": "https://www.01net.com/actualites/un-ver-capable-de-se-propager-de-maniere-autonome-la-faille-nemesiis-des-serveurs-microsoft-franchit-un-cap-inquietant.html",
@@ -2216,18 +2240,6 @@
       "desc": "Cyberattaque chez Flatchr : les données des candidats à un emploi chez Syndex potentiellement dérobées Les personnes ayant postulé à un emploi auprès du cabinet français Syndex pourraient avoir été victimes d'une importante fuite de données personnelles. Le piratage de son presta…",
       "type": "fuite",
       "sev": "Haute",
-      "category": "fuite"
-    },
-    {
-      "id": "6640fdd25fddeece6c3c",
-      "title": "Unis-Cité",
-      "url": "https://frenchbreaches.com/alertes/unis-cite-second-piratage-fuite-21664-documents-mxvv49h1ke0rfd80pso",
-      "source": "French Breaches",
-      "date": "2026-12-20",
-      "published": "2026-12-20T13:03:00+00:00",
-      "desc": "Unis-Cité : une nouvelle fuite de données revendiquée dix mois après un premier piratage Déjà victime d'une cyberattaque en février 2026 ayant concerné environ 80 000 personnes, l'association française Unis-Cité est de nouveau visée par une revendication de piratage ce dimanche 2…",
-      "type": "fuite",
-      "sev": "Faible",
       "category": "fuite"
     },
     {
@@ -4137,18 +4149,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "124c08729bf0c294d866",
-      "title": "Trezor (via Skladon)",
-      "url": "https://frenchbreaches.com/alertes/trezor-fuite-donnees-prestataire-livraison-skladon-mwjkjxhye52llr9qs3f",
-      "source": "French Breaches",
-      "date": "2026-11-16",
-      "published": "2026-11-16T17:59:00+00:00",
-      "desc": "Trezor touché par une fuite de données chez son prestataire de livraison Skladon Le fabricant de portefeuilles matériels pour cryptomonnaies Trezor informe ses clients d'une fuite de données personnelles survenue chez Skladon, l'un de ses partenaires chargés de la livraison des c…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     }
   ]
 }
