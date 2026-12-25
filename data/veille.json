@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:53:22.340250+00:00",
+  "generated_at": "2026-12-25T22:20:48.084060+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,186 @@
     }
   ],
   "items": [
+    {
+      "id": "f8328008027292c5f645",
+      "title": "Cartes bancaires : le géant européen des paiements Nexi confirme un vol de données",
+      "url": "https://frenchbreaches.com/blog/nexi-cyberattaque-piratage-cartes-bancaires-fuite-donnees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-25",
+      "published": "2026-12-25T19:15:00+00:00",
+      "desc": "Le géant européen des paiements Nexi confirme un piratage ayant entraîné le vol de données de cartes bancaires et de certains cryptogrammes de sécurité.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "0df5a40218a7417b35fb",
+      "title": "RailAway",
+      "url": "https://frenchbreaches.com/alertes/railaway-cff-cyberattaque-piratage-fuite-donnees-31000-clients-my3de31y3ung37vgmd1",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T19:13:00+00:00",
+      "desc": "Cyberattaque en Suisse : RailAway, filiale des CFF, confirme le vol de données de 31 000 clients RailAway, filiale des Chemins de fer fédéraux suisses (CFF), a été victime d'une cyberattaque à la suite de l'exploitation d'une faille chez un partenaire technologique. Les données p…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "b06e0d0936265cd6b40d",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25",
+      "published": "2026-12-25T18:28:52+00:00",
+      "desc": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "724fa8444124c438d97c",
+      "title": "Publicis Groupe (Starcom)",
+      "url": "https://frenchbreaches.com/alertes/publicis-groupe-starcom-cyberattaque-fuite-donnees-publicitaires-my3b9y3teftbylevesu",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T18:12:00+00:00",
+      "desc": "Publicis : les données de consommateurs menacées après une revendication de piratage Le géant français de la publicité Publicis Groupe est visé par une revendication de cyberattaque impliquant son agence média Starcom. Des cybercriminels menacent de divulguer des fichiers contena…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "62b0832fb7be67cd473f",
+      "title": "Les pirates piratés : un célèbre forum cybercriminel voit plus de 165 000 comptes exposés",
+      "url": "https://frenchbreaches.com/blog/darkforums-piratage-forum-cybercriminels-165000-comptes",
+      "source": "French Breaches-blog",
+      "date": "2026-12-25",
+      "published": "2026-12-25T17:20:00+00:00",
+      "desc": "Le forum cybercriminel DarkForums aurait été piraté par un rival. Plus de 165 000 comptes, 132 000 messages privés et des données d'administrateurs exposés.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "29356c40f4d45a359bb0",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25",
+      "published": "2026-12-25T17:19:21+00:00",
+      "desc": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "fc4cd8ff8e844223e7e9",
+      "title": "Nexity (via Kaliti)",
+      "url": "https://frenchbreaches.com/alertes/nexity-cyberattaque-piratage-kaliti-fuite-donnees-clients-my39a21bmalixqwf25",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T17:17:00+00:00",
+      "desc": "Immobilier : Nexity alerte ses clients après le piratage de son prestataire Kaliti Le géant français de l'immobilier Nexity confirme un vol de données chez son prestataire informatique Kaliti. Dans une notification adressée à ses clients le 25 décembre 2026 à 14h21, l'entreprise…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "37c679ef05071e2b760b",
+      "title": "Cyberattaque chez KFC : les données de 17,45 millions de clients japonais menacées",
+      "url": "https://frenchbreaches.com/blog/kfc-japon-cyberattaque-fuite-donnees-17-millions-clients",
+      "source": "French Breaches-blog",
+      "date": "2026-12-25",
+      "published": "2026-12-25T17:05:00+00:00",
+      "desc": "KFC Japon confirme une cyberattaque chez un prestataire. Les données de 17,45 millions de membres pourraient être compromises, dont des codes PIN.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "6db379bbc81eb79d467d",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25",
+      "published": "2026-12-25T15:53:47+00:00",
+      "desc": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "e2947a969b8a2f5bffac",
+      "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+      "source": "Actualités securite",
+      "date": "2026-12-25",
+      "published": "2026-12-25T15:27:38+00:00",
+      "desc": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à l'aéroport de Nice. Parmi les incidents révélés autour de Noël, l'un mobilise la DGSI, qui enquête sur une possible attaque au profit d'une puissance étrangère.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "e20a35b45bf7aaf4769a",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "date": "2026-12-25",
+      "published": "2026-12-25T15:21:32+00:00",
+      "desc": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "05e28b7d15079807190d",
+      "title": "Faux colis DHL, escroc qui vous observe en direct : attention à cette redoutable arnaque qui frappe l’Europe",
+      "url": "https://www.01net.com/actualites/faux-colis-dhl-escroc-qui-vous-observe-en-direct-attention-a-cette-redoutable-arnaque-qui-frappe-leurope.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-25",
+      "published": "2026-12-25T15:04:08+00:00",
+      "desc": "Une campagne de phishing usurpant l’identité de DHL se propage actuellement en Europe et piège les personnes qui attendent un colis. Grâce au kit Kylin, les escrocs suivent leurs victimes en temps réel pour dérober leurs coordonnées bancaires et leurs codes de validation.",
+      "type": "phishing",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "9ec6f5b928bf03bd36dd",
+      "title": "Les Contamines-Montjoie (via e-Liberty)",
+      "url": "https://frenchbreaches.com/alertes/les-contamines-montjoie-cyberattaque-fuite-donnees-ski-e-liberty-my32rfz3emmzev3m",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T14:15:00+00:00",
+      "desc": "Les Contamines-Montjoie (via e-Liberty) : les données des skieurs menacées par une cyberattaque Après Les Saisies et La Clusaz, la station de ski des Contamines-Montjoie serait à son tour concernée par le piratage du prestataire e-Liberty. Les coordonnées personnelles et les hist…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "0a09703b5e87ec1d94a8",
+      "title": "Bemove (via Basware)",
+      "url": "https://frenchbreaches.com/alertes/bemove-figaro-cyberattaque-basware-fuite-donnees-bancaires-my32nyd9s249r4ja",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T14:12:00+00:00",
+      "desc": "Bemove (via Basware) : une filiale du groupe Figaro concernée par une cyberattaque Le piratage du géant de la facturation électronique Basware continue d’avoir des répercussions en France. Bemove, filiale du groupe Figaro exploitant plusieurs comparateurs Internet populaires, aur…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "f293f25f351ca3a07e90",
+      "title": "My Little Box",
+      "url": "https://frenchbreaches.com/alertes/my-little-box-cyberattaque-fuite-donnees-mots-de-passe-my32kgzdzt36kvdc",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T14:08:00+00:00",
+      "desc": "Cyberattaque chez My Little Box : les mots de passe des abonnés compromis La célèbre marque française de box beauté My Little Box fait face à un incident de cybersécurité découvert le 23 décembre 2026. Selon une notification adressée à ses abonnés et relayée par la presse spécial…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "02da21b1ffe49b23ee3a",
       "title": "Un logiciel utilisé par des milliers de restaurants piraté : les données des clients menacées",
@@ -149,19 +329,19 @@
       "source": "French Breaches",
       "date": "2026-12-25",
       "published": "2026-12-25T02:01:00+00:00",
-      "desc": "Cyberattaque chez SUEZ : au moins 24 portails de services d'eau suspendus en France Le géant français de la gestion de l'eau SUEZ confirme avoir subi une cyberattaque ayant entraîné la suspension de nombreux services numériques à travers la France. Nos investigations ont permis d…",
+      "desc": "Cyberattaque chez SUEZ : au moins 24 portails de services d'eau suspendus en France Mise à jour du 25 décembre 2026 à 18h32 FrenchBreaches a identifié deux nouveaux portails suspendus après la cyberattaque de SUEZ : MarnEauVal et Tout sur mon eau Pro, portant le bilan à au moins…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
     },
     {
       "id": "9f1a4a42b4ec89366234",
-      "title": "Regard Caméra (FIFFH / CitéCiné)",
+      "title": "Regard Caméra",
       "url": "https://frenchbreaches.com/alertes/regard-camera-fiffh-citecine-piratage-festivals-cinema-my2b3uqqgskdib1oo84",
       "source": "French Breaches",
       "date": "2026-12-25",
       "published": "2026-12-25T01:21:00+00:00",
-      "desc": "Deux festivals de cinéma français menacés après une revendication de piratage L'association Regard Caméra, organisatrice de deux festivals internationaux de cinéma en France, est visée par une revendication de cyberattaque. Un groupe de cybercriminels affirme détenir plus de 5 Gi…",
+      "desc": "Cyberattaque présumée contre Regard Caméra : plus de 6 Go de données revendiquées L'association française Regard Caméra, historiquement associée à l'organisation d'événements cinématographiques, est visée par une revendication de cyberattaque. Des cybercriminels affirment détenir…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -233,7 +413,7 @@
       "source": "French Breaches",
       "date": "2026-12-24",
       "published": "2026-12-24T18:16:00+00:00",
-      "desc": "Le groupe Isautier victime d’une cyberattaque et d’un vol de données à La Réunion Le groupe Isautier, célèbre producteur réunionnais de rhum, confirme avoir été victime d’une cyberattaque le 18 décembre 2026. Plusieurs gigaoctets de données auraient été dérobés lors de l’intrusio…",
+      "desc": "Le groupe Isautier victime d’une cyberattaque et d’un vol de données à La Réunion Mise à jour du 25 décembre 2026 — La cyberattaque est revendiquée Le groupe de cybercriminels The Gentlemen revendique désormais la cyberattaque contre le groupe Isautier. Le producteur réunionnais…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -317,7 +497,7 @@
       "source": "French Breaches",
       "date": "2026-12-24",
       "published": "2026-12-24T16:36:00+00:00",
-      "desc": "Vous avez commandé un repas en ligne ? Un pirate revendique le vol de près de 1,6 million de commandes Près d'un million de fiches clients, 1,6 million de commandes et plus de 1 000 restaurants potentiellement concernés : un cybercriminel revendique le piratage de Clickeat, une s…",
+      "desc": "Vous avez commandé un repas en ligne ? Un pirate revendique le vol de près de 1,6 million de commandes Mise à jour du 25 décembre 2026 Clickeat confirme à FrenchBreaches qu’un accès non autorisé, réalisé à partir des identifiants volés d’un compte restaurateur, a permis d’accéder…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -521,7 +701,7 @@
       "source": "French Breaches",
       "date": "2026-12-24",
       "published": "2026-12-24T13:44:00+00:00",
-      "desc": "Immobilier : Kaliti piraté, les données des acheteurs de logements potentiellement compromises Le spécialiste français des logiciels de gestion immobilière Kaliti confirme avoir été victime d'une cyberattaque. Des identifiants, des mots de passe et des adresses e-mail d'acheteurs…",
+      "desc": "Immobilier : Kaliti piraté, les données des acheteurs de logements potentiellement compromises Mise à jour du 25 décembre 2026 à 18h32 Nexity confirme, dans une notification adressée à ses clients ce 25 décembre à 14h21, que des données ont été copiées chez Kaliti, notamment des…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -1571,18 +1751,6 @@
       "category": "fuite"
     },
     {
-      "id": "f3449fcf073e300b23ab",
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22",
-      "published": "2026-12-22T22:32:06+00:00",
-      "desc": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "b0c4a635303e22082d20",
       "title": "Piratage de la CCIJP : le hacker présumé aurait été trahi par une ancienne fuite de données",
       "url": "https://frenchbreaches.com/blog/piratage-ccijp-hacker-identite-presumee-enquete-osint-maroc",
@@ -1625,7 +1793,7 @@
       "source": "French Breaches",
       "date": "2026-12-22",
       "published": "2026-12-22T20:20:00+00:00",
-      "desc": "Groupe La Poste : plus de 203 000 enregistrements potentiellement exposés après le piratage revendiqué d'Isoskèle Mise à jour du 23 décembre 2026 — Un vol de données confirmé chez Isoskèle Le Département de la Seine-Saint-Denis confirme avoir été informé dès le 16 décembre 2026 d…",
+      "desc": "Groupe La Poste : plus de 203 000 enregistrements potentiellement exposés après le piratage revendiqué d'Isoskèle Mise à jour du 25 décembre 2026 à 18h32 Après le département de la Seine-Saint-Denis, l'aéroport Nice Côte d'Azur confirme être touché par le piratage d'Isoskèle. Des…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -1833,6 +2001,18 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
+    },
+    {
+      "id": "a24eb6037118d4af1142",
+      "title": "Renault : les plaques d’immatriculation et les données personnelles de clients exposées après un piratage",
+      "url": "https://frenchbreaches.com/blog/renault-cyberattaque-fuite-donnees-plaques-immatriculation",
+      "source": "French Breaches-blog",
+      "date": "2026-12-22",
+      "published": "2026-12-22T13:07:00+00:00",
+      "desc": "Renault Retail Group confirme une fuite de données via un prestataire. Identités, coordonnées et plaques d’immatriculation de clients sont exposées.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
     },
     {
       "id": "3adf7fe373ff30912f22",
@@ -2171,6 +2351,18 @@
       "category": "fuite"
     },
     {
+      "id": "f29a8e6da85678a390c0",
+      "title": "Maisons connectées : le géant Shelly, qui compte 3,4 millions d'utilisateurs, victime d'une cyberattaque",
+      "url": "https://frenchbreaches.com/blog/shelly-cyberattaque-fuite-donnees-maisons-connectees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-21",
+      "published": "2026-12-21T23:52:00+00:00",
+      "desc": "Shelly, spécialiste des objets connectés pour la maison, confirme une cyberattaque. Les utilisateurs français sont également susceptibles d'être concernés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
       "id": "0491282ce80774512afd",
       "title": "Les Frères Gourmands",
       "url": "https://frenchbreaches.com/alertes/freres-gourmands-piratage-fuite-donnees-clients-iban-mxxx4vvcdg5nov0xd57",
@@ -2195,52 +2387,16 @@
       "category": "fuite"
     },
     {
-      "id": "d49746a27b664a4e49c0",
-      "title": "L’Ordre de la Rose-Croix",
-      "url": "https://frenchbreaches.com/alertes/amorc-ordre-rose-croix-piratage-fuite-donnees-adherents-mxsdaduqmzf88gqfpy",
-      "source": "French Breaches",
+      "id": "f0f707b9a75a43c72604",
+      "title": "BreachForums : la justice américaine dévoile l'identité de deux pirates informatiques français",
+      "url": "https://frenchbreaches.com/blog/breachforums-piratage-deux-francais-inculpes-justice-americaine",
+      "source": "French Breaches-blog",
       "date": "2026-12-21",
-      "published": "2026-12-21T23:11:00+00:00",
-      "desc": "L'Ordre de la Rose-Croix visé par une fuite massive de données personnelles et de correspondances privées L'Ancien et Mystique Ordre de la Rose-Croix (AMORC), une organisation philosophique et initiatique implantée en France et à l'international, est visé par une revendication de…",
-      "type": "fuite",
-      "sev": "Haute",
-      "category": "fuite"
-    },
-    {
-      "id": "847cfb19b7181f30df91",
-      "title": "Le Point (via OPPER)",
-      "url": "https://frenchbreaches.com/alertes/le-point-cyberattaque-fuite-donnees-abonnes-opper-mxxu30if9ypvyn6co49",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T22:14:00+00:00",
-      "desc": "Cyberattaque dans la presse française : Le Point confirme à son tour le piratage d'OPPER La liste des médias français victimes de la cyberattaque visant OPPER continue de s'allonger. Après Charlie Hebdo, Pour la Science, L'Humanité, Alternatives Économiques et L'Express, l'hebdom…",
-      "type": "alerte",
+      "published": "2026-12-21T21:55:00+00:00",
+      "desc": "Deux Français de 23 et 27 ans sont poursuivis aux États-Unis pour des dizaines de piratages et la gestion du forum cybercriminel BreachForums.",
+      "type": "actualite",
       "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "45d43da82ff316b8e28a",
-      "title": "L'Express (via OPPER)",
-      "url": "https://frenchbreaches.com/alertes/lexpress-cyberattaque-fuite-donnees-abonnes-opper-mxxs87wwg2llu1hgog",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T21:21:00+00:00",
-      "desc": "Cyberattaque dans la presse française : les données personnelles des abonnés de L'Express potentiellement dérobées Après Charlie Hebdo, L'Humanité et Alternatives Économiques, c'est au tour de L'Express d'alerter ses abonnés après une cyberattaque visant un prestataire informatiq…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "52682a067224c2a1841e",
-      "title": "TADAAM",
-      "url": "https://frenchbreaches.com/alertes/tadaam-cyberattaque-fuite-donnees-clients-shopwedo-qls-belgique-mxxrqynxfrudvg0dr9f",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T21:09:00+00:00",
-      "desc": "Cyberattaque en Belgique : l’opérateur TADAAM alerte ses abonnés après une fuite de données L’opérateur belge TADAAM, qui commercialise des offres Internet et de télévision, informe ses clients d’une fuite de données personnelles consécutive à un incident de cybersécurité survenu…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
+      "category": "actualite"
     },
     {
       "id": "7bc89b36731512430023",
@@ -2311,18 +2467,6 @@
       "published": "2026-12-21T16:00:57+00:00",
       "desc": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des entreprises, tout en évitant que la protection de leurs systèmes ne devienne toujours plus coûteuse.",
       "type": "cve",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "9e288f8f2e5f9e9d2fb8",
-      "title": "Cyberattaque chez OPPER : 40 clients français concernés, onze titres de presse alertent leurs abonnés",
-      "url": "https://frenchbreaches.com/blog/opper-cyberattaque-fuite-donnees-abonnes-presse-francaise",
-      "source": "French Breaches-blog",
-      "date": "2026-12-21",
-      "published": "2026-12-21T15:53:00+00:00",
-      "desc": "OPPER confirme qu'une quarantaine de clients français sont touchés par une cyberattaque. Onze titres de presse ont alerté leurs abonnés après des risques de fuite de données.",
-      "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2435,18 +2579,6 @@
       "category": "actualite"
     },
     {
-      "id": "9c05b94a129f9e83e8be",
-      "title": "Carrefour Belgique",
-      "url": "https://frenchbreaches.com/alertes/carrefour-belgique-cyberattaque-fuite-donnees-carte-fidelite-mxx712i0e2rha76u9u",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T11:10:00+00:00",
-      "desc": "Cyberattaque chez Carrefour en Belgique : les détenteurs d'une carte de fidélité alertés Mise à jour du 21 décembre 2026 à 22 h 15 Carrefour Belgique confirme par e-mail à ses clients que certaines données personnelles associées au programme de fidélité Bonus Card ont été copiées…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "80382b4486d36a3ba725",
       "title": "Fuite de données chez Eurostar : les pirates savent peut-être tout de votre prochain voyage",
       "url": "https://www.01net.com/actualites/fuite-de-donnees-chez-eurostar-pirates-savent-peut-etre-tout-prochain-voyage.html",
@@ -2471,25 +2603,13 @@
       "category": "actualite"
     },
     {
-      "id": "fee09a2f4af422498557",
-      "title": "La CCIJP confirme un piratage massif : les identités, photographies et pseudonymes des journalistes français dérobés",
-      "url": "https://frenchbreaches.com/blog/ccijp-pres-de-139-000-numeros-de-carte-de-presse-exposes",
-      "source": "French Breaches-blog",
-      "date": "2026-12-21",
-      "published": "2026-12-21T10:34:00+00:00",
-      "desc": "La CCIJP confirme le piratage des données des journalistes français. FrenchBreaches révèle près de 139 000 numéros de carte de presse et plus de 80 ans d'historique administratif potentiellement exposés.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "3e90dd0a5f728e4881db",
       "title": "Commission de la carte d'identité des journalistes professionnels (CCIJP)",
       "url": "https://frenchbreaches.com/alertes/ccijp-piratage-carte-presse-fuite-donnees-journalistes-mxx3vbw8s4n1ardpstg",
       "source": "French Breaches",
       "date": "2026-12-21",
       "published": "2026-12-21T09:58:00+00:00",
-      "desc": "Piratage de la CCIJP : les identités, photographies et pseudonymes de milliers de journalistes dérobés, une enquête judiciaire ouverte Mise à jour du 23 décembre 2026 – Le Syndicat national des journalistes saisit également la justice Après Reporters sans frontières (RSF), le Syn…",
+      "desc": "Piratage de la CCIJP : les identités, photographies et pseudonymes de milliers de journalistes dérobés, une enquête judiciaire ouverte Mise à jour du 25 décembre 2026 à 18h32 La Commission de la carte de presse confirme que son système informatique restera à l'arrêt dans l'attent…",
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
@@ -2543,18 +2663,6 @@
       "category": "actualite"
     },
     {
-      "id": "f6b12f96f0c424df1ff0",
-      "title": "Fnac, Back Market, Salt : leur spécialiste des assurances visé par une fuite de 450 000 données",
-      "url": "https://frenchbreaches.com/blog/bolttech-piratage-fuite-donnees-fnac-back-market-salt",
-      "source": "French Breaches-blog",
-      "date": "2026-12-21",
-      "published": "2026-12-21T01:46:00+00:00",
-      "desc": "Le spécialiste des assurances Bolttech est visé par une revendication de fuite de 450 000 données. Fnac, Back Market et 14 autres enseignes sont citées.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "f432caf154da4852ea75",
       "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
@@ -2565,18 +2673,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "b502b98741412f0833b1",
-      "title": "Cyberattaque chez bpost : les données d’identité de 292 000 personnes et 100 000 coordonnées professionnelles dérobées",
-      "url": "https://frenchbreaches.com/blog/bpost-cyberattaque-fuite-donnees-29-millions-colis",
-      "source": "French Breaches-blog",
-      "date": "2026-12-20",
-      "published": "2026-12-20T18:23:00+00:00",
-      "desc": "bpost confirme le vol des données de carte d’identité de 292 000 citoyens et d’environ 100 000 coordonnées professionnelles après une cyberattaque.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "d4a1edeb57100c8f68eb",
@@ -2663,42 +2759,6 @@
       "category": "actualite"
     },
     {
-      "id": "712f9ddd456c9f3fb919",
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "source": "The Hacker News",
-      "date": "2026-12-19",
-      "published": "2026-12-19T06:49:06+00:00",
-      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "0841f86686a722e741f3",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "source": "The Hacker News",
-      "date": "2026-12-18",
-      "published": "2026-12-18T17:45:31+00:00",
-      "desc": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "6842dc17ec396b108aed",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "source": "The Hacker News",
-      "date": "2026-12-18",
-      "published": "2026-12-18T17:44:35+00:00",
-      "desc": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "af2294154cdbe1a22a8d",
       "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
@@ -2730,18 +2790,6 @@
       "date": "2026-12-18",
       "published": "2026-12-18T13:01:20+00:00",
       "desc": "Deux mois après les cyberattaques contre les systèmes de réfrigération de supermarchés français, l'ANSSI a repéré des installations qui pourraient encore être vulnérables. Les opérateurs Internet relaient l'alerte auprès de leurs abonnés concernés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "d6a5e561b2f94bb3f689",
-      "title": "Cyberattaque chez IKEA : plus de 1,65 million de clients concernés en Belgique et en Suisse",
-      "url": "https://frenchbreaches.com/blog/ikea-fuite-donnees-clients-yotpo",
-      "source": "French Breaches-blog",
-      "date": "2026-12-18",
-      "published": "2026-12-18T12:04:00+00:00",
-      "desc": "IKEA : plus de 1,65 million de clients concernés en Belgique et en Suisse après une cyberattaque chez un prestataire. La France reste à confirmer.",
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
@@ -3299,18 +3347,6 @@
       "category": "actualite"
     },
     {
-      "id": "58607269ead398cd49c0",
-      "title": "Noms, adresses, numéros de Sécu : une nouvelle fuite de données sensibles secoue la France, voici ce que l’on sait",
-      "url": "https://www.01net.com/actualites/noms-adresses-numeros-de-secu-une-nouvelle-fuite-de-donnees-sensibles-secoue-la-france-voici-ce-que-lon-sait.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-16",
-      "published": "2026-12-16T08:06:34+00:00",
-      "desc": "Cerballiance, un important réseau de laboratoires d’analyses médicales, a subi une cyberattaque. Des pirates ont pu mettre la main sur les données personnelles de certains patients en Île-de-France. Parmi les informations concernées, on trouve des numéros de Sécurité sociale, une donnée très sensible.",
-      "type": "fuite",
-      "sev": "Haute",
-      "category": "actualite"
-    },
-    {
       "id": "197977f476c3fd77a83a",
       "title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
@@ -3345,18 +3381,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "da72b002995cb97dc4b8",
-      "title": "Cyberattaque chez Yotpo : les données des clients de nombreuses boutiques en ligne dérobées",
-      "url": "https://frenchbreaches.com/blog/yotpo-cyberattaque-fuite-donnees-boutiques-en-ligne",
-      "source": "French Breaches-blog",
-      "date": "2026-12-15",
-      "published": "2026-12-15T13:02:00+00:00",
-      "desc": "Cyberattaque chez Yotpo : IKEA, Casio, Speedo, Crosscall et plus de 80 entreprises concernées par une fuite de données touchant des millions de clients.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "01960d9d113fa0fe8730",
@@ -4091,18 +4115,6 @@
       "category": "actualite"
     },
     {
-      "id": "035dc5e591468a4a81e9",
-      "title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
-      "source": "Actualités securite",
-      "date": "2026-12-07",
-      "published": "2026-12-07T08:00:00+00:00",
-      "desc": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les deux entreprises renforcent leurs protections et avancent au premier semestre 2027 leur migration vers la cryptographie post-quantique.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "b2386849d95cb0f7723b",
       "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
@@ -4113,18 +4125,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "9668cf21cc6d22c52422",
-      "title": "CominGaïa",
-      "url": "https://frenchbreaches.com/alertes/comingaia-cyberattaque-fuite-donnees-personnelles-mx0xpanhnbyuv3qc5c",
-      "source": "French Breaches",
-      "date": "2026-11-28",
-      "published": "2026-11-28T21:54:00+00:00",
-      "desc": "Le piratage de CominGaïa désormais revendiqué sur un forum cybercriminel Ce lundi 21 décembre 2026 à 22 h 48, un cybercriminel utilisant le pseudonyme « Chimera » a publié une annonce sur un forum, revendiquant la mise en vente d'une importante base de données attribuée à CominGa…",
-      "type": "fuite",
-      "sev": "Haute",
-      "category": "fuite"
     },
     {
       "id": "3189c3ea8b7eb6d36f71",
