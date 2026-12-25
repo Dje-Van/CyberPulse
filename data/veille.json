@@ -1,15 +1,87 @@
 {
-  "generated_at": "2026-12-24T22:23:22.690973+00:00",
+  "generated_at": "2026-12-25T04:00:39.393639+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
   "errors": [
     {
       "source": "CISA — Known Exploited Vulnerabilities",
-      "error": "404 Client Error: Not Found for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
+      "error": "503 Server Error: Service Unavailable for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
     }
   ],
   "items": [
+    {
+      "id": "1a5162d749e77b459b87",
+      "title": "Piratage d’Amendes.gouv.fr : l’ANSSI confirme la compromission, la piste du prestataire se précise",
+      "url": "https://frenchbreaches.com/blog/piratage-antai-confirmation-anssi-enquete-judiciaire",
+      "source": "French Breaches-blog",
+      "date": "2026-12-25",
+      "published": "2026-12-25T03:03:00+00:00",
+      "desc": "L’ANSSI confirme une compromission liée au paiement des amendes et le parquet de Paris ouvre une enquête judiciaire. Nos investigations sur les marchés publics nous mènent sur la piste du prestataire de télépaiement.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "69aa88f0c87453a65635",
+      "title": "Cyberattaque chez SUEZ : de nombreux services d'eau suspendus en France, voici les villes concernées",
+      "url": "https://frenchbreaches.com/blog/cyberattaque-suez-liste-villes-sites-eau-concernes",
+      "source": "French Breaches-blog",
+      "date": "2026-12-25",
+      "published": "2026-12-25T02:20:00+00:00",
+      "desc": "SUEZ, dont le service client dessert plus de 10 millions d'usagers, est victime d'une cyberattaque. FrenchBreaches a identifié au moins 24 portails suspendus en France et dévoile la liste des services d'eau concernés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "68ff714b4eee0a9553dd",
+      "title": "SUEZ",
+      "url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T02:01:00+00:00",
+      "desc": "Cyberattaque chez SUEZ : au moins 24 portails de services d'eau suspendus en France Le géant français de la gestion de l'eau SUEZ est victime d'une cyberattaque ayant entraîné la suspension de nombreux services numériques à travers la France. FrenchBreaches a identifié au moins 2…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "9f1a4a42b4ec89366234",
+      "title": "Regard Caméra (FIFFH / CitéCiné)",
+      "url": "https://frenchbreaches.com/alertes/regard-camera-fiffh-citecine-piratage-festivals-cinema-my2b3uqqgskdib1oo84",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T01:21:00+00:00",
+      "desc": "Deux festivals de cinéma français menacés après une revendication de piratage L'association Regard Caméra, organisatrice de deux festivals internationaux de cinéma en France, est visée par une revendication de cyberattaque. Un groupe de cybercriminels affirme détenir plus de 5 Gi…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "da696f3f55e8d3010730",
+      "title": "Ville de Lyon (via Flowbird)",
+      "url": "https://frenchbreaches.com/alertes/ville-lyon-cyberattaque-fuite-donnees-stationnement-my2a9qjkswalpefoafn",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T00:57:00+00:00",
+      "desc": "Après Versailles, les données personnelles des automobilistes lyonnais compromises La Ville de Lyon confirme un incident de cybersécurité chez son prestataire chargé du stationnement résidentiel. Des informations personnelles, comprenant notamment des données de localisation et d…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "3f8de4a81111703e8643",
+      "title": "DiviaMobilités (Keolis Dijon Multimodalité)",
+      "url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6",
+      "source": "French Breaches",
+      "date": "2026-12-24",
+      "published": "2026-12-24T23:48:00+00:00",
+      "desc": "Dijon : les données personnelles des automobilistes dérobées après une cyberattaque Après Versailles et Lyon, Dijon est à son tour concernée par une cyberattaque visant le secteur du stationnement. DiviaMobilités confirme le vol de données personnelles de ses usagers, comprenant…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "58f4d3493225aaf308f4",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -112,7 +184,7 @@
       "url": "https://frenchbreaches.com/blog/proximus-cyberattaque-incident-securite-belgique",
       "source": "French Breaches-blog",
       "date": "2026-12-24",
-      "published": "2026-12-24T16:48:59+00:00",
+      "published": "2026-12-24T16:48:00+00:00",
       "desc": "Proximus est visé par un incident de sécurité sur son site Internet. Le géant belge des télécommunications appelle ses clients à la vigilance.",
       "type": "alerte",
       "sev": "Faible",
@@ -228,13 +300,13 @@
     },
     {
       "id": "88cf8626f6cf8d755dad",
-      "title": "Piratage revendiqué de l'ANTAI : plus de 2,7 millions d'amendes et des données bancaires exposées",
+      "title": "Amendes.gouv.fr : cyberattaque confirmée, 2,7 millions d’amendes et des données bancaires exposées",
       "url": "https://frenchbreaches.com/blog/piratage-antai-amendes-gouv-fuite-donnees-bancaires",
       "source": "French Breaches-blog",
       "date": "2026-12-24",
       "published": "2026-12-24T14:37:00+00:00",
       "desc": "Un pirate affirme avoir dérobé 2,7 millions de contraventions françaises. Des historiques de paiement et des données bancaires partielles sont exposés.",
-      "type": "actualite",
+      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -245,8 +317,8 @@
       "source": "French Breaches",
       "date": "2026-12-24",
       "published": "2026-12-24T14:15:00+00:00",
-      "desc": "Plus de 2,7 millions d'amendes françaises divulguées : le site officiel de paiement des contraventions visé par des pirates Mise à jour 22h10 - 24/12/26 Le ministère de l’Intérieur confirme auprès de l’AFP la suspension temporaire du site amendes.gouv.fr par mesure de précaution.…",
-      "type": "fuite",
+      "desc": "Plus de 2,7 millions d'amendes françaises divulguées : le site officiel de paiement des contraventions visé par des pirates Mise à jour – 25/12/2026 Le parquet de Paris confirme auprès du Monde que l'ANSSI a confirmé la compromission. Une enquête préliminaire a été ouverte le 24…",
+      "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
     },
@@ -1565,8 +1637,8 @@
       "source": "French Breaches",
       "date": "2026-12-22",
       "published": "2026-12-22T14:42:00+00:00",
-      "desc": "Piratage de Cegid : des comptes bancaires ciblés et près de 22 000 clients de Qonto privés de certains services Le géant français des logiciels de gestion Cegid confirme avoir été victime d'un incident de cybersécurité touchant ses plateformes CRB et CSB, utilisées pour fournir d…",
-      "type": "alerte",
+      "desc": "Piratage de Cegid : des comptes bancaires ciblés et près de 22 000 clients de Qonto privés de certains services Mise à jour du 25 décembre 2026 Dans une nouvelle communication adressée à ses clients le 24 décembre et obtenue par FrenchBreaches, Thémis Banque indique que ses servi…",
+      "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
     },
@@ -2003,18 +2075,6 @@
       "category": "fuite"
     },
     {
-      "id": "f29a8e6da85678a390c0",
-      "title": "Maisons connectées : le géant Shelly, qui compte 3,4 millions d'utilisateurs, victime d'une cyberattaque",
-      "url": "https://frenchbreaches.com/blog/shelly-cyberattaque-fuite-donnees-maisons-connectees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-21",
-      "published": "2026-12-21T23:52:00+00:00",
-      "desc": "Shelly, spécialiste des objets connectés pour la maison, confirme une cyberattaque. Les utilisateurs français sont également susceptibles d'être concernés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "0491282ce80774512afd",
       "title": "Les Frères Gourmands",
       "url": "https://frenchbreaches.com/alertes/freres-gourmands-piratage-fuite-donnees-clients-iban-mxxx4vvcdg5nov0xd57",
@@ -2107,54 +2167,6 @@
       "published": "2026-12-21T19:43:00+00:00",
       "desc": "Des audits confidentiels et des données personnelles potentiellement dérobés chez Julhiet Sterwen Le cabinet de conseil français Julhiet Sterwen est visé par une revendication de cyberattaque ce lundi 21 décembre 2026. Un groupe de cybercriminels affirme détenir 8 745 fichiers co…",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "36696f25afdd0a96237c",
-      "title": "Sanatorium Kilchberg",
-      "url": "https://frenchbreaches.com/alertes/sanatorium-kilchberg-14-542-fichiers-medicaux-revendiques-mxxoms6yt6euhrydkzs",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T19:42:00+00:00",
-      "desc": "Des documents cliniques sensibles potentiellement dérobés dans une clinique psychiatrique suisse Le Sanatorium Kilchberg, établissement suisse spécialisé en psychiatrie et en psychothérapie, est visé par une revendication de cyberattaque ce lundi 21 décembre 2026. Un groupe de cy…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "b8b42706ce714bf57965",
-      "title": "VML",
-      "url": "https://frenchbreaches.com/alertes/vml-cyberattaque-fuite-donnees-agence-publicite-mxxol3o4ifskf4a0tar",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T19:39:00+00:00",
-      "desc": "Des contrats clients et des mots de passe potentiellement exposés chez VML VML, l'une des plus importantes agences mondiales de publicité et de marketing, est visée par une revendication de cyberattaque ce lundi 21 décembre 2026. Un groupe de cybercriminels affirme détenir 10 338…",
-      "type": "alerte",
-      "sev": "Haute",
-      "category": "fuite"
-    },
-    {
-      "id": "718d78923db280b40b9f",
-      "title": "Fincons Group",
-      "url": "https://frenchbreaches.com/alertes/fincons-group-cyberattaque-fuite-donnees-clients-mxxoif5f6ihsnwzylc8",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T19:37:00+00:00",
-      "desc": "Des données de clients et du code source potentiellement dérobés chez Fincons Group Le groupe international de services informatiques Fincons Group, implanté notamment en France, en Belgique et en Suisse, est visé par une revendication de cyberattaque ce lundi 21 décembre 2026. U…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "43aa0f3e33aef2b53a39",
-      "title": "Mouvement Européen France",
-      "url": "https://frenchbreaches.com/alertes/mouvement-europeen-france-piratage-fuite-donnees-adherents-mxxnp1z5qys8lw734p",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T19:12:00+00:00",
-      "desc": "Piratage du Mouvement Européen – France : les données privées de milliers d'adhérents potentiellement dérobées Le Mouvement Européen – France, l'une des principales associations pro-européennes du pays, est visé par une revendication de piratage ce lundi 21 décembre 2026. FrenchB…",
-      "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
     },
@@ -4051,18 +4063,6 @@
       "published": "2026-12-08T09:43:14+00:00",
       "desc": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le développement de la filière française.",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "69351117f11cffbf6453",
-      "title": "Cyberattaque : après Nantes, Lyon, Lorient et Rennes, le PSG alerte ses supporters",
-      "url": "https://frenchbreaches.com/blog/bfan-sports-cyberattaque-fuite-donnees-clubs-sportifs",
-      "source": "French Breaches-blog",
-      "date": "2026-12-07",
-      "published": "2026-12-07T16:18:00+00:00",
-      "desc": "Cinq clubs français ont alerté leurs supporters d'une possible fuite de données personnelles. Les investigations de FrenchBreaches convergent vers un prestataire commun : bFAN Sports.",
-      "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
     },
