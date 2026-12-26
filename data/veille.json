@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:20:48.084060+00:00",
+  "generated_at": "2026-12-26T03:59:12.282173+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,90 @@
     }
   ],
   "items": [
+    {
+      "id": "0ce35b2a45d120f9a5f8",
+      "title": "ATOL",
+      "url": "https://frenchbreaches.com/alertes/atol-piratage-fuite-donnees-sante-clients-decembre-2026-my3ubgys4ibxr66ncqp",
+      "source": "French Breaches",
+      "date": "2026-12-26",
+      "published": "2026-12-26T03:04:00+00:00",
+      "desc": "Atol de nouveau visé par une revendication de piratage : près de 7 000 fiches clients divulguées Sept mois après un premier incident de sécurité confirmé par Atol, une nouvelle base de données attribuée à l'enseigne française d'optique a été publiée sur un forum cybercriminel. L'…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "b0be1d50f9f9785fd712",
+      "title": "Fuite de données : 41 000 échanges d’un grand cabinet d’avocats présent à Paris et Bruxelles",
+      "url": "https://frenchbreaches.com/blog/morgan-lewis-piratage-cyberattaque-fuite-donnees-avocats",
+      "source": "French Breaches-blog",
+      "date": "2026-12-26",
+      "published": "2026-12-26T00:12:00+00:00",
+      "desc": "Le cabinet d’avocats Morgan Lewis, présent à Paris et Bruxelles, est visé par une fuite présumée : 22 809 comptes, 41 090 échanges et 30 028 fichiers.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b0c7e8910fd90ce73ade",
+      "title": "La Ciotat",
+      "url": "https://frenchbreaches.com/alertes/la-ciotat-cyberattaque-piratage-fuite-donnees-cartes-identit-my3mw8tzjkl4m7mg4g",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T23:39:00+00:00",
+      "desc": "Cyberattaque à La Ciotat : 11 Go revendiqués, des milliers de références de documents d'identité recensées La ville de La Ciotat, dans les Bouches-du-Rhône, fait l'objet d'une revendication de cyberattaque depuis le 25 décembre 2026. Alors que le site officiel de la municipalité…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "3e524914561e9bb5f942",
+      "title": "Le constructeur du premier téléphérique d’Île-de-France victime d’un vol de données",
+      "url": "https://frenchbreaches.com/blog/doppelmayr-piratage-constructeur-telepherique-ile-de-france",
+      "source": "French Breaches-blog",
+      "date": "2026-12-25",
+      "published": "2026-12-25T23:21:00+00:00",
+      "desc": "Doppelmayr, constructeur du téléphérique Câble C1 en Île-de-France, confirme un vol de données personnelles à la suite d’une cyberattaque.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b11946da8736ad0cb951",
+      "title": "Crédit Agricole : sa filiale Credibom victime d'une cyberattaque",
+      "url": "https://frenchbreaches.com/blog/credibom-credit-agricole-cyberattaque-fuite-donnees-clients",
+      "source": "French Breaches-blog",
+      "date": "2026-12-25",
+      "published": "2026-12-25T22:47:00+00:00",
+      "desc": "Credibom, filiale portugaise du Crédit Agricole, confirme une cyberattaque chez un prestataire ayant exposé des données personnelles de ses clients.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b1b86a7fbec937cba901",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25",
+      "published": "2026-12-25T22:10:54+00:00",
+      "desc": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "type": "phishing",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "4a14554491e601625aeb",
+      "title": "GR Pneus",
+      "url": "https://frenchbreaches.com/alertes/gr-pneus-cyberattaque-fuite-donnees-clients-paypal-my3m7dsmqtm7c24v9ok",
+      "source": "French Breaches",
+      "date": "2026-12-25",
+      "published": "2026-12-25T22:10:00+00:00",
+      "desc": "Piratage : les données de près de 2 000 clients du vendeur français GR Pneus menacées GR Pneus, un site français spécialisé dans la vente de pneumatiques, fait l'objet d'une revendication de cyberattaque. Un pirate informatique affirme détenir les données de 1 919 clients, des hi…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "f8328008027292c5f645",
       "title": "Cartes bancaires : le géant européen des paiements Nexi confirme un vol de données",
@@ -329,7 +413,7 @@
       "source": "French Breaches",
       "date": "2026-12-25",
       "published": "2026-12-25T02:01:00+00:00",
-      "desc": "Cyberattaque chez SUEZ : au moins 24 portails de services d'eau suspendus en France Mise à jour du 25 décembre 2026 à 18h32 FrenchBreaches a identifié deux nouveaux portails suspendus après la cyberattaque de SUEZ : MarnEauVal et Tout sur mon eau Pro, portant le bilan à au moins…",
+      "desc": "Cyberattaque SUEZ : 27 sites d'eau indisponibles et 77 nouvelles communes identifiées La cyberattaque visant le géant français de la gestion de l'eau SUEZ continue de perturber de nombreux services en France. Au 26 décembre 2026, FrenchBreaches recense 27 sites internet indisponi…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -2003,18 +2087,6 @@
       "category": "fuite"
     },
     {
-      "id": "a24eb6037118d4af1142",
-      "title": "Renault : les plaques d’immatriculation et les données personnelles de clients exposées après un piratage",
-      "url": "https://frenchbreaches.com/blog/renault-cyberattaque-fuite-donnees-plaques-immatriculation",
-      "source": "French Breaches-blog",
-      "date": "2026-12-22",
-      "published": "2026-12-22T13:07:00+00:00",
-      "desc": "Renault Retail Group confirme une fuite de données via un prestataire. Identités, coordonnées et plaques d’immatriculation de clients sont exposées.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "3adf7fe373ff30912f22",
       "title": "Mettez vite à jour votre iPhone : Apple corrige une faille exploitée dans une attaque « extrêmement sophistiquée »",
       "url": "https://www.01net.com/actualites/mettez-vite-jour-iphone-apple-corrige-faille-exploitee-attaque-extremement-sophistiquee.html",
@@ -2337,66 +2409,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "5871ea7b84c9516f34ec",
-      "title": "Loge Pythagore",
-      "url": "https://frenchbreaches.com/alertes/loge-pythagore-suisse-piratage-fuite-donnees-francs-macons-mxxxpp7ctv401vz8ik",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T23:58:00+00:00",
-      "desc": "Des correspondances privées et des candidatures de francs-maçons potentiellement compromises en Suisse La loge maçonnique Pythagore, située à Aubonne, dans le canton de Vaud, est visée par une revendication de piratage publiée le 21 décembre 2026. Un cybercriminel affirme avoir d…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "f29a8e6da85678a390c0",
-      "title": "Maisons connectées : le géant Shelly, qui compte 3,4 millions d'utilisateurs, victime d'une cyberattaque",
-      "url": "https://frenchbreaches.com/blog/shelly-cyberattaque-fuite-donnees-maisons-connectees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-21",
-      "published": "2026-12-21T23:52:00+00:00",
-      "desc": "Shelly, spécialiste des objets connectés pour la maison, confirme une cyberattaque. Les utilisateurs français sont également susceptibles d'être concernés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "0491282ce80774512afd",
-      "title": "Les Frères Gourmands",
-      "url": "https://frenchbreaches.com/alertes/freres-gourmands-piratage-fuite-donnees-clients-iban-mxxx4vvcdg5nov0xd57",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T23:36:00+00:00",
-      "desc": "Des milliers de restaurants et de bars potentiellement concernés par le piratage de Frères Gourmands Le distributeur français de boissons Les Frères Gourmands est visé par une revendication de piratage publiée le 21 décembre 2026. Près de 10 000 fiches clients contenant des coord…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "c4aa5ebcf6968378d802",
-      "title": "Nirio - FDJ United (via Xpollens)",
-      "url": "https://frenchbreaches.com/alertes/nirio-fdj-cyberattaque-fuite-donnees-bancaires-clients-xpollens-mxxvnn2vdl4drupp0ys",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T23:28:00+00:00",
-      "desc": "Après Bitstack, Nirio, le compte de paiement du groupe FDJ United, confirme une fuite de données via XPollens Nirio, le service de paiement du groupe FDJ United, confirme avoir été concerné par un incident de cybersécurité visant son prestataire XPollens, une filiale du groupe ba…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "f0f707b9a75a43c72604",
-      "title": "BreachForums : la justice américaine dévoile l'identité de deux pirates informatiques français",
-      "url": "https://frenchbreaches.com/blog/breachforums-piratage-deux-francais-inculpes-justice-americaine",
-      "source": "French Breaches-blog",
-      "date": "2026-12-21",
-      "published": "2026-12-21T21:55:00+00:00",
-      "desc": "Deux Français de 23 et 27 ans sont poursuivis aux États-Unis pour des dizaines de piratages et la gestion du forum cybercriminel BreachForums.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "7bc89b36731512430023",
@@ -2744,18 +2756,6 @@
       "desc": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
       "type": "actualite",
       "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "492f9b46b46e28d3ce7d",
-      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "source": "The Hacker News",
-      "date": "2026-12-19",
-      "published": "2026-12-19T06:57:04+00:00",
-      "desc": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
-      "type": "actualite",
-      "sev": "Faible",
       "category": "actualite"
     },
     {
