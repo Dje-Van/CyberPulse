@@ -1,15 +1,51 @@
 {
-  "generated_at": "2026-12-27T03:41:39.197114+00:00",
+  "generated_at": "2026-12-27T12:26:25.392039+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
   "errors": [
     {
       "source": "CISA — Known Exploited Vulnerabilities",
-      "error": "404 Client Error: Not Found for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
+      "error": "503 Server Error: Service Unavailable for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
     }
   ],
   "items": [
+    {
+      "id": "585fe51f4d4a934a4f28",
+      "title": "Cyberattaque chez Mistral AI : le géant français de l’intelligence artificielle alerte ses utilisateurs",
+      "url": "https://frenchbreaches.com/blog/mistral-ai-cyberattaque-piratage-vibe-fuite-donnees-utilisateurs",
+      "source": "French Breaches-blog",
+      "date": "2026-12-27",
+      "published": "2026-12-27T12:10:52+00:00",
+      "desc": "Mistral AI informe des utilisateurs d’une intrusion dans son assistant Vibe. Code source, fichiers et historiques de conversations potentiellement exposés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "7b19c93be05aa9ea6db1",
+      "title": "Cyberattaques : les 7 tendances qui risquent de faire de 2027 un cauchemar",
+      "url": "https://www.01net.com/actualites/cyberattaques-les-7-tendances-qui-risquent-de-faire-de-2027-un-cauchemar.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-27",
+      "published": "2026-12-27T11:01:57+00:00",
+      "desc": "L'année à venir s'annonce pleine de défis pour le monde de la cybersécurité. Les experts interrogés par 01net dessinent une année 2027 sous tension, qui sera marquée par l'IA, les arnaques personnalisées et des attaques à répétition sur nos smartphones.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "67747eae3eea450b04c0",
+      "title": "Éducation nationale : plusieurs académies en panne, une faille de sécurité confirmée",
+      "url": "https://frenchbreaches.com/blog/education-nationale-panne-academies-messagerie-arena-colibris",
+      "source": "French Breaches-blog",
+      "date": "2026-12-27",
+      "published": "2026-12-27T08:44:00+00:00",
+      "desc": "Messageries, dossiers scolaires, démarches administratives : plusieurs académies françaises sont perturbées, tandis qu'une faille de sécurité entraîne la suspension d'un service dédié aux élèves à besoins éducatifs particuliers.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "251ac5dd4d8269884135",
       "title": "Le célèbre site de téléchargement EZTV piraté : les séries remplacées par des logiciels malveillants",
@@ -1511,18 +1547,6 @@
       "category": "fuite"
     },
     {
-      "id": "85f4841fd958e3a34224",
-      "title": "Piratage d’Almerys : 12,5 millions de numéros de Sécurité sociale désormais en accès libre sur le dark web",
-      "url": "https://frenchbreaches.com/blog/almerys-piratage-12-millions-numeros-securite-sociale-dark-web",
-      "source": "French Breaches-blog",
-      "date": "2026-12-24",
-      "published": "2026-12-24T02:13:00+00:00",
-      "desc": "Sept mois après le piratage d’Almerys, plus de 32 millions de données, dont 12,5 millions de numéros de Sécurité sociale distincts, refont surface gratuitement sur le dark web.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "a6df76632ee6ac9900dc",
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
@@ -1545,18 +1569,6 @@
       "type": "cve",
       "sev": "Haute",
       "category": "alerte"
-    },
-    {
-      "id": "53bd1f4d3b9e484e234e",
-      "title": "Cyberattaque chez USPS : les données des clients et des employés potentiellement dérobées",
-      "url": "https://frenchbreaches.com/blog/usps-cyberattaque-fuite-donnees-service-postal-americain",
-      "source": "French Breaches-blog",
-      "date": "2026-12-23",
-      "published": "2026-12-23T22:12:00+00:00",
-      "desc": "USPS confirme une cyberattaque. Des données clients, des informations financières et 5 700 mots de passe en clair auraient été dérobés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "8d6fb431b6771e507464",
@@ -3307,18 +3319,6 @@
       "published": "2026-12-16T11:00:21+00:00",
       "desc": "FLOA, une société de crédit appartenant au groupe BNP Paribas, a informé certains de ses clients d’une fuite de données. Des noms, des prénoms et des coordonnées bancaires ont été extraits par les attaquants à la suite de l'intrusion. La société précise bien qu'il ne s'agit pas d'une cyberattaque.",
       "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "9367b251dc483a0d70d2",
-      "title": "Cyberattaque chez Cdiscount : des mots de passe ont été interceptés par des pirates",
-      "url": "https://www.01net.com/actualites/cyberattaque-chez-cdiscount-des-mots-de-passe-ont-ete-interceptes-par-des-pirates.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-16",
-      "published": "2026-12-16T09:01:11+00:00",
-      "desc": "Cdiscount alerte certains de ses clients d'une cyberattaque. Une montagne de données a été interceptée par des attaquants. L'enseigne française a promptement réinitialisé les mots de passe de tous les comptes concernés.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
