@@ -1,15 +1,327 @@
 {
-  "generated_at": "2026-12-28T04:03:51.960225+00:00",
+  "generated_at": "2026-12-28T15:15:16.680962+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
   "errors": [
     {
       "source": "CISA — Known Exploited Vulnerabilities",
-      "error": "404 Client Error: Not Found for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
+      "error": "503 Server Error: Service Unavailable for url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.xml"
     }
   ],
   "items": [
+    {
+      "id": "fe7e6ca207ad3d28d23d",
+      "title": "Des applications de rencontre victimes de fuites de données : plus de 2 millions de fichiers accessibles à tous",
+      "url": "https://www.01net.com/actualites/des-applications-de-rencontre-victimes-de-fuites-de-donnees-plus-de-2-millions-de-fichiers-accessibles-a-tous.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-28",
+      "published": "2026-12-28T15:07:14+00:00",
+      "desc": "Une base de données contenant plus de 2,2 millions de fichiers issus de plusieurs sites de rencontre a été découverte en libre accès sur Internet. Parmi ces données figuraient des photos de personnes avec leur document d’identité, exposant les utilisateurs à des risques de phishing, d’usurpation d’identité, de chantage et de deepfakes.",
+      "type": "phishing",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "6c4619ac08e0eab0eb19",
+      "title": "Leaked.cx : le célèbre forum de musiques piratées ferme définitivement après une cyberattaque",
+      "url": "https://frenchbreaches.com/blog/leaked-cx-fermeture-definitive-cyberattaque-fuite-donnees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-28",
+      "published": "2026-12-28T14:56:00+00:00",
+      "desc": "Le célèbre forum de musiques inédites Leaked.cx annonce sa fermeture définitive après le vol de sa base de données. Plus de 325 000 comptes seraient concernés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "8acc890e49f2f1721bd7",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source": "BleepingComputer",
+      "date": "2026-12-28",
+      "published": "2026-12-28T14:39:18+00:00",
+      "desc": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "e136ae9dcbd00a611716",
+      "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+      "source": "Actualités securite",
+      "date": "2026-12-28",
+      "published": "2026-12-28T14:32:02+00:00",
+      "desc": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du renseignement sur les menaces et par des chercheurs d'Anthropic. En attendant les correctifs du 29 décembre, il recommande de bloquer tout accès aux serveurs depuis Internet.",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "cae022694bfda85a3b39",
+      "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+      "source": "Actualités securite",
+      "date": "2026-12-28",
+      "published": "2026-12-28T14:27:14+00:00",
+      "desc": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "91c4074c15a2026a0307",
+      "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+      "source": "Actualités securite",
+      "date": "2026-12-28",
+      "published": "2026-12-28T14:12:00+00:00",
+      "desc": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à l'interconnexion des SI. En Suisse, la Vaudoise Assurances confirme le recours à des agents IA pour exfiltrer des données.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "d23453ba4b8f483aa03b",
+      "title": "Strava : un garde du corps de Vladimir Poutine trahit les déplacements secrets du président russe",
+      "url": "https://frenchbreaches.com/blog/strava-vladimir-poutine-garde-du-corps-deplacements-secrets",
+      "source": "French Breaches-blog",
+      "date": "2026-12-28",
+      "published": "2026-12-28T14:00:00+00:00",
+      "desc": "Les activités sportives d'un garde du corps de Vladimir Poutine sur Strava dévoilent des informations sensibles sur les déplacements du président russe.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "5fc94e686c6921e8e718",
+      "title": "Vague d’arnaques pendant les fêtes : attention à ces messages malveillants sur WhatsApp et Messenger",
+      "url": "https://www.01net.com/actualites/vague-darnaques-pendant-les-fetes-attention-a-ces-messages-malveillants-sur-whatsapp-et-messenger.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-28",
+      "published": "2026-12-28T13:48:11+00:00",
+      "desc": "Des pirates prennent le contrôle de comptes WhatsApp et Messenger pour piéger l’entourage de leurs victimes. Ils cherchent notamment à récupérer des codes de vérification ou à obtenir directement des virements bancaires en prétextant une situation d’urgence.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "a10e6d78103dae6e5562",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "source": "BleepingComputer",
+      "date": "2026-12-28",
+      "published": "2026-12-28T13:28:56+00:00",
+      "desc": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "376039a1af588b137313",
+      "title": "Le Temps",
+      "url": "https://frenchbreaches.com/alertes/le-temps-cyberattaque-fuite-donnees-abonnes-my7baq9can7bhthwrf",
+      "source": "French Breaches",
+      "date": "2026-12-28",
+      "published": "2026-12-28T13:25:00+00:00",
+      "desc": "Le quotidien suisse Le Temps victime d'une cyberattaque : les données de ses lecteurs dérobées Le célèbre quotidien suisse Le Temps confirme avoir été victime d'une cyberattaque ayant entraîné le vol de données personnelles d'utilisateurs de ses services numériques. Les autorités…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "265b5bf7dd4675a7e897",
+      "title": "Hôtel Pashmina – Le Refuge (via Experience CRM)",
+      "url": "https://frenchbreaches.com/alertes/hotel-pashmina-val-thorens-cyberattaque-fuite-donnees-my79z5itsft7smuh4eo",
+      "source": "French Breaches",
+      "date": "2026-12-28",
+      "published": "2026-12-28T12:49:00+00:00",
+      "desc": "Val Thorens : les réservations des clients d'un hôtel cinq étoiles potentiellement compromises L'Hôtel Pashmina – Le Refuge, établissement cinq étoiles situé dans la station de ski de Val Thorens, informe ses clients d'une fuite de données personnelles après un incident informati…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "f425bff06249b210d29d",
+      "title": "Grand Hôtel Abbatiale Bénodet (via Experience CRM)",
+      "url": "https://frenchbreaches.com/alertes/grand-hotel-abbatiale-benodet-cyberattaque-fuite-donnees-my79y4coevs9se9hz1k",
+      "source": "French Breaches",
+      "date": "2026-12-28",
+      "published": "2026-12-28T12:48:00+00:00",
+      "desc": "Bénodet : une fuite de données concerne les clients du Grand Hôtel Abbatiale Le Grand Hôtel Abbatiale, établissement historique situé sur le port de plaisance de Bénodet dans le Finistère, informe ses clients d'une fuite de données personnelles survenue chez un prestataire inform…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "669807293868a64a6140",
+      "title": "Hôtel Littéraire Gustave Flaubert (via Experience CRM)",
+      "url": "https://frenchbreaches.com/alertes/hotel-litteraire-gustave-flaubert-rouen-fuite-donnees-my79wyqo7ih43yzkgyk",
+      "source": "French Breaches",
+      "date": "2026-12-28",
+      "published": "2026-12-28T12:47:00+00:00",
+      "desc": "Rouen : les données de réservation des clients de l'Hôtel Littéraire Gustave Flaubert compromises L'Hôtel Littéraire Gustave Flaubert, situé dans le centre historique de Rouen, alerte ses clients après une fuite de données personnelles survenue chez l'un de ses prestataires infor…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "4ecc0eb9c46d964d05ed",
+      "title": "La Déferlante (via OPPER)",
+      "url": "https://frenchbreaches.com/alertes/la-deferlante-cyberattaque-fuite-donnees-abonnes-my79vpxaonqrd7ur1i",
+      "source": "French Breaches",
+      "date": "2026-12-28",
+      "published": "2026-12-28T12:44:00+00:00",
+      "desc": "Cyberattaque : La Déferlante confirme le vol des données de ses abonnés Identités, adresses personnelles, numéros de téléphone et informations partielles de cartes bancaires : la revue féministe La Déferlante informe ses lecteurs d'une fuite de données consécutive à une cyberatta…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "4fa1e72fafb7902b559a",
+      "title": "L'Union Sportive de Sartrouville (via MonClub)",
+      "url": "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6",
+      "source": "French Breaches",
+      "date": "2026-12-28",
+      "published": "2026-12-28T12:37:00+00:00",
+      "desc": "Sartrouville : les données personnelles des adhérents d'un club de gymnastique dérobées Noms, prénoms, dates de naissance et coordonnées personnelles : l'Union Sportive de Sartrouville, dans les Yvelines, confirme une fuite de données concernant ses adhérents après le piratage de…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "017f14f3972ee8ebbda9",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "source": "BleepingComputer",
+      "date": "2026-12-28",
+      "published": "2026-12-28T12:23:41+00:00",
+      "desc": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "97496a91cf9bcace5764",
+      "title": "Mistral victime d’une cyberattaque : quelles mesures doivent prendre les utilisateurs ?",
+      "url": "https://www.01net.com/actualites/mistral-victime-dune-cyberattaque-quelles-mesures-doivent-prendre-les-utilisateurs.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-28",
+      "published": "2026-12-28T12:05:42+00:00",
+      "desc": "Mistral a annoncé avoir détecté une intrusion dans certains de ses espaces de travail. Si la situation est pour l'instant assez nébuleuse, les personnes concernées sont invitées à prendre des mesures de protection au plus vite.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "f3664b2f72d41fb59549",
+      "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+      "source": "Actualités securite",
+      "date": "2026-12-28",
+      "published": "2026-12-28T10:33:47+00:00",
+      "desc": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus avancés dédiés à l'intelligence artificielle.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "06a879bfa68c783930c1",
+      "title": "Meta contraint de suspendre la vente de ses lunettes connectées aux Pays-Bas",
+      "url": "https://www.01net.com/actualites/meta-contraint-de-suspendre-la-vente-de-ses-lunettes-connectees-aux-pays-bas.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-28",
+      "published": "2026-12-28T10:32:45+00:00",
+      "desc": "La commercialisation des lunettes connectées de Meta est suspendue aux Pays-Bas sur décision de justice pour protéger la vie privée. Une nouvelle affaire qui vient raviver les inquiétudes autour de ces appareils.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b1cc54180a474b16c4f1",
+      "title": "Depuis quatre jours, vous ne pouvez plus payer vos amendes en ligne : le site Antai a peut-être été piraté",
+      "url": "https://www.01net.com/actualites/depuis-quatre-jours-vous-ne-pouvez-plus-payer-vos-amendes-en-ligne-le-site-antai-a-peut-etre-ete-pirate.html",
+      "source": "Cybersécurité : Actualités, analyses et tendances",
+      "date": "2026-12-28",
+      "published": "2026-12-28T09:32:36+00:00",
+      "desc": "Depuis le 24 décembre, le paiement en ligne des contraventions sur le site de l'Antai a été suspendu « à titre conservatoire ». L'Agence soupçonne d'avoir été victime d'une cyberattaque.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "f2560e479b285aef6588",
+      "title": "Un dossier vital disparaît : le meilleur logiciel de sauvegarde de données vous sort-il vraiment d’affaire ?",
+      "url": "https://www.cyber-securite.fr/un-dossier-vital-disparait-le-meilleur-logiciel-de-sauvegarde-de-donnees-vous-sort-il-vraiment-daffaire/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-28",
+      "published": "2026-12-28T07:25:20+00:00",
+      "desc": "Chaque entreprise protège ses fichiers de travail avec le meilleur logiciel de sauvegarde de données. ... Lire plus L’article Un dossier vital disparaît : le meilleur logiciel de sauvegarde de données vous sort-il vraiment d’affaire ? est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "eceb6189d3055c9b1c99",
+      "title": "4 leurres informatiques gratuits pour protéger vos fichiers sensibles",
+      "url": "https://www.cyber-securite.fr/4-leurres-informatiques-gratuits-pour-proteger-vos-fichiers-sensibles/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-28",
+      "published": "2026-12-28T06:32:03+00:00",
+      "desc": "Un leurre informatique ne verrouille pas un document : il signale qu’une personne ou un ... Lire plus L’article 4 leurres informatiques gratuits pour protéger vos fichiers sensibles est apparu en premier sur cyber-securite.fr .",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "fe5e5d7699d51489a637",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28",
+      "published": "2026-12-28T05:46:55+00:00",
+      "desc": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+      "type": "actualite",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "c9236509423e6aa4a46e",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28",
+      "published": "2026-12-28T04:34:56+00:00",
+      "desc": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "7554ecbe47e372d1516c",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28",
+      "published": "2026-12-28T04:16:20+00:00",
+      "desc": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+      "type": "cve",
+      "sev": "Critique",
+      "category": "actualite"
+    },
+    {
+      "id": "6b6899539012a11970f6",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28",
+      "published": "2026-12-28T03:49:24+00:00",
+      "desc": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "a7016433e97b5adcb89b",
       "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
@@ -89,7 +401,7 @@
       "source": "French Breaches",
       "date": "2026-12-27",
       "published": "2026-12-27T23:20:00+00:00",
-      "desc": "Cyberattaque en Belgique : la Fédération Wallonie-Bruxelles frappée par un incident majeur de cybersécurité Plusieurs services informatiques de la Fédération Wallonie-Bruxelles sont perturbés ou indisponibles à la suite d'un incident majeur de cybersécurité détecté ce dimanche 27…",
+      "desc": "Cyberattaque en Belgique : la Fédération Wallonie-Bruxelles frappée par un incident majeur de cybersécurité Mise à jour du 28 décembre 2026 à 10 h 55 Détecté le 27 décembre, l'incident de cybersécurité continue de perturber plusieurs services publics et éducatifs de la Fédération…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -283,6 +595,18 @@
       "published": "2026-12-27T15:15:38+00:00",
       "desc": "Le géant des télécommunications Vodafone confirme avoir subi une cyberattaque le 22 décembre 2026. Les coordonnées personnelles et bancaires de près de 25 000 clients britanniques pourraient avoir été compromises.",
       "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "2321887606b88ed0b127",
+      "title": "Cyberattaque contre la CCIJP : un suspect arrêté après la fuite de données de journalistes",
+      "url": "https://www.cyber-securite.fr/cyberattaque-contre-la-ccijp-un-suspect-arrete-apres-la-fuite-de-donnees-de-journalistes/",
+      "source": "CYBER-SECURITE.FR",
+      "date": "2026-12-27",
+      "published": "2026-12-27T13:03:00+00:00",
+      "desc": "La cyberattaque vise la CCIJP, et non la Commission européenne. Pourtant, l’affaire dépasse le seul ... Lire plus L’article Cyberattaque contre la CCIJP : un suspect arrêté après la fuite de données de journalistes est apparu en premier sur cyber-securite.fr .",
+      "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -839,18 +1163,6 @@
       "category": "fuite"
     },
     {
-      "id": "f8328008027292c5f645",
-      "title": "Cartes bancaires : le géant européen des paiements Nexi confirme un vol de données",
-      "url": "https://frenchbreaches.com/blog/nexi-cyberattaque-piratage-cartes-bancaires-fuite-donnees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-25",
-      "published": "2026-12-25T19:15:00+00:00",
-      "desc": "Le géant européen des paiements Nexi confirme un piratage ayant entraîné le vol de données de cartes bancaires et de certains cryptogrammes de sécurité.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "0df5a40218a7417b35fb",
       "title": "RailAway",
       "url": "https://frenchbreaches.com/alertes/railaway-cff-cyberattaque-piratage-fuite-donnees-31000-clients-my3de31y3ung37vgmd1",
@@ -885,18 +1197,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "62b0832fb7be67cd473f",
-      "title": "Les pirates piratés : un célèbre forum cybercriminel voit plus de 165 000 comptes exposés",
-      "url": "https://frenchbreaches.com/blog/darkforums-piratage-forum-cybercriminels-165000-comptes",
-      "source": "French Breaches-blog",
-      "date": "2026-12-25",
-      "published": "2026-12-25T17:20:00+00:00",
-      "desc": "Le forum cybercriminel DarkForums aurait été piraté par un rival. Plus de 165 000 comptes, 132 000 messages privés et des données d'administrateurs exposés.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "29356c40f4d45a359bb0",
@@ -1703,30 +2003,6 @@
       "category": "fuite"
     },
     {
-      "id": "8b0627b5dd92c8168ddd",
-      "title": "Eudonet",
-      "url": "https://frenchbreaches.com/alertes/eudonet-netanswer-cyberattaque-fuite-donnees-alumni-my0yykblv5uri410fch",
-      "source": "French Breaches",
-      "date": "2026-12-24",
-      "published": "2026-12-24T02:54:00+00:00",
-      "desc": "Cyberattaque chez Eudonet : les données des réseaux de diplômés potentiellement menacées L'éditeur français de logiciels Eudonet serait victime d'une cyberattaque, selon une notification attribuée à SKEMA Alumni. Le groupe exploite notamment NetAnswer, une plateforme de gestion d…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "b0bea8f1699521e03fa6",
-      "title": "SKEMA Alumni (via Eudonet)",
-      "url": "https://frenchbreaches.com/alertes/skema-alumni-cyberattaque-eudonet-netanswer-fuite-donnees-my0yw6y7f8h15t6z3sj",
-      "source": "French Breaches",
-      "date": "2026-12-24",
-      "published": "2026-12-24T02:52:00+00:00",
-      "desc": "Les diplômés de SKEMA menacés par le piratage d'une plateforme utilisée par plus de 150 réseaux d'anciens élèves SKEMA Business School, l'une des grandes écoles de commerce françaises, alerte ses anciens élèves à la suite d'une cyberattaque visant son prestataire informatique Eud…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "a6df76632ee6ac9900dc",
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
@@ -1763,30 +2039,6 @@
       "category": "actualite"
     },
     {
-      "id": "fbf40d3e5166d55d4ef4",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "source": "BleepingComputer",
-      "date": "2026-12-23",
-      "published": "2026-12-23T20:19:22+00:00",
-      "desc": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "16e8757db0fef4edcee1",
-      "title": "MGEN (Mutuelle générale de l'Éducation nationale)",
-      "url": "https://frenchbreaches.com/alertes/mgen-cyberattaque-fuite-donnees-securite-sociale-bancaires-my0k17hvvmovpppt",
-      "source": "French Breaches",
-      "date": "2026-12-23",
-      "published": "2026-12-23T19:53:00+00:00",
-      "desc": "Cyberattaque présumée contre la MGEN : des données sensibles d’adhérents potentiellement exposées La Mutuelle générale de l’Éducation nationale (MGEN), qui protège plus de 4,7 millions de personnes en France, pourrait avoir été victime d’une cyberattaque ciblant plusieurs centain…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "97dd3880847afd9a35e3",
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
@@ -1795,66 +2047,6 @@
       "published": "2026-12-23T19:36:16+00:00",
       "desc": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
       "type": "cve",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "1f3899963ef05db601ee",
-      "title": "Manuscrit (via Yotpo)",
-      "url": "https://frenchbreaches.com/alertes/manucurist-cyberattaque-fuite-donnees-clients-yotpo-my0jbcnof7cftv0meec",
-      "source": "French Breaches",
-      "date": "2026-12-23",
-      "published": "2026-12-23T19:36:00+00:00",
-      "desc": "Piratage de Yotpo : les données personnelles et les achats des clients de Manucurist exposés La célèbre marque française de vernis à ongles et de produits de manucure Manucurist confirme à son tour une fuite de données personnelles à la suite du piratage de son prestataire Yotpo.…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "7bcccb401deaa00ea485",
-      "title": "Reporterre",
-      "url": "https://frenchbreaches.com/alertes/reporterre-cyberattaque-fuite-donnees-donateurs-my0j73whuk48dyxztmc",
-      "source": "French Breaches",
-      "date": "2026-12-23",
-      "published": "2026-12-23T19:31:00+00:00",
-      "desc": "Reporterre victime d'un piratage : les données personnelles de ses donateurs compromises La vague de cyberattaques visant les médias français se poursuit. Reporterre, média indépendant spécialisé dans l'écologie, confirme avoir subi une intrusion informatique ayant exposé les don…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "a4680f4cc4d1a03df36a",
-      "title": "Convention Gymnique de Lyon (via MonClub)",
-      "url": "https://frenchbreaches.com/alertes/convention-gymnique-lyon-piratage-monclub-fuite-donnees-enfants-parents-my0hzmzze2is6u3q5cd",
-      "source": "French Breaches",
-      "date": "2026-12-23",
-      "published": "2026-12-23T18:57:00+00:00",
-      "desc": "Piratage de MonClub : un club de gymnastique lyonnais alerte ses adhérents, les enfants et leurs parents concernés La liste des clubs sportifs victimes du piratage de MonClub continue de s'allonger. Après plusieurs associations à Paris et à Rennes, la Convention Gymnique de Lyon…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "fd56b5cbea44658e9b09",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "date": "2026-12-23",
-      "published": "2026-12-23T18:33:14+00:00",
-      "desc": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "789d5377403fddd6ccbd",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "source": "BleepingComputer",
-      "date": "2026-12-23",
-      "published": "2026-12-23T17:40:49+00:00",
-      "desc": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -1881,18 +2073,6 @@
       "type": "cve",
       "sev": "Critique",
       "category": "actualite"
-    },
-    {
-      "id": "7e44a37b0fed860ec7b3",
-      "title": "IKEA France (via Yotpo)",
-      "url": "https://frenchbreaches.com/alertes/ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i",
-      "source": "French Breaches",
-      "date": "2026-12-23",
-      "published": "2026-12-23T16:00:00+00:00",
-      "desc": "Cyberattaque chez IKEA : les données personnelles des clients français potentiellement compromises Après la Belgique et la Suisse, où plus de 1,65 million de clients sont concernés par une fuite de données, IKEA informe à son tour des clients en France, selon les éléments transmi…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "4664bbacdfcd35bbab5e",
@@ -2315,18 +2495,6 @@
       "category": "actualite"
     },
     {
-      "id": "d361ac4095c9dd9f2cb3",
-      "title": "Telegram : 7,6 millions de données recensées sur les cadeaux échangés",
-      "url": "https://www.cyber-securite.fr/telegram-76-millions-de-donnees-recensees-sur-les-cadeaux-echanges/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-22",
-      "published": "2026-12-22T07:34:31+00:00",
-      "desc": "Les données recensées révèlent une cartographie relationnelle entre utilisateurs, selon les publications. Pour une PME, ... Lire plus L’article Telegram : 7,6 millions de données recensées sur les cadeaux échangés est apparu en premier sur cyber-securite.fr .",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "01f3694520c7c083ba34",
       "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
       "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
@@ -2334,30 +2502,6 @@
       "date": "2026-12-22",
       "published": "2026-12-22T07:33:08+00:00",
       "desc": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "0cdbc95a2bc059d4af8f",
-      "title": "Cybersécurité de la GTB : après l’attaque d’octobre 2026, les bâtiments tertiaires en alerte",
-      "url": "https://www.cyber-securite.fr/cybersecurite-de-la-gtb-trois-questions/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-22",
-      "published": "2026-12-22T07:00:00+00:00",
-      "desc": "Cybersécurité de la GTB : Nextiim détaille trois points de contrôle pour les exploitants. En octobre, les régulateurs d'environ 700 sites ont été piratés.L’article Cybersécurité de la GTB : après l’attaque d’octobre 2026, les bâtiments tertiaires en alerte est apparu en premier sur cyber-securite.fr .",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "1178a005df6e8fa82f73",
-      "title": "Responsable cyber-risque, quel rôle auprès de la direction ?",
-      "url": "https://www.cyber-securite.fr/responsable-cyber-risque-quel-role-aupres-de-la-direction/",
-      "source": "CYBER-SECURITE.FR",
-      "date": "2026-12-22",
-      "published": "2026-12-22T06:32:46+00:00",
-      "desc": "Le responsable cyber-risque aide la direction à relier les menaces numériques aux choix de l’entreprise. ... Lire plus L’article Responsable cyber-risque, quel rôle auprès de la direction ? est apparu en premier sur cyber-securite.fr .",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -2471,6 +2615,18 @@
       "category": "fuite"
     },
     {
+      "id": "43aa0f3e33aef2b53a39",
+      "title": "Mouvement Européen France",
+      "url": "https://frenchbreaches.com/alertes/mouvement-europeen-france-piratage-fuite-donnees-adherents-mxxnp1z5qys8lw734p",
+      "source": "French Breaches",
+      "date": "2026-12-21",
+      "published": "2026-12-21T19:12:00+00:00",
+      "desc": "Piratage du Mouvement Européen – France : les données privées de milliers d'adhérents potentiellement dérobées Mise à jour du 28 décembre 2026 à 13 h 53 Le Mouvement Européen – France confirme la diffusion non autorisée de données relatives à d’anciennes adhésions enregistrées en…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
       "id": "7bc89b36731512430023",
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
@@ -2555,18 +2711,6 @@
       "category": "actualite"
     },
     {
-      "id": "d25667245801918d6418",
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "source": "The Hacker News",
-      "date": "2026-12-21",
-      "published": "2026-12-21T15:10:41+00:00",
-      "desc": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "87e56853dfc179c34138",
       "title": "E.Leclerc a été piraté : les données de votre carte de fidélité ont été compromises",
       "url": "https://www.01net.com/actualites/e-leclerc-a-ete-pirate-les-donnees-de-votre-carte-de-fidelite-ont-ete-compromises.html",
@@ -2591,30 +2735,6 @@
       "category": "actualite"
     },
     {
-      "id": "2d8286c6ac5c37eb9249",
-      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "source": "The Hacker News",
-      "date": "2026-12-21",
-      "published": "2026-12-21T12:29:54+00:00",
-      "desc": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "bf4cbc5b8cc44b00e091",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "source": "The Hacker News",
-      "date": "2026-12-21",
-      "published": "2026-12-21T12:21:36+00:00",
-      "desc": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "8ce287b6c59e0958a510",
       "title": "Certification « Sous-traitant RGPD » : le futur label européen de confiance",
       "url": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
@@ -2625,18 +2745,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "295a25a62ac8a25985c8",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "source": "The Hacker News",
-      "date": "2026-12-21",
-      "published": "2026-12-21T11:30:25+00:00",
-      "desc": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "80382b4486d36a3ba725",
@@ -3119,30 +3227,6 @@
       "category": "fuite"
     },
     {
-      "id": "a33c088660c2f48ab7b6",
-      "title": "Google corrige 236 failles de sécurité Chrome, dont 22 critiques : mettez vite à jour votre navigateur",
-      "url": "https://www.01net.com/actualites/google-corrige-236-failles-de-securite-chrome-dont-22-critiques-mettez-vite-a-jour-votre-navigateur.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-17",
-      "published": "2026-12-17T11:33:49+00:00",
-      "desc": "Google déploie une nouvelle mise à jour de sécurité pour Chrome. Celle-ci corrige 236 failles, dont 22 jugées critiques. Plusieurs failles ont été débusquées à l'aide de l'IA.",
-      "type": "actualite",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "9f832858292f7e0e8411",
-      "title": "Les IBAN de 400 000 Français piratés : une app du Crédit Agricole a été compromise",
-      "url": "https://www.01net.com/actualites/iban-400-000-francais-pirates-app-credit-agricole-a-ete-compromise.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-17",
-      "published": "2026-12-17T11:00:17+00:00",
-      "desc": "Linxo, l'application de gestion de budget du Crédit Agricole, a été victime d'une cyberattaque. Des noms, des IBAN, des soldes et l'historique des transactions des utilisateurs ont été compromis. La fuite fait environ 400 000 victimes.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "5dc904feed8e248e4b42",
       "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
@@ -3152,30 +3236,6 @@
       "desc": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les versions encore sous support du langage, alors que l'intelligence artificielle accentue la pression sur les capacités de remédiation des entreprises.",
       "type": "alerte",
       "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "f02e9b4e9aef184d2420",
-      "title": "Une IA devine le code PIN d’un smartphone sans voir l’écran, mais un détail cloche",
-      "url": "https://www.01net.com/actualites/gpt-6-3-astra-devine-code-pin-smartphone-sans-voir-ecran.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-17",
-      "published": "2026-12-17T09:19:24+00:00",
-      "desc": "Quatre fois sur cinq, GPT-6.3 Astra aurait réussi à deviner le code PIN à quatre chiffres d'un smartphone simplement en regardant une vidéo où l'écran reste caché. Cette démonstration a été faite par la start-up Intelligence, qui vient d’en dévoiler les coulisses, tout en laissant planer le doute sur le rôle joué par le son de la vidéo.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "99e0984263b2a168387d",
-      "title": "Passeports, cartes d’identité et selfies : Booking.com alerte ses utilisateurs après un piratage",
-      "url": "https://www.01net.com/actualites/passeports-cartes-didentite-et-selfies-booking-com-alerte-ses-utilisateurs-apres-un-piratage.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-17",
-      "published": "2026-12-17T08:15:35+00:00",
-      "desc": "Booking.com alerte certains de ses utilisateurs d'un incident de sécurité. Après le piratage de l'un de ses prestataires de vérification d'identité, des passeports, des cartes d'identité et des selfies ont pu être consultés par des tiers.",
-      "type": "alerte",
-      "sev": "Faible",
       "category": "actualite"
     },
     {
@@ -3284,18 +3344,6 @@
       "desc": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026. Les bases de données hébergées sur les réseaux internes sont également exposées.",
       "type": "cve",
       "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "d15385b97178d06aa039",
-      "title": "Remonté contre Apple, ce chercheur dévoile une faille iOS sans attendre le correctif",
-      "url": "https://www.01net.com/actualites/remonte-contre-apple-ce-chercheur-devoile-une-faille-ios-sans-attendre-le-correctif.html",
-      "source": "Cybersécurité : Actualités, analyses et tendances",
-      "date": "2026-12-16",
-      "published": "2026-12-16T14:01:16+00:00",
-      "desc": "Signalée en juillet, promise à un correctif pour l'automne, la faille hotd0g a fini sur GitHub, code d'attaque compris. Toutes les versions d'iOS depuis 2021 sont concernées, et la mise à jour de décembre n'y changerait rien.",
-      "type": "actualite",
-      "sev": "Faible",
       "category": "actualite"
     },
     {
@@ -4050,54 +4098,6 @@
       "date": "2026-12-08",
       "published": "2026-12-08T10:09:28+00:00",
       "desc": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux correctifs, une exploitation accrue des failles des applications SaaS et de nouveaux enjeux d'authentification avec l'essor du commerce agentique.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "baf16975d3d5c95817b1",
-      "title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
-      "source": "Actualités securite",
-      "date": "2026-12-08",
-      "published": "2026-12-08T09:43:14+00:00",
-      "desc": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le développement de la filière française.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "a274d802403862cb471b",
-      "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
-      "source": "Actualités securite",
-      "date": "2026-12-07",
-      "published": "2026-12-07T13:18:58+00:00",
-      "desc": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities a dévoilé les circonstances d'une fuite massive de données. Ces incidents illustrent les répercussions des intrusions informatiques sur la continuité d'activité et le financement des entreprises.",
-      "type": "alerte",
-      "sev": "Haute",
-      "category": "actualite"
-    },
-    {
-      "id": "dca1121dc233fab8308b",
-      "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
-      "source": "Actualités securite",
-      "date": "2026-12-07",
-      "published": "2026-12-07T09:12:29+00:00",
-      "desc": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant dans la session de navigation d’un utilisateur. En attendant un correctif, l’éditeur a réactivé une mesure de protection déjà déployée en mai dernier. Exchange Online n’est pas concerné.",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
-      "id": "deedd02a5f7fb6e35052",
-      "title": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
-      "source": "Actualités securite",
-      "date": "2026-12-07",
-      "published": "2026-12-07T08:15:00+00:00",
-      "desc": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant sur des autorités de certification utilisant des clés ECDSA P-256. Une échéance qui oblige les entreprises à vérifier leurs infrastructures de confiance et à anticiper le renouvellement des certificats concernés.",
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
