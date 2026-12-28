@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:44:40.517296+00:00",
+  "generated_at": "2026-12-28T04:03:51.960225+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,90 @@
     }
   ],
   "items": [
+    {
+      "id": "a7016433e97b5adcb89b",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28",
+      "published": "2026-12-28T03:04:29+00:00",
+      "desc": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b6f8a80d10d416df4ce6",
+      "title": "Maisons connectées : Loxone piraté, plus de 200 Go de données revendiqués",
+      "url": "https://frenchbreaches.com/blog/loxone-cyberattaque-fuite-donnees-maisons-connectees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-28",
+      "published": "2026-12-28T00:28:00+00:00",
+      "desc": "Le géant de la domotique Loxone est visé par une revendication de vol de 201,6 Go de données. Clients, salariés et installateurs pourraient être concernés.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "25a941059896c45f92f3",
+      "title": "Barcelone : la célèbre Sagrada Família visée par une cyberattaque présumée",
+      "url": "https://frenchbreaches.com/blog/sagrada-familia-barcelone-cyberattaque-piratage",
+      "source": "French Breaches-blog",
+      "date": "2026-12-27",
+      "published": "2026-12-27T23:48:00+00:00",
+      "desc": "La Sagrada Família de Barcelone, qui a accueilli près de 337 000 visiteurs français en 2025, fait l'objet d'une revendication de piratage informatique.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b3802346535f7681c116",
+      "title": "Coinbase piraté : plus de 80 millions de dollars auraient été dérobés au géant des cryptomonnaies",
+      "url": "https://frenchbreaches.com/blog/coinbase-cyberattaque-piratage-vol-80-millions-dollars",
+      "source": "French Breaches-blog",
+      "date": "2026-12-27",
+      "published": "2026-12-27T23:35:00+00:00",
+      "desc": "Le géant des cryptomonnaies Coinbase confirme avoir été victime d'un piratage. Les pertes sont estimées entre 80 et 86 millions de dollars par des analystes.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "d1263a2e8f728aeeb42b",
+      "title": "Un géant des newsletters aux 400 000 clients piraté : des données personnelles compromises",
+      "url": "https://frenchbreaches.com/blog/cleverreach-cyberattaque-piratage-fuite-donnees-newsletters",
+      "source": "French Breaches-blog",
+      "date": "2026-12-27",
+      "published": "2026-12-27T23:32:00+00:00",
+      "desc": "CleverReach, spécialiste de l'envoi de newsletters aux 400 000 clients, confirme une cyberattaque impliquant des données personnelles et des mots de passe hachés.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "a73464ee621d07bfd3d9",
+      "title": "Dataiku : le géant français de l'intelligence artificielle victime d'un piratage de données",
+      "url": "https://frenchbreaches.com/blog/dataiku-cyberattaque-piratage-donnees-clients",
+      "source": "French Breaches-blog",
+      "date": "2026-12-27",
+      "published": "2026-12-27T23:31:00+00:00",
+      "desc": "Le géant français de l'intelligence artificielle Dataiku confirme une cyberattaque. Des pirates ont accédé aux données hébergées par certains de ses clients.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "5c00d40b24875ccc6653",
+      "title": "Fédération Wallonie-Bruxelles",
+      "url": "https://frenchbreaches.com/alertes/federation-wallonie-bruxelles-cyberattaque-services-my6h35xl0qaylik59b1g",
+      "source": "French Breaches",
+      "date": "2026-12-27",
+      "published": "2026-12-27T23:20:00+00:00",
+      "desc": "Cyberattaque en Belgique : la Fédération Wallonie-Bruxelles frappée par un incident majeur de cybersécurité Plusieurs services informatiques de la Fédération Wallonie-Bruxelles sont perturbés ou indisponibles à la suite d'un incident majeur de cybersécurité détecté ce dimanche 27…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "9c0512b5b818a9986ca3",
       "title": "Cyberattaque : ENGIE Belgique alerte ses clients sur les risques de fausses factures",
@@ -29,7 +113,7 @@
       "source": "French Breaches",
       "date": "2026-12-27",
       "published": "2026-12-27T19:40:00+00:00",
-      "desc": "Facturation électronique : une filiale du groupe Bouygues alerte après le piratage de Basware Factures, coordonnées professionnelles et informations bancaires : Equans, filiale du groupe français Bouygues, alerte ses clients et fournisseurs après la cyberattaque visant Basware, l…",
+      "desc": "Facturation électronique : une filiale du groupe Bouygues alerte après le piratage de Basware Mise à jour du 28 décembre 2026 à 00h12 Equans Belux confirme être concernée par la cyberattaque visant son prestataire Basware. Des informations comptables et bancaires de ses clients e…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -839,18 +923,6 @@
       "category": "fuite"
     },
     {
-      "id": "37c679ef05071e2b760b",
-      "title": "Cyberattaque chez KFC : les données de 17,45 millions de clients japonais menacées",
-      "url": "https://frenchbreaches.com/blog/kfc-japon-cyberattaque-fuite-donnees-17-millions-clients",
-      "source": "French Breaches-blog",
-      "date": "2026-12-25",
-      "published": "2026-12-25T17:05:00+00:00",
-      "desc": "KFC Japon confirme une cyberattaque chez un prestataire. Les données de 17,45 millions de membres pourraient être compromises, dont des codes PIN.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "6db379bbc81eb79d467d",
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
       "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -933,18 +1005,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "02da21b1ffe49b23ee3a",
-      "title": "Un logiciel utilisé par des milliers de restaurants piraté : les données des clients menacées",
-      "url": "https://frenchbreaches.com/blog/piratage-trivec-cyberattaque-restaurants-hotels-donnees-clients",
-      "source": "French Breaches-blog",
-      "date": "2026-12-25",
-      "published": "2026-12-25T11:25:13+00:00",
-      "desc": "Trivec, fournisseur de logiciels de caisse pour des milliers de restaurants et hôtels, confirme une cyberattaque ayant exposé des données et commandes de clients.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "054938a490fded6ce8a1",
@@ -1039,18 +1099,6 @@
       "published": "2026-12-25T05:46:28+00:00",
       "desc": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "1a5162d749e77b459b87",
-      "title": "Piratage d’Amendes.gouv.fr : l’ANSSI confirme la compromission, la piste du prestataire se précise",
-      "url": "https://frenchbreaches.com/blog/piratage-antai-confirmation-anssi-enquete-judiciaire",
-      "source": "French Breaches-blog",
-      "date": "2026-12-25",
-      "published": "2026-12-25T03:03:00+00:00",
-      "desc": "L’ANSSI confirme une compromission liée au paiement des amendes et le parquet de Paris ouvre une enquête judiciaire. Nos investigations sur les marchés publics nous mènent sur la piste du prestataire de télépaiement.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -1331,18 +1379,6 @@
       "category": "fuite"
     },
     {
-      "id": "88cf8626f6cf8d755dad",
-      "title": "Amendes.gouv.fr : cyberattaque confirmée, 2,7 millions d’amendes et des données bancaires exposées",
-      "url": "https://frenchbreaches.com/blog/piratage-antai-amendes-gouv-fuite-donnees-bancaires",
-      "source": "French Breaches-blog",
-      "date": "2026-12-24",
-      "published": "2026-12-24T14:37:00+00:00",
-      "desc": "Un pirate affirme avoir dérobé 2,7 millions de contraventions françaises. Des historiques de paiement et des données bancaires partielles sont exposés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "ea3b958fe1ad2f922d50",
       "title": "Amendes.gouv.fr (DGFiP / ANTAI)",
       "url": "https://frenchbreaches.com/alertes/amendes-gouv-fr-antai-piratage-fuite-donnees-contraventions-my1nmgwwq8p34lcet4",
@@ -1374,18 +1410,6 @@
       "date": "2026-12-24",
       "published": "2026-12-24T14:06:20+00:00",
       "desc": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "5556eb14b9886b28b59f",
-      "title": "Piratage des données des journalistes : le suspect de 19 ans sera jugé en février, l'enquête se poursuit",
-      "url": "https://frenchbreaches.com/blog/piratage-ccijp-journalistes-proces-suspect-19-ans-fevrier-2027",
-      "source": "French Breaches-blog",
-      "date": "2026-12-24",
-      "published": "2026-12-24T14:03:00+00:00",
-      "desc": "Le parquet de Paris annonce le procès du suspect de 19 ans impliqué dans le piratage de la CCIJP. Plus de 156 000 comptes et 100 000 photos sont concernés.",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -1821,18 +1845,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "aed896bda156eb13825d",
-      "title": "Extenso Partner (filiale de Flowbird)",
-      "url": "https://frenchbreaches.com/alertes/extenso-flowbird-piratage-stationnement-fuite-donnees-automobilistes-villes-france-my0g8v4hgliiobuz1ka",
-      "source": "French Breaches",
-      "date": "2026-12-23",
-      "published": "2026-12-23T18:08:00+00:00",
-      "desc": "Cyberattaque dans le stationnement en France : les données personnelles d'automobilistes de plusieurs villes compromises Après les banques, les distributeurs automobiles et les médias, une nouvelle cyberattaque touche les automobilistes français. Extenso, une filiale du spécialis…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "789d5377403fddd6ccbd",
@@ -2622,18 +2634,6 @@
       "date": "2026-12-21",
       "published": "2026-12-21T11:30:25+00:00",
       "desc": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "e8f9bf2ae1bbb7c2e25d",
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "source": "The Hacker News",
-      "date": "2026-12-21",
-      "published": "2026-12-21T11:30:00+00:00",
-      "desc": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
