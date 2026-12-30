@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:57:59.752575+00:00",
+  "generated_at": "2026-12-30T04:23:00.022838+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,78 @@
     }
   ],
   "items": [
+    {
+      "id": "fcefd9a3dd7ae26d76b0",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "date": "2026-12-30",
+      "published": "2026-12-30T02:38:42+00:00",
+      "desc": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "a49c60199a1fe07821c4",
+      "title": "Cryptomonnaies : CEX.IO, plateforme aux 15 millions d’utilisateurs, bloque les retraits après une activité suspecte",
+      "url": "https://frenchbreaches.com/blog/cex-io-retraits-bloques-incident-securite",
+      "source": "French Breaches-blog",
+      "date": "2026-12-30",
+      "published": "2026-12-30T01:09:12+00:00",
+      "desc": "CEX.IO, plateforme de cryptomonnaies comptant 15 millions d’utilisateurs inscrits, suspend les retraits après avoir détecté une activité suspecte",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "4b2f8204dc7f26a0a286",
+      "title": "Cyberattaque : les sites officiels de l’Assemblée nationale et des élections législatives piratés",
+      "url": "https://frenchbreaches.com/blog/assemblee-nationale-site-internet-pirate",
+      "source": "French Breaches-blog",
+      "date": "2026-12-30",
+      "published": "2026-12-30T00:21:00+00:00",
+      "desc": "Après avoir revendiqué le vol de 81 millions d'enregistrements du cadastre français, le même pirate présumé s'en prend désormais aux sites de l'Assemblée nationale et des élections législatives.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "194c38e5a4ec73582f62",
+      "title": "Un géant mondial des vaccins confirme une cyberattaque : 2,3 millions de fichiers revendiqués",
+      "url": "https://frenchbreaches.com/blog/gc-biopharma-piratage-vaccins-fuite-donnees",
+      "source": "French Breaches-blog",
+      "date": "2026-12-29",
+      "published": "2026-12-29T23:26:00+00:00",
+      "desc": "GC Biopharma, géant pharmaceutique exportant ses vaccins contre la grippe dans 63 pays, confirme une fuite de données. Les pirates revendiquent 1,72 To.",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "316b1f58c931bf244e4d",
+      "title": "Cybermenace : une banque du Crédit Agricole coupe l’accès aux comptes de ses clients",
+      "url": "https://frenchbreaches.com/blog/credit-agricole-degroof-petercam-cybermenace-banque-comptes-inaccessibles",
+      "source": "French Breaches-blog",
+      "date": "2026-12-29",
+      "published": "2026-12-29T23:01:00+00:00",
+      "desc": "Une banque du groupe Crédit Agricole suspend son site et son application mobile face aux cybermenaces. Ses clients sont privés d’accès à leurs services en ligne.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "5f52468aa658c0d7c656",
+      "title": "Deux failles de sécurité découvertes dans une banque appartenant à la Caisse d'Épargne",
+      "url": "https://frenchbreaches.com/blog/caisse-epargne-nagelmackers-cybermenace-banque-comptes-inaccessibles",
+      "source": "French Breaches-blog",
+      "date": "2026-12-29",
+      "published": "2026-12-29T22:58:00+00:00",
+      "desc": "Une banque détenue par la Caisse d'Épargne suspend son site et son application après la découverte de deux failles de sécurité. Les paiements peuvent être perturbés.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "204cd2a8674d801397fb",
       "title": "Polylang",
@@ -1145,7 +1217,7 @@
       "source": "French Breaches",
       "date": "2026-12-28",
       "published": "2026-12-28T15:52:00+00:00",
-      "desc": "Facturation électronique : le géant ferroviaire Alstom alerte ses fournisseurs après une cyberattaque IBAN, coordonnées professionnelles, bons de commande, montants des factures et informations de paiement : le géant français du ferroviaire Alstom alerte ses fournisseurs après un…",
+      "desc": "Facturation électronique : le géant ferroviaire Alstom alerte ses fournisseurs après une cyberattaque Mise à jour du 29 décembre 2026 à 23 h 28 Interrogé par l'AFP ce mardi 29 décembre, Alstom confirme que l'incident de cybersécurité concerne Basware, son prestataire chargé du tr…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -1607,18 +1679,6 @@
       "category": "actualite"
     },
     {
-      "id": "d1263a2e8f728aeeb42b",
-      "title": "Un géant des newsletters aux 400 000 clients piraté : des données personnelles compromises",
-      "url": "https://frenchbreaches.com/blog/cleverreach-cyberattaque-piratage-fuite-donnees-newsletters",
-      "source": "French Breaches-blog",
-      "date": "2026-12-27",
-      "published": "2026-12-27T23:32:00+00:00",
-      "desc": "CleverReach, spécialiste de l'envoi de newsletters aux 400 000 clients, confirme une cyberattaque impliquant des données personnelles et des mots de passe hachés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "a73464ee621d07bfd3d9",
       "title": "Dataiku : le géant français de l'intelligence artificielle victime d'un piratage de données",
       "url": "https://frenchbreaches.com/blog/dataiku-cyberattaque-piratage-donnees-clients",
@@ -1641,18 +1701,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "9c0512b5b818a9986ca3",
-      "title": "Cyberattaque : ENGIE Belgique alerte ses clients sur les risques de fausses factures",
-      "url": "https://frenchbreaches.com/blog/engie-belgique-cyberattaque-facturation-electronique-donnees-clients",
-      "source": "French Breaches-blog",
-      "date": "2026-12-27",
-      "published": "2026-12-27T19:50:00+00:00",
-      "desc": "ENGIE Belgique alerte ses clients après le piratage de son prestataire de facturation électronique et met en garde contre les fausses factures.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "d3746b02eaca539941a8",
@@ -1703,18 +1751,6 @@
       "category": "fuite"
     },
     {
-      "id": "fb7993c888aa9f9e46cd",
-      "title": "Gémo, MisterFly, une filiale d'Airbus : leur logiciel de service client Freshdesk piraté",
-      "url": "https://frenchbreaches.com/blog/freshworks-freshdesk-cyberattaque-fuite-donnees-clients-france",
-      "source": "French Breaches-blog",
-      "date": "2026-12-27",
-      "published": "2026-12-27T17:57:00+00:00",
-      "desc": "Freshworks confirme une cyberattaque visant Freshdesk, un logiciel de service client utilisé notamment par Gémo, MisterFly et une filiale d'Airbus. Des échanges confidentiels potentiellement compromis.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "c897924f3ee5ca33b081",
       "title": "Urgence Visite Médicale",
       "url": "https://frenchbreaches.com/alertes/permis-conduire-piratage-urgence-visite-medicale-fuite-donnees-my65aoh1q2rk61lopfj",
@@ -1758,18 +1794,6 @@
       "date": "2026-12-27",
       "published": "2026-12-27T17:27:27+00:00",
       "desc": "L'outil qui signale les erreurs des sites du monde entier en contenait une, autrement plus grave. Un pirate s'en est servi pour entrer chez l'organisme qui le propose, et copier l'annuaire de ses comptes.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "0e085c148514938e7a46",
-      "title": "Franc-maçonnerie : la Grande Loge de France confirme son piratage, 37 905 documents en vente",
-      "url": "https://frenchbreaches.com/blog/franc-maconnerie-grande-loge-france-piratage-37000-documents",
-      "source": "French Breaches-blog",
-      "date": "2026-12-27",
-      "published": "2026-12-27T16:36:00+00:00",
-      "desc": "La Grande Loge de France, qui rassemble 31 000 francs-maçons, confirme son piratage et dépose plainte. Les pirates diffusent un millier de documents internes et en proposent 37 905 à la vente pour seulement 450 dollars.",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -1821,18 +1845,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "585fe51f4d4a934a4f28",
-      "title": "Cyberattaque chez Mistral AI : le géant français de l’intelligence artificielle alerte ses utilisateurs",
-      "url": "https://frenchbreaches.com/blog/mistral-ai-cyberattaque-piratage-vibe-fuite-donnees-utilisateurs",
-      "source": "French Breaches-blog",
-      "date": "2026-12-27",
-      "published": "2026-12-27T12:10:52+00:00",
-      "desc": "Mistral AI informe des utilisateurs d’une intrusion dans son assistant Vibe. Code source, fichiers et historiques de conversations potentiellement exposés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "7b19c93be05aa9ea6db1",
@@ -2623,18 +2635,6 @@
       "published": "2026-12-23T12:56:04+00:00",
       "desc": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "48b1fa654dd59d510b0d",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23",
-      "published": "2026-12-23T12:16:48+00:00",
-      "desc": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
-      "type": "cve",
       "sev": "Faible",
       "category": "actualite"
     },
