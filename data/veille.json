@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:08:43.306206+00:00",
+  "generated_at": "2026-12-31T04:33:46.846028+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,114 @@
     }
   ],
   "items": [
+    {
+      "id": "dbdf6eab78e10ddbc74a",
+      "title": "Après les impôts, PayFiP inaccessible : un autre service de paiement de l’État à l’arrêt",
+      "url": "https://frenchbreaches.com/blog/payfip-panne-paiement-factures-publiques-dgfip",
+      "source": "French Breaches-blog",
+      "date": "2026-12-31",
+      "published": "2026-12-31T02:37:32+00:00",
+      "desc": "Après les impôts, PayFiP est inaccessible. Ce service de l’État permet de payer les factures de cantine, de crèche, d’eau et d’hôpital.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "153918d6176a89fe9749",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News",
+      "date": "2026-12-31",
+      "published": "2026-12-31T02:17:50+00:00",
+      "desc": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "2145b2382f27541bdcc9",
+      "title": "Football : la Fédération espagnole piratée, son système de gestion des licences touché",
+      "url": "https://frenchbreaches.com/blog/rfef-federation-espagnole-football-cyberattaque-licences",
+      "source": "French Breaches-blog",
+      "date": "2026-12-31",
+      "published": "2026-12-31T01:30:00+00:00",
+      "desc": "La Fédération espagnole de football confirme une cyberattaque contre son système de gestion des licences Fénix et alerte les autorités compétentes.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "04d40ad366e0b0aff18e",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "The Hacker News",
+      "date": "2026-12-31",
+      "published": "2026-12-31T01:18:44+00:00",
+      "desc": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "2dc73d200a53e785bea4",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "date": "2026-12-31",
+      "published": "2026-12-31T01:14:13+00:00",
+      "desc": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "0451d1a7353d40a77507",
+      "title": "La Ville de Rochefort",
+      "url": "https://frenchbreaches.com/alertes/rochefort-cyberattaque-fuite-donnees-amendes-stationnement-myavdz884v3i5dq06e7",
+      "source": "French Breaches",
+      "date": "2026-12-31",
+      "published": "2026-12-31T01:10:00+00:00",
+      "desc": "Rochefort : une fuite de données touche les usagers du stationnement payant La Ville de Rochefort, en Charente-Maritime, a annoncé le 30 décembre 2026 être concernée par une cyberattaque d'ampleur nationale visant les solutions de paiement des forfaits de post-stationnement (FPS)…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "794b6ac418dc2336122d",
+      "title": "AstraZeneca de nouveau dans le viseur des pirates : près de 95 000 enregistrements menacés",
+      "url": "https://frenchbreaches.com/blog/astrazeneca-fuite-95000-enregistrements-revendiquee",
+      "source": "French Breaches-blog",
+      "date": "2026-12-30",
+      "published": "2026-12-30T23:40:00+00:00",
+      "desc": "Des pirates revendiquent près de 95 000 enregistrements liés à AstraZeneca et menacent de les publier le 28 janvier 2027.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "3e5a15afafcde7360060",
+      "title": "Sotheby’s : les données de milliers de clients fortunés revendiquées par des pirates",
+      "url": "https://frenchbreaches.com/blog/sothebys-fuite-donnees-clients-revendiquee",
+      "source": "French Breaches-blog",
+      "date": "2026-12-30",
+      "published": "2026-12-30T23:38:00+00:00",
+      "desc": "Sotheby’s est visée par une revendication de fuite portant sur 4 662 fiches clients selon les pirates. L’incident reste non confirmé.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "75b0637b503f626cded6",
+      "title": "ChatNode ferme ses services après une cyberattaque et le vol de données de ses utilisateurs",
+      "url": "https://frenchbreaches.com/blog/chatnode-ia-piratage-vol-conversations-donnees-fermeture",
+      "source": "French Breaches-blog",
+      "date": "2026-12-30",
+      "published": "2026-12-30T23:29:00+00:00",
+      "desc": "ChatNode suspend ses services après une cyberattaque. Conversations privées, fichiers, clés API et accès Slack ont été dérobés par des pirates.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "3fee2b81669429e6ae3d",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -36,12 +144,12 @@
     },
     {
       "id": "94791fe950f23d781eab",
-      "title": "Zoho, le géant des logiciels aux 150 millions d’utilisateurs, visé par une cyberattaque présumée",
+      "title": "Zoho, le géant des logiciels aux 150 millions d’utilisateurs, confirme une cyberattaque",
       "url": "https://frenchbreaches.com/blog/zoho-cyberattaque-donnees-facturation-clients",
       "source": "French Breaches-blog",
       "date": "2026-12-30",
       "published": "2026-12-30T20:19:20+00:00",
-      "desc": "Zoho, aux 150 millions d’utilisateurs, aurait subi une cyberattaque exposant des coordonnées et des données de facturation. Le périmètre reste à confirmer.",
+      "desc": "Zoho, géant des logiciels aux 150 millions d’utilisateurs, confirme une cyberattaque ayant entraîné le vol de données commerciales et de facturation.",
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
@@ -71,18 +179,6 @@
       "category": "fuite"
     },
     {
-      "id": "caf2fd1d9f5e121d1481",
-      "title": "Après le cadastre et l’Assemblée nationale, deux nouveaux sites politiques piratés",
-      "url": "https://frenchbreaches.com/blog/jacques-bompard-ligue-du-sud-cyberattaque-piratage",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T18:50:00+00:00",
-      "desc": "Le pirate présumé du cadastre frappe encore : les sites de Jacques Bompard et de la Ligue du Sud défigurés",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "9494883da38a670a0dc0",
       "title": "Le site des impôts inaccessible, deux jours après l'annonce d'une nouvelle cyberattaque",
       "url": "https://frenchbreaches.com/blog/impots-gouv-fr-maintenance-services-en-ligne-indisponibles",
@@ -91,6 +187,18 @@
       "published": "2026-12-30T18:32:00+00:00",
       "desc": "Le site impots.gouv.fr est en maintenance ce 30 décembre 2026. Les espaces personnels, professionnels et les services en ligne sont indisponibles.",
       "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "caf2fd1d9f5e121d1481",
+      "title": "Après le cadastre et l’Assemblée nationale, deux nouveaux sites politiques piratés",
+      "url": "https://frenchbreaches.com/blog/jacques-bompard-ligue-du-sud-cyberattaque-piratage",
+      "source": "French Breaches-blog",
+      "date": "2026-12-30",
+      "published": "2026-12-30T18:30:00+00:00",
+      "desc": "Le pirate présumé du cadastre frappe encore : les sites de Jacques Bompard et de la Ligue du Sud défigurés",
+      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -1607,66 +1715,6 @@
       "category": "actualite"
     },
     {
-      "id": "88b1b49aa2b0186d65a9",
-      "title": "Un prestataire informatique à l'arrêt depuis cinq jours, des entreprises appelées à changer de mot de passe",
-      "url": "https://frenchbreaches.com/blog/unifyr-cyberattaque-panne-mots-de-passe-entreprises",
-      "source": "French Breaches-blog",
-      "date": "2026-12-28",
-      "published": "2026-12-28T21:36:00+00:00",
-      "desc": "Unifyr confirme un incident de sécurité et maintient sa plateforme hors ligne. Hornetsecurity et Enreach alertent leurs partenaires.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "64569032577b3558f5cc",
-      "title": "Un important fournisseur d'Apple et de NVIDIA visé par des pirates informatiques",
-      "url": "https://frenchbreaches.com/blog/amkor-technology-cyberattaque-fournisseur-apple-nvidia",
-      "source": "French Breaches-blog",
-      "date": "2026-12-28",
-      "published": "2026-12-28T21:26:00+00:00",
-      "desc": "Amkor Technology, partenaire d'Apple, NVIDIA et TSMC dans l'industrie des semi-conducteurs, fait l'objet d'une revendication de piratage.",
-      "type": "actualite",
-      "sev": "Haute",
-      "category": "actualite"
-    },
-    {
-      "id": "76e9b208e482ecd99975",
-      "title": "Le fabricant des puces de la PS5 et de la Xbox AMD visé par des pirates informatiques",
-      "url": "https://frenchbreaches.com/blog/amd-cyberattaque-piratage-processeurs-ryzen",
-      "source": "French Breaches-blog",
-      "date": "2026-12-28",
-      "published": "2026-12-28T21:25:00+00:00",
-      "desc": "AMD, fabricant des processeurs Ryzen et des puces des consoles PlayStation et Xbox, fait l'objet d'une revendication de cyberattaque.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "0ab06a42a0239d68f3a2",
-      "title": "Le fabricant des puces d'Apple et de NVIDIA visé par une revendication de cyberattaque",
-      "url": "https://frenchbreaches.com/blog/tsmc-cyberattaque-piratage-fabricant-puces-apple",
-      "source": "French Breaches-blog",
-      "date": "2026-12-28",
-      "published": "2026-12-28T21:20:00+00:00",
-      "desc": "TSMC, fabricant des puces d'Apple, AMD et NVIDIA, fait l'objet d'une nouvelle revendication de piratage après une fuite de données en novembre.",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "2ea26e8477d902660030",
-      "title": "Cyberattaque présumée chez IBM : le géant mondial de l'informatique dans le viseur des pirates",
-      "url": "https://frenchbreaches.com/blog/ibm-cyberattaque-piratage-geant-informatique",
-      "source": "French Breaches-blog",
-      "date": "2026-12-28",
-      "published": "2026-12-28T21:18:00+00:00",
-      "desc": "Le géant informatique IBM fait l'objet d'une revendication de piratage, alors que sept autres entreprises technologiques sont également visées.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "b3d754237c6043f2a503",
       "title": "Les impôts à nouveau piratés : les données des propriétaires immobiliers concernées",
       "url": "https://frenchbreaches.com/blog/impots-cyberattaque-cadastre-vol-donnees",
@@ -2747,30 +2795,6 @@
       "category": "actualite"
     },
     {
-      "id": "1d81e82624abee63893b",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "source": "The Hacker News",
-      "date": "2026-12-24",
-      "published": "2026-12-24T06:32:03+00:00",
-      "desc": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "345cdcb168dd43d053d4",
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "source": "The Hacker News",
-      "date": "2026-12-24",
-      "published": "2026-12-24T05:48:28+00:00",
-      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
-      "type": "cve",
-      "sev": "Critique",
-      "category": "actualite"
-    },
-    {
       "id": "3271c3497e136e64d057",
       "title": "Cyberattaque chez Basware : un géant de la facturation électronique utilisé par de grandes entreprises françaises piraté",
       "url": "https://frenchbreaches.com/blog/basware-cyberattaque-facturation-electronique-france",
@@ -2805,18 +2829,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "97dd3880847afd9a35e3",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23",
-      "published": "2026-12-23T19:36:16+00:00",
-      "desc": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
-      "type": "cve",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "c231f62fa3408ae2ca4c",
@@ -4101,18 +4113,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "d7c623d71df3d56e256d",
-      "title": "Infflux",
-      "url": "https://frenchbreaches.com/alertes/infflux-cyberattaque-fuite-donnees-fournisseur-carrefour-loreal-mwz33kx9e08t6py620m",
-      "source": "French Breaches",
-      "date": "2026-11-27",
-      "published": "2026-11-27T14:33:00+00:00",
-      "desc": "Cyberattaque chez Infflux, un fournisseur informatique de Carrefour, L’Oréal et Chronopost visé par des pirates Mise à jour du 26 décembre 2026 L'enseigne Linvosges a confirmé qu'un tiers non autorisé avait extrait des données personnelles de ses clients chez son prestataire logi…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "3189c3ea8b7eb6d36f71",
