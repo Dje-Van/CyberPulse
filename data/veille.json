@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:16:35.926226+00:00",
+  "generated_at": "2027-01-01T23:04:18.649432+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,198 @@
     }
   ],
   "items": [
+    {
+      "id": "f4527b3aae055ccd6f75",
+      "title": "Metricool, utilisé par 4 millions de professionnels, confirme un vol de données clients",
+      "url": "https://frenchbreaches.com/blog/metricool-cyberattaque-fuite-donnees-paiement-clients",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T22:46:00+00:00",
+      "desc": "Metricool confirme une cyberattaque ayant entraîné le vol de données personnelles et de paiement de ses clients. L'incident a été détecté le 21 décembre 2026.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "c89697ff5d1ba3250b8d",
+      "title": "AXA : la branche turque du géant français de l'assurance visée par une revendication de piratage",
+      "url": "https://frenchbreaches.com/blog/axa-sigorta-piratage-assurance-turquie",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T21:57:00+00:00",
+      "desc": "AXA Sigorta, branche turque du géant français de l’assurance, est visée par une revendication de piratage. Aucun vol de données n’est confirmé.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "f48aeb4db644ff482443",
+      "title": "Cyberattaque au Luxembourg : un groupe de sept entreprises confirme un vol de données",
+      "url": "https://frenchbreaches.com/blog/luxembourg-piratage-sept-entreprises-iso-groupe",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T21:55:00+00:00",
+      "desc": "Un groupe luxembourgeois du bâtiment et des services, employant plus de 200 salariés, confirme un vol de données après une cyberattaque.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "ca81791e6caba63cf6c3",
+      "title": "Foxit piraté : le géant du PDF aux 700 millions d'utilisateurs confirme un vol de documents",
+      "url": "https://frenchbreaches.com/blog/foxit-piratage-fuite-donnees-documents-clients",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T21:22:00+00:00",
+      "desc": "Foxit, géant du PDF aux 700 millions d’utilisateurs, confirme des accès frauduleux à des comptes, des téléchargements de documents et des clés compromises.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "f0b66390d16dd0a8289d",
+      "title": "Claude : l’IA a partagé des données de ses utilisateurs à leur insu pendant deux ans et demi",
+      "url": "https://frenchbreaches.com/blog/claude-anthropic-donnees-privees-conversations-sift",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T20:48:00+00:00",
+      "desc": "Anthropic reconnaît que Claude a transmis des titres de conversations, des adresses de pages et parfois des données de localisation à un prestataire.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "dd216009b336e572ca4e",
+      "title": "Sellsy",
+      "url": "https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8",
+      "source": "French Breaches",
+      "date": "2027-01-01",
+      "published": "2027-01-01T20:35:00+00:00",
+      "desc": "Sellsy victime d’une cyberattaque : des données bancaires exposées, la plateforme fermée jusqu’au 4 janvier Nouvelle cyberattaque visant un acteur français de la facturation électronique. Sellsy, qui revendique plus de 50 000 utilisateurs de son logiciel de gestion commerciale et…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "6ff7254a4973cb19c317",
+      "title": "Le ministère du Logement aurait été piraté : les données de millions de Français potentiellement dérobées",
+      "url": "https://frenchbreaches.com/blog/ministere-logement-piratage-fuite-donnees-millions-francais",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T19:51:00+00:00",
+      "desc": "Le ministère du Logement serait à son tour victime d’un piratage massif. Le pirate présumé du cadastre revendique près de 1,5 milliard d’enregistrements, dont 13,3 millions de profils nominatifs.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "2f455f69fcd0feaaaea9",
+      "title": "Ministère de la Ville et du Logement (DGALN)",
+      "url": "https://frenchbreaches.com/alertes/ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1",
+      "source": "French Breaches",
+      "date": "2027-01-01",
+      "published": "2027-01-01T19:21:00+00:00",
+      "desc": "Ministère du Logement : le pirate présumé du cadastre revendique une fuite massive de données Mise à jour du 1er janvier 2027 à 22h25 Selon nos informations, le pirate aurait exploité une faille de sécurité (CVE) datant de 2014, soit vieille de plus de 12 ans. Le portail de la DG…",
+      "type": "fuite",
+      "sev": "Haute",
+      "category": "fuite"
+    },
+    {
+      "id": "4f2799f6c130cacaf998",
+      "title": "La Poste italienne, géant aux 46 millions de clients, visée par une revendication de piratage",
+      "url": "https://frenchbreaches.com/blog/poste-italiane-poste-italienne-piratage-fuite-donnees",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T17:42:00+00:00",
+      "desc": "Des pirates affirment avoir compromis Poste Italiane, le géant postal italien aux 46 millions de clients. Une divulgation est annoncée pour le 16 janvier.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "421b8964b1ea0e4cabc0",
+      "title": "Accor",
+      "url": "https://frenchbreaches.com/alertes/accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky",
+      "source": "French Breaches",
+      "date": "2027-01-01",
+      "published": "2027-01-01T17:15:00+00:00",
+      "desc": "Cyberattaque chez Accor, les pirates ont accédé aux réservations et aux informations de paiement de clients Le géant français de l'hôtellerie Accor, qui possède notamment les enseignes ibis, Novotel, Mercure et Sofitel, confirme avoir été victime d'une cyberattaque en pleine péri…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "f12e317a25bd34022946",
+      "title": "VINCI Autoroutes (via Basware)",
+      "url": "https://frenchbreaches.com/alertes/vinci-autoroutes-piratage-basware-iban-fournisseurs-myd96so74n82i6gieao",
+      "source": "French Breaches",
+      "date": "2027-01-01",
+      "published": "2027-01-01T17:04:00+00:00",
+      "desc": "Cyberattaque chez VINCI Autoroutes, les coordonnées bancaires de ses fournisseurs potentiellement compromises Le géant français des autoroutes rejoint la liste des victimes d'une vaste cyberattaque internationale. VINCI Autoroutes confirme le vol de données chez son prestataire d…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "4176ea86a8859c9aaa8c",
+      "title": "Michelin",
+      "url": "https://frenchbreaches.com/alertes/michelin-cyberattaque-piratage-geant-pneumatique-myd8unw46pmds2c7ma",
+      "source": "French Breaches",
+      "date": "2027-01-01",
+      "published": "2027-01-01T17:03:00+00:00",
+      "desc": "Michelin confirme une cyberattaque détectée dès le 27 décembre Michelin commence l'année 2027 sous tension. Le géant français du pneumatique confirme ce vendredi 1er janvier être confronté à une cyberattaque touchant une partie de ses systèmes informatiques. L'incident a été déte…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "9b027bc0da584d773719",
+      "title": "Plaud, le géant des enregistreurs vocaux IA, piraté : des conversations de clients compromises",
+      "url": "https://frenchbreaches.com/blog/plaud-cyberattaque-enregistrements-audio-conversations",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T16:47:00+00:00",
+      "desc": "Plaud, spécialiste des enregistreurs vocaux IA aux 3 millions d’utilisateurs, confirme une cyberattaque ayant compromis des enregistrements et transcriptions.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "03cf9b2adb8ac98372bb",
+      "title": "Clémentine, le cabinet comptable en ligne aux 20 000 clients, soupçonné d’avoir été piraté",
+      "url": "https://frenchbreaches.com/blog/clementine-piratage-suspecte-faux-remboursements",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T16:40:00+00:00",
+      "desc": "Clémentine, spécialiste français de la comptabilité en ligne aux 20 000 clients, fait face à des soupçons de piratage et à des signalements de faux remboursements.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "0054c355e183d8418106",
+      "title": "Impôts, ANTS, Assemblée nationale… Le bilan alarmant des cyberattaques qui ont frappé la France en 2026",
+      "url": "https://frenchbreaches.com/blog/bilan-cyberattaques-france-2026-piratages-fuites-donnees",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T16:00:00+00:00",
+      "desc": "Jamais FrenchBreaches n’avait enregistré une telle accélération. En seulement sept jours, davantage d’incidents ont été recensés que durant les trois premiers mois de 2026 réunis. Piratages en série des services de l’État, données bancaires et médicales exposées, millions de personnes concernées, interpellations et montée en puissance de l’intelligence artificielle… FrenchBreaches dévoile en chiffres et en infographies le bilan inquiétant d’une année noire pour nos données personnelles.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "384cb769ec65b1c59520",
+      "title": "Le géant du luxe Prada visé par un piratage, 8,7 millions de lignes de données revendiquées",
+      "url": "https://frenchbreaches.com/blog/prada-piratage-presume-boutique-en-ligne-commandes-clients",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T15:36:00+00:00",
+      "desc": "Un pirate affirme détenir des données de la boutique en ligne de Prada. Adresses de livraison, montants des achats et dates de naissance figurent dans sa liste.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "96c37ed15d188963116b",
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -875,18 +1067,6 @@
       "category": "actualite"
     },
     {
-      "id": "b0757ac62d063d083069",
-      "title": "Cyberattaque : Parcoursup à son tour dans le viseur du pirate présumé du cadastre",
-      "url": "https://frenchbreaches.com/blog/parcoursup-cyberattaque-fuite-donnees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-31",
-      "published": "2026-12-31T08:10:00+00:00",
-      "desc": "Le pirate présumé du cadastre revendique le piratage de Parcoursup. FrenchBreaches a analysé plus de 2 millions d’enregistrements SQL.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "967db08988f7ce8c7d06",
       "title": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
@@ -947,18 +1127,6 @@
       "category": "actualite"
     },
     {
-      "id": "dbdf6eab78e10ddbc74a",
-      "title": "Après les impôts, PayFiP inaccessible : un autre service de paiement de l’État à l’arrêt",
-      "url": "https://frenchbreaches.com/blog/payfip-panne-paiement-factures-publiques-dgfip",
-      "source": "French Breaches-blog",
-      "date": "2026-12-31",
-      "published": "2026-12-31T02:37:32+00:00",
-      "desc": "Après les impôts, PayFiP est inaccessible. Ce service de l’État permet de payer les factures de cantine, de crèche, d’eau et d’hôpital.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "153918d6176a89fe9749",
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
@@ -967,18 +1135,6 @@
       "published": "2026-12-31T02:17:50+00:00",
       "desc": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "2145b2382f27541bdcc9",
-      "title": "Football : la Fédération espagnole piratée, son système de gestion des licences touché",
-      "url": "https://frenchbreaches.com/blog/rfef-federation-espagnole-football-cyberattaque-licences",
-      "source": "French Breaches-blog",
-      "date": "2026-12-31",
-      "published": "2026-12-31T01:30:00+00:00",
-      "desc": "La Fédération espagnole de football confirme une cyberattaque contre son système de gestion des licences Fénix et alerte les autorités compétentes.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -1019,42 +1175,6 @@
       "category": "fuite"
     },
     {
-      "id": "794b6ac418dc2336122d",
-      "title": "AstraZeneca de nouveau dans le viseur des pirates : près de 95 000 enregistrements menacés",
-      "url": "https://frenchbreaches.com/blog/astrazeneca-fuite-95000-enregistrements-revendiquee",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T23:40:00+00:00",
-      "desc": "Des pirates revendiquent près de 95 000 enregistrements liés à AstraZeneca et menacent de les publier le 28 janvier 2027.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "3e5a15afafcde7360060",
-      "title": "Sotheby’s : les données de milliers de clients fortunés revendiquées par des pirates",
-      "url": "https://frenchbreaches.com/blog/sothebys-fuite-donnees-clients-revendiquee",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T23:38:00+00:00",
-      "desc": "Sotheby’s est visée par une revendication de fuite portant sur 4 662 fiches clients selon les pirates. L’incident reste non confirmé.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "75b0637b503f626cded6",
-      "title": "ChatNode ferme ses services après une cyberattaque et le vol de données de ses utilisateurs",
-      "url": "https://frenchbreaches.com/blog/chatnode-ia-piratage-vol-conversations-donnees-fermeture",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T23:29:00+00:00",
-      "desc": "ChatNode suspend ses services après une cyberattaque. Conversations privées, fichiers, clés API et accès Slack ont été dérobés par des pirates.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "3fee2b81669429e6ae3d",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -1063,42 +1183,6 @@
       "published": "2026-12-30T22:47:28+00:00",
       "desc": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "d7d500b6f8fc370624e3",
-      "title": "Cyberattaque : un fabricant de routeurs Wi-Fi aux millions d’appareils vendus confirme un piratage",
-      "url": "https://frenchbreaches.com/blog/gl-inet-cyberattaque-piratage-routeurs-wifi",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T20:27:06+00:00",
-      "desc": "GL.iNet confirme le piratage de son service de gestion à distance et l’infection de routeurs Wi-Fi. Des mots de passe et des clés VPN pourraient être exposés.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "94791fe950f23d781eab",
-      "title": "Zoho, le géant des logiciels aux 150 millions d’utilisateurs, confirme une cyberattaque",
-      "url": "https://frenchbreaches.com/blog/zoho-cyberattaque-donnees-facturation-clients",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T20:19:20+00:00",
-      "desc": "Zoho, géant des logiciels aux 150 millions d’utilisateurs, confirme une cyberattaque ayant entraîné le vol de données commerciales et de facturation.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "bb4a47fcf987fca84fab",
-      "title": "Impôts, Parcoursup, Assemblée nationale… Plusieurs sites publics français inaccessibles",
-      "url": "https://frenchbreaches.com/blog/impots-parcoursup-sites-publics-francais-indisponibles-maintenance",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T19:37:00+00:00",
-      "desc": "Impôts, Parcoursup, Assemblée nationale… Plusieurs sites publics français sont indisponibles dans un contexte de multiplication des cyberattaques.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -1113,30 +1197,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "9494883da38a670a0dc0",
-      "title": "Le site des impôts inaccessible, deux jours après l'annonce d'une nouvelle cyberattaque",
-      "url": "https://frenchbreaches.com/blog/impots-gouv-fr-maintenance-services-en-ligne-indisponibles",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T18:32:00+00:00",
-      "desc": "Le site impots.gouv.fr est en maintenance ce 30 décembre 2026. Les espaces personnels, professionnels et les services en ligne sont indisponibles.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "caf2fd1d9f5e121d1481",
-      "title": "Après le cadastre et l’Assemblée nationale, deux nouveaux sites politiques piratés",
-      "url": "https://frenchbreaches.com/blog/jacques-bompard-ligue-du-sud-cyberattaque-piratage",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T18:30:00+00:00",
-      "desc": "Le pirate présumé du cadastre frappe encore : les sites de Jacques Bompard et de la Ligue du Sud défigurés",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "df6da1afbe05468e0b6e",
@@ -2375,18 +2435,6 @@
       "category": "fuite"
     },
     {
-      "id": "fc7f7e9b750eee7b7dac",
-      "title": "Vision Intérim",
-      "url": "https://frenchbreaches.com/alertes/vision-interim-piratage-fuite-donnees-interimaires-my7uzqsy2dmvehom6wl",
-      "source": "French Breaches",
-      "date": "2026-12-28",
-      "published": "2026-12-28T22:36:00+00:00",
-      "desc": "Cartes d'identité, IBAN, salaires : les données des intérimaires de Vision Intérim potentiellement compromises Des numéros de sécurité sociale, des coordonnées bancaires, des fiches de renseignement et même des documents médicaux ou des extraits de casiers judiciaires pourraient…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "582bdda85b62a96fe4b8",
       "title": "Cadastre (DGFiP)",
       "url": "https://frenchbreaches.com/alertes/dgfip-cyberattaque-cadastre-gouv-fr-vol-donnees-my7phxa07irze1ohmj8",
@@ -2394,30 +2442,6 @@
       "date": "2026-12-28",
       "published": "2026-12-28T20:00:00+00:00",
       "desc": "Nouvelle cyberattaque contre les impôts : les pirates s'en prennent au cadastre français et aux données des propriétaires Mise à jour du 29 décembre 2026 Ce mardi à 2 h 15, un pirate a revendiqué le vol de 81 millions d'enregistrements relatifs aux propriétaires immobiliers et de…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "82e328ed8b0d12960e14",
-      "title": "Magnolia",
-      "url": "https://frenchbreaches.com/alertes/magnolia-cyberattaque-fuite-donnees-iban-credit-immobilier-my7ooh49xe9mhcugvme",
-      "source": "French Breaches",
-      "date": "2026-12-28",
-      "published": "2026-12-28T19:40:00+00:00",
-      "desc": "Assurance de prêt immobilier : Magnolia.fr confirme une cyberattaque, des données bancaires potentiellement compromises Identités, IBAN, montants des crédits immobiliers et questionnaires de souscription : le courtier français en assurance Magnolia.fr informe ses clients d'une cy…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "55b56fb21538b82b3008",
-      "title": "Campus France",
-      "url": "https://frenchbreaches.com/alertes/campus-france-alumni-cyberattaque-fuite-donnees-my7oghi2xfkkncps79",
-      "source": "French Breaches",
-      "date": "2026-12-28",
-      "published": "2026-12-28T19:30:00+00:00",
-      "desc": "Cyberattaque : les données personnelles et les mots de passe des membres de France Alumni potentiellement compromis Identités, dates de naissance, coordonnées personnelles et mots de passe : le réseau France Alumni, administré par Campus France et regroupant 687 000 étudiants et…",
       "type": "alerte",
       "sev": "Faible",
       "category": "fuite"
@@ -2433,18 +2457,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "26b82cea1d3da7336a70",
-      "title": "Les Orres (via e-Liberty)",
-      "url": "https://frenchbreaches.com/alertes/les-orres-cyberattaque-fuite-donnees-forfaits-ski-e-liberty-my7l64p1hw7cxrfk7bd",
-      "source": "French Breaches",
-      "date": "2026-12-28",
-      "published": "2026-12-28T18:02:00+00:00",
-      "desc": "Forfaits de ski : la station des Orres alerte ses clients après une cyberattaque Vous avez acheté un forfait de ski aux Orres ? Vos données personnelles pourraient être entre les mains de cybercriminels. La station des Hautes-Alpes informe ses clients d'un incident de sécurité su…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "38d99e058ae2809964c2",
@@ -3201,18 +3213,6 @@
       "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "d0c738de5ffcefaa333c",
-      "title": "PSG",
-      "url": "https://frenchbreaches.com/alertes/psg-piratage-cyberattaque-fuite-donnees-supporters-billetterie-mxxdjapjoz8bosbs57",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T14:30:00+00:00",
-      "desc": "Cyberattaque : le Paris Saint-Germain devient le cinquième club de Ligue 1 à alerter ses supporters Le Paris Saint-Germain informe ce lundi 21 décembre 2026 ses abonnés d'un piratage informatique ayant potentiellement exposé leurs données personnelles. Noms, adresses de domicile,…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "7f87f56014475635c2cb",
