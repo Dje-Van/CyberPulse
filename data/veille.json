@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:59:42.908681+00:00",
+  "generated_at": "2027-01-01T04:49:35.235752+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,78 @@
     }
   ],
   "items": [
+    {
+      "id": "466411540763a744c4f8",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01",
+      "published": "2027-01-01T02:03:26+00:00",
+      "desc": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "type": "fuite",
+      "sev": "Haute",
+      "category": "actualite"
+    },
+    {
+      "id": "a12185ea0e6876cc5737",
+      "title": "Ce géant du fast-food pouvait cibler les clients de ses concurrents grâce à leur smartphone",
+      "url": "https://frenchbreaches.com/blog/chick-fil-a-fuite-donnees-smartphones-fast-food-publicis",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T01:19:00+00:00",
+      "desc": "Le piratage revendiqué du géant français de la publicité Publicis dévoile les coulisses du ciblage publicitaire d’une célèbre chaîne américaine de fast-food. Plus de 25 millions d’identifiants mobiles ont été retrouvés dans les fichiers divulgués.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "a94cebbc24b63926b561",
+      "title": "Des pirates réclament 15 millions de dollars à Stryker, un géant qui équipe les hôpitaux français",
+      "url": "https://frenchbreaches.com/blog/stryker-cyberattaque-piratage-hopitaux-equipements-medicaux",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T00:40:00+00:00",
+      "desc": "Des pirates affirment avoir dérobé des données concernant des milliers d'équipements de réanimation chez Stryker, géant américain du matériel médical implanté en France. Ils réclament 15 millions de dollars.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "b77c225f8eff19570aec",
+      "title": "Datadog, le géant qui surveille les systèmes informatiques de milliers d'entreprises, piraté",
+      "url": "https://frenchbreaches.com/blog/datadog-piratage-geant-surveillance-informatique",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T00:20:00+00:00",
+      "desc": "Datadog, qui surveille les serveurs et applications de milliers d'entreprises, confirme une cyberattaque. Des données sensibles et des clés d'accès sont compromises.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "554b3ba847c3e5f469c5",
+      "title": "Police, justice, trains, supermarchés : un seul piratage touche plusieurs géants néerlandais",
+      "url": "https://frenchbreaches.com/blog/piratage-ubeeo-police-justice-trains-recrutement-pays-bas",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T00:06:00+00:00",
+      "desc": "Le piratage d’un logiciel de recrutement touche la police, la justice, les chemins de fer et les télécoms aux Pays-Bas. Des milliers de candidats concernés.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "ecc7a4dde8806baabe6e",
+      "title": "Goudwisselkantoor",
+      "url": "https://frenchbreaches.com/alertes/goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl",
+      "source": "French Breaches",
+      "date": "2027-01-01",
+      "published": "2027-01-01T00:03:00+00:00",
+      "desc": "Des pirates dérobent les adresses de milliers de clients d'un spécialiste de l'or, des risques de cambriolage redoutés Des cybercriminels pourraient désormais savoir qui a acheté de l'or, pour quel montant et à quelle adresse réside l'acheteur. Goudwisselkantoor, une enseigne spé…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "38f93d95ca39762fc1a7",
       "title": "Argen-Co",
@@ -1163,18 +1235,6 @@
       "category": "actualite"
     },
     {
-      "id": "907b55e9d016b69f3c11",
-      "title": "Cyberattaques : Sébastien Lecornu prévient les Français, de nouvelles coupures numériques à prévoir",
-      "url": "https://frenchbreaches.com/blog/cyberattaques-france-sebastien-lecornu-interruptions-services",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T11:00:00+00:00",
-      "desc": "Face à des cyberattaques sans précédent, Sébastien Lecornu prévient les Français que de nouvelles interruptions de services numériques sont à prévoir.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "af0153e8f7522c4a433f",
       "title": "Fédération française de pétanque et de jeu provençal (FFPJP)",
       "url": "https://frenchbreaches.com/alertes/federation-francaise-petanque-cyberattaque-fuite-donnees-mya0zcut8my3fidb27h",
@@ -1197,18 +1257,6 @@
       "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
-    },
-    {
-      "id": "ac6124a2c372777d22b1",
-      "title": "Cyberattaques contre l’État français : les révélations du hacker présumé à FrenchBreaches",
-      "url": "https://frenchbreaches.com/blog/interview-exclusive-pirate-cadastre-assemblee-nationale",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T10:42:00+00:00",
-      "desc": "En exclusivité, le pirate présumé du cadastre et de l’Assemblée nationale révèle à FrenchBreaches ses motivations et les circonstances des attaques.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
     },
     {
       "id": "871ec7fe4243bb0bf092",
@@ -1343,18 +1391,6 @@
       "category": "actualite"
     },
     {
-      "id": "7fdb232c5444b2755f0d",
-      "title": "Funko piraté : les données des collectionneurs de figurines Pop! dérobées",
-      "url": "https://frenchbreaches.com/blog/funko-pop-cyberattaque-fuite-donnees-clients",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T07:54:00+00:00",
-      "desc": "Funko confirme le vol de données de ses clients après une cyberattaque. Coordonnées, commandes et informations partielles de cartes bancaires sont concernées.",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "1c66bdc217325ce325a2",
       "title": "iAdvize",
       "url": "https://frenchbreaches.com/alertes/iadvize-piratage-fuite-donnees-chat-entreprises-clients-my9twv94elu5ansibzo",
@@ -1410,18 +1446,6 @@
       "date": "2026-12-30",
       "published": "2026-12-30T02:38:42+00:00",
       "desc": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "a49c60199a1fe07821c4",
-      "title": "Cryptomonnaies : CEX.IO, plateforme aux 15 millions d’utilisateurs, bloque les retraits après une activité suspecte",
-      "url": "https://frenchbreaches.com/blog/cex-io-retraits-bloques-incident-securite",
-      "source": "French Breaches-blog",
-      "date": "2026-12-30",
-      "published": "2026-12-30T01:09:12+00:00",
-      "desc": "CEX.IO, plateforme de cryptomonnaies comptant 15 millions d’utilisateurs inscrits, suspend les retraits après avoir détecté une activité suspecte",
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
@@ -2843,18 +2867,6 @@
       "category": "actualite"
     },
     {
-      "id": "b9ca2ca4fb5a1a14954c",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25",
-      "published": "2026-12-25T05:46:28+00:00",
-      "desc": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "68ff714b4eee0a9553dd",
       "title": "SUEZ",
       "url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
@@ -3165,18 +3177,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "43aa0f3e33aef2b53a39",
-      "title": "Mouvement Européen France",
-      "url": "https://frenchbreaches.com/alertes/mouvement-europeen-france-piratage-fuite-donnees-adherents-mxxnp1z5qys8lw734p",
-      "source": "French Breaches",
-      "date": "2026-12-21",
-      "published": "2026-12-21T19:12:00+00:00",
-      "desc": "Piratage du Mouvement Européen – France : les données privées de milliers d'adhérents potentiellement dérobées Mise à jour du 28 décembre 2026 à 13 h 53 Le Mouvement Européen – France confirme la diffusion non autorisée de données relatives à d’anciennes adhésions enregistrées en…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "2f5f7b02cccb29438692",
