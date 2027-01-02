@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:04:18.649432+00:00",
+  "generated_at": "2027-01-02T04:17:51.145361+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,30 @@
     }
   ],
   "items": [
+    {
+      "id": "139acd1180ef1a2e4efb",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02",
+      "published": "2027-01-02T01:52:58+00:00",
+      "desc": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "type": "cve",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "9582f83be89cf9a82026",
+      "title": "Cyberattaques : au moins 27 services de l’État perturbés en France, voici lesquels",
+      "url": "https://frenchbreaches.com/blog/cyberattaques-fermeture-sites-gouvernementaux-france",
+      "source": "French Breaches-blog",
+      "date": "2027-01-01",
+      "published": "2027-01-01T23:56:00+00:00",
+      "desc": "MaProcuration, impôts, cartes grises, amendes, passeports… Au moins 27 services numériques de l'État perturbés face à une vague de cyberattaques.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
     {
       "id": "f4527b3aae055ccd6f75",
       "title": "Metricool, utilisé par 4 millions de professionnels, confirme un vol de données clients",
@@ -569,8 +593,8 @@
       "source": "French Breaches",
       "date": "2026-12-31",
       "published": "2026-12-31T22:05:00+00:00",
-      "desc": "Le site de la ville de Bourges défacé, le pirate provoque Laurent Nuñez La ville de Bourges, dans le Cher, serait à son tour victime d'une cyberattaque ce jeudi 31 décembre 2026. L'auteur présumé des récents piratages visant plusieurs institutions françaises s'en prend désormais…",
-      "type": "alerte",
+      "desc": "Le site de la ville de Bourges défacé, le pirate provoque Laurent Nuñez Mise à jour du 2 janvier 2027 à 01 h 25 Le piratage du site Internet de la ville de Bourges, repéré le 31 décembre par FrenchBreaches, a également été constaté par un journaliste de l'AFP. À ce stade, aucune…",
+      "type": "fuite",
       "sev": "Faible",
       "category": "fuite"
     },
@@ -1039,18 +1063,6 @@
       "published": "2026-12-31T08:34:00+00:00",
       "desc": "Le géant japonais TDK, implanté en France, serait victime d’un piratage de 315 Go de données. Des informations sur Bosch et Continental seraient compromises.",
       "type": "alerte",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "626c6f4b0e2be134fb5e",
-      "title": "Des difficultés pour effectuer des virements dans plusieurs grandes banques françaises",
-      "url": "https://frenchbreaches.com/blog/virements-bancaires-perturbations-caisse-epargne-cic-credit-mutuel-bred",
-      "source": "French Breaches-blog",
-      "date": "2026-12-31",
-      "published": "2026-12-31T08:25:00+00:00",
-      "desc": "Caisse d'Épargne, CIC, Crédit Mutuel et BRED : des perturbations affectent certains virements bancaires, tandis que des suspensions sont prévues jusqu'au 4 janvier.",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2839,18 +2851,6 @@
       "published": "2026-12-25T22:10:54+00:00",
       "desc": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
       "type": "phishing",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "b06e0d0936265cd6b40d",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25",
-      "published": "2026-12-25T18:28:52+00:00",
-      "desc": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
