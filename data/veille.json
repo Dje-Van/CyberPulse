@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:17:51.145361+00:00",
+  "generated_at": "2027-01-02T12:51:25.949821+00:00",
   "sources_total": 11,
   "sources_ok": 10,
   "sources_failed": 1,
@@ -10,6 +10,102 @@
     }
   ],
   "items": [
+    {
+      "id": "b424526cec9be345e09f",
+      "title": "Gaz et Eaux (via SUEZ)",
+      "url": "https://frenchbreaches.com/alertes/gaz-et-eaux-suez-cyberattaque-distributeur-eau-france-myee8mfvu3qkc80k",
+      "source": "French Breaches",
+      "date": "2027-01-02",
+      "published": "2027-01-02T12:22:00+00:00",
+      "desc": "Cyberattaque chez SUEZ : un nouveau distributeur d’eau alerte ses abonnés en Franche-Comté La liste des distributeurs d’eau touchés par la cyberattaque visant SUEZ continue de s’allonger. La société Gaz et Eaux, filiale du géant français de la gestion de l’eau, vient à son tour d…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "d1a6a0a44ce3f118dcd8",
+      "title": "La Seynoise des Eaux (via SUEZ)",
+      "url": "https://frenchbreaches.com/alertes/seynoise-des-eaux-suez-cyberattaque-var-clients-myedajm3rr6copqx",
+      "source": "French Breaches",
+      "date": "2027-01-02",
+      "published": "2027-01-02T11:56:00+00:00",
+      "desc": "Cyberattaque dans le Var : le distributeur d’eau de La Seyne-sur-Mer alerte ses clients Les conséquences de la cyberattaque visant SUEZ s’étendent jusque dans le Var. La Seynoise des Eaux, chargée de la distribution d’eau potable auprès de quelque 65 000 habitants de La Seyne-sur…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "58ad88b511fbd8dfb11b",
+      "title": "SEOP (via SUEZ)",
+      "url": "https://frenchbreaches.com/alertes/seop-suez-cyberattaque-distributeur-eau-ouest-parisien-myed7usqn2zsg53z",
+      "source": "French Breaches",
+      "date": "2027-01-02",
+      "published": "2027-01-02T11:50:00+00:00",
+      "desc": "Cyberattaque en Île-de-France : la Société des Eaux de l’Ouest Parisien alerte ses clients La cyberattaque qui frappe SUEZ continue de révéler son ampleur. La Société des Eaux de l’Ouest Parisien (SEOP), filiale du géant français de la gestion de l’eau, a informé ses abonnés d’un…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "140588827f925a1129da",
+      "title": "Meilisearch",
+      "url": "https://frenchbreaches.com/alertes/meilisearch-piratage-cyberattaque-cles-acces-cloud-mye7zbeaml8loeb1",
+      "source": "French Breaches",
+      "date": "2027-01-02",
+      "published": "2027-01-02T09:26:00+00:00",
+      "desc": "Meilisearch victime d’une cyberattaque : des clés d’accès à son service cloud dérobées Une entreprise française du numérique a été victime d’une cyberattaque le soir du Nouvel An. Meilisearch, qui permet aux entreprises d’intégrer un moteur de recherche à leurs sites Internet et…",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "0a7d0f19f55ed2ea9ea1",
+      "title": "GUESS France (via Yotpo)",
+      "url": "https://frenchbreaches.com/alertes/guess-france-yotpo-piratage-fuite-donnees-clients-mye7ur4nxkftfd2t",
+      "source": "French Breaches",
+      "date": "2027-01-02",
+      "published": "2027-01-02T09:19:00+00:00",
+      "desc": "Les données de clients de GUESS dérobées : la marque alerte en France La célèbre marque américaine de prêt-à-porter GUESS alerte ses clients sur son site français après une fuite de données chez l’un de ses prestataires. Les informations dérobées pourraient notamment contenir des…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
+    {
+      "id": "e7172ed9b5e9544faca8",
+      "title": "Alby piraté : des utilisateurs disent avoir retrouvé leur portefeuille Bitcoin à zéro",
+      "url": "https://frenchbreaches.com/blog/alby-piratage-vol-bitcoins-portefeuilles-vides",
+      "source": "French Breaches-blog",
+      "date": "2027-01-02",
+      "published": "2027-01-02T08:18:14+00:00",
+      "desc": "Des utilisateurs d’Alby signalent des vols de bitcoins. L’un d’eux dit avoir perdu 2 000 dollars. La plateforme confirme une intrusion et suspend ses services.",
+      "type": "actualite",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "33522bbb43ff7edcbe3a",
+      "title": "Zendesk piraté : le géant du service client victime d’une cyberattaque assistée par l’IA",
+      "url": "https://frenchbreaches.com/blog/zendesk-piratage-support-interne-donnees-clients",
+      "source": "French Breaches-blog",
+      "date": "2027-01-02",
+      "published": "2027-01-02T07:58:42+00:00",
+      "desc": "Zendesk confirme une cyberattaque assistée par intelligence artificielle ayant exposé des données professionnelles et des demandes d’assistance.",
+      "type": "alerte",
+      "sev": "Faible",
+      "category": "actualite"
+    },
+    {
+      "id": "f013313c1bafc24f9ae0",
+      "title": "L’eau du Valenciennois (via Suez)",
+      "url": "https://frenchbreaches.com/alertes/suez-eau-valenciennois-cyberattaque-donnees-abonnes-mye4miuzrwx2anu4",
+      "source": "French Breaches",
+      "date": "2027-01-02",
+      "published": "2027-01-02T07:49:00+00:00",
+      "desc": "Cyberattaque de SUEZ : les abonnés de L’Eau du Valenciennois alertés d’un risque de fuite de données Les conséquences de la cyberattaque ayant frappé les services numériques du géant français SUEZ continuent de se préciser. Dans une communication transmise à FrenchBreaches, L’Eau…",
+      "type": "fuite",
+      "sev": "Faible",
+      "category": "fuite"
+    },
     {
       "id": "139acd1180ef1a2e4efb",
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
@@ -449,7 +545,7 @@
       "source": "The Hacker News",
       "date": "2027-01-01",
       "published": "2027-01-01T07:02:29+00:00",
-      "desc": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "desc": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
       "type": "cve",
       "sev": "Faible",
       "category": "actualite"
@@ -1031,18 +1127,6 @@
       "category": "actualite"
     },
     {
-      "id": "9a48211423965062a031",
-      "title": "Pharmacies piratées : près de 565 000 profils clients et leurs données personnelles exposés",
-      "url": "https://frenchbreaches.com/blog/piratage-pharmacies-benu-mcdrogerie-fuite-donnees",
-      "source": "French Breaches-blog",
-      "date": "2026-12-31",
-      "published": "2026-12-31T08:36:00+00:00",
-      "desc": "Le piratage de pharmacies en ligne suisses aurait exposé 564 429 profils clients et 190 612 commandes, dont des références de produits de santé.",
-      "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
       "id": "1bbd46d3c8145f3f8153",
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
       "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
@@ -1051,18 +1135,6 @@
       "published": "2026-12-31T08:34:19+00:00",
       "desc": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
       "type": "actualite",
-      "sev": "Faible",
-      "category": "actualite"
-    },
-    {
-      "id": "059f326034ca7ccf6191",
-      "title": "Cyberattaque présumée chez TDK : 315 Go de données dérobés, Bosch et Continental cités",
-      "url": "https://frenchbreaches.com/blog/tdk-cyberattaque-fuite-donnees-bosch-continental",
-      "source": "French Breaches-blog",
-      "date": "2026-12-31",
-      "published": "2026-12-31T08:34:00+00:00",
-      "desc": "Le géant japonais TDK, implanté en France, serait victime d’un piratage de 315 Go de données. Des informations sur Bosch et Continental seraient compromises.",
-      "type": "alerte",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -1409,8 +1481,8 @@
       "source": "BleepingComputer",
       "date": "2026-12-30",
       "published": "2026-12-30T13:58:29+00:00",
-      "desc": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "type": "alerte",
+      "desc": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
+      "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
     },
@@ -2267,54 +2339,6 @@
       "category": "fuite"
     },
     {
-      "id": "65a43e5320650f61611a",
-      "title": "Hôtel Les Charmettes (via Experience CRM)",
-      "url": "https://frenchbreaches.com/alertes/les-charmettes-fuite-donnees-clients-experience-crm-reservations-my8h8h72iro1nwm77v9",
-      "source": "French Breaches",
-      "date": "2026-12-29",
-      "published": "2026-12-29T08:59:00+00:00",
-      "desc": "Les Charmettes alerte ses clients après une fuite de données, attention aux fausses confirmations de réservation sur WhatsApp Vous avez réservé un séjour aux Charmettes ? Méfiez-vous des prochains messages que vous pourriez recevoir. L'établissement confirme une fuite de données…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "8618c0213f303a89650a",
-      "title": "LANDI",
-      "url": "https://frenchbreaches.com/alertes/landi-suisse-cyberattaque-piratage-fuite-donnees-clients-my8gytm37q4acibb9oh",
-      "source": "French Breaches",
-      "date": "2026-12-29",
-      "published": "2026-12-29T08:53:00+00:00",
-      "desc": "Cyberattaque chez LANDI : l'enseigne suisse de bricolage et de jardinage alerte ses clients Une nouvelle enseigne de grande distribution confrontée à une fuite de données. LANDI, qui compte environ 270 points de vente en Suisse, informe ses clients d'un piratage ayant compromis d…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "029adf4bc5311290b0b0",
-      "title": "Datasport",
-      "url": "https://frenchbreaches.com/alertes/datasport-piratage-million-sportifs-fuite-donnees-iban-my8guryh4xpbubfuwht",
-      "source": "French Breaches",
-      "date": "2026-12-29",
-      "published": "2026-12-29T08:49:00+00:00",
-      "desc": "Cyberattaque dans le sport : les données de plus d'un million de sportifs dérobées, des IBAN concernés Vous avez déjà participé à une course à pied, un marathon ou une compétition sportive ? Vos données personnelles pourraient être entre les mains de pirates informatiques. Datasp…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
-      "id": "5833dcc684961da19bad",
-      "title": "Grande Loge De France (GLDF)",
-      "url": "https://frenchbreaches.com/alertes/grande-loge-france-piratage-37905-documents-vente-franc-maconnerie-my8fnyw955blanvthcc",
-      "source": "French Breaches",
-      "date": "2026-12-29",
-      "published": "2026-12-29T08:26:00+00:00",
-      "desc": "Franc-maçonnerie : la Grande Loge de France confirme son piratage, des milliers de documents internes mis en vente pour 450 dollars La Grande Loge de France, qui rassemble 31 000 francs-maçons dans 950 loges, confirme avoir été victime d'un piratage de données et annonce avoir dé…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
-    },
-    {
       "id": "52c3bc30b927b343d626",
       "title": "Satya Nadella appelle à traiter les agents IA comme des risques internes",
       "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
@@ -2433,18 +2457,6 @@
       "type": "actualite",
       "sev": "Faible",
       "category": "actualite"
-    },
-    {
-      "id": "59b1641831bcc8b255f3",
-      "title": "Simulassur (Groupe Magnolia)",
-      "url": "https://frenchbreaches.com/alertes/simulassur-cyberattaque-fuite-donnees-iban-pret-immobilier-my7w3eduvdu6mozyahj",
-      "source": "French Breaches",
-      "date": "2026-12-28",
-      "published": "2026-12-28T23:07:00+00:00",
-      "desc": "Assurance de prêt immobilier : après Magnolia, des clients de Simulassur alertés d'un piratage IBAN, identités, montants des crédits immobiliers et questionnaires de souscription : une notification de sécurité signalée à FrenchBreaches révèle que Simulassur, plateforme du groupe…",
-      "type": "alerte",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "582bdda85b62a96fe4b8",
@@ -4125,18 +4137,6 @@
       "type": "cve",
       "sev": "Faible",
       "category": "alerte"
-    },
-    {
-      "id": "d679e15613aa9acf01f2",
-      "title": "Grande Loge Féminine de France",
-      "url": "https://frenchbreaches.com/alertes/grande-loge-f-minine-de-france-mvcsgxuprbgh4t08t49",
-      "source": "French Breaches",
-      "date": "2026-10-17",
-      "published": "2026-10-17T19:24:00+00:00",
-      "desc": "Fuite de données dans la franc-maçonnerie : près de 1 000 personnes liées à la Grande Loge Féminine de France exposées Mise à jour du 29 décembre 2026 à 08 h 55 Dans un communiqué du 27 octobre, la Grande Loge Féminine de France reconnaît la divulgation de données partielles et c…",
-      "type": "fuite",
-      "sev": "Faible",
-      "category": "fuite"
     },
     {
       "id": "eeeaca787331e2ae5ba0",
